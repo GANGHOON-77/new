@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "batch_time": "00:00",
+  "batch_time": "12:00",
   "timezone": "Asia/Seoul",
   "batch_slots": [
     "00:00",
@@ -8,65 +8,139 @@
     "12:00",
     "18:00"
   ],
-  "updated_at": "2026-12-13T03:58:51.619809+09:00",
+  "updated_at": "2026-12-13T16:56:14.641901+09:00",
   "score_version": "world-0.1",
   "clustering_method": "tfidf_word1-2gram_greedy_centroid(en)",
   "translation_engine": "deep-translator(google)",
   "view_mode": "world",
   "source_count_total": 26,
-  "article_count_total": 427,
-  "cluster_count_total": 324,
+  "article_count_total": 397,
+  "cluster_count_total": 320,
   "clusters": [
     {
-      "id": "world-107",
-      "title": "About 300 injured in Serbian explosives factory blast, says Belgrade hospital doctor",
-      "title_en": "About 300 injured in Serbian explosives factory blast, says Belgrade hospital doctor",
+      "id": "world-59",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "title_en": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/massive-explosions-rip-through-industrial-area-in-serbia-belgrade-101797055156751.html",
-      "category": "유럽",
-      "primary_source": "Hindustan Times",
-      "excerpt": "A huge blast early Saturday at an explosives factory near the Serbian capital Belgrade caused fatalities, injured hundreds, damaged houses and forced the evacuation of residents. At least one firefigh",
-      "excerpt_en": "A huge blast early Saturday at an explosives factory near the Serbian capital Belgrade caused fatalities, injured hundreds, damaged houses and forced the evacuation of residents. At least one firefigh",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+      "title_url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "category": "중동",
+      "primary_source": "BBC",
+      "excerpt": "Doctors in Gaza said they had managed to rescue a baby from the womb of his deceased mother on Saturday, shortly after she and her husband were killed in an Israeli strike. The husband and wife were a",
+      "excerpt_en": "Doctors in Gaza said they had managed to rescue a baby from the womb of his deceased mother on Saturday, shortly after she and her husband were killed in an Israeli strike. The husband and wife were a",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike",
       "translation_status": "failed",
-      "score": 93,
+      "score": 92,
       "score_breakdown": {
         "article_score": 25,
         "diversity_score": 20,
         "major_score": 15,
         "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 70
+        "time_score": 2,
+        "raw75": 69
       },
-      "area_value": 13,
-      "article_count": 13,
+      "area_value": 6,
+      "article_count": 6,
       "syndicated_count": 0,
-      "source_count": 11,
+      "source_count": 6,
       "sources": [
-        "ABC News",
         "ABC News Australia",
-        "CBC",
-        "CBS News",
-        "DW",
-        "Euronews",
+        "BBC",
         "France24",
-        "Hindustan Times",
-        "NBC News",
-        "NPR",
-        "Sydney Morning Herald"
+        "SCMP",
+        "Sky News",
+        "The Independent"
       ],
-      "first_published_at": "2026-12-12T06:05:23+09:00",
-      "latest_published_at": "2026-12-12T16:45:52+09:00",
+      "first_published_at": "2026-12-12T12:44:39+09:00",
+      "latest_published_at": "2026-12-13T02:13:00+09:00",
       "articles": [
         {
-          "title": "At least 11 dead, more than 1,700 injured in explosives factory blast",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
-          "published_at": "16:45"
+          "title": "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
+          "source_name": "Sky News",
+          "url": "https://news.sky.com/story/doctors-save-baby-in-gaza-by-c-section-after-mother-killed-in-israeli-airstrike-13623246",
+          "published_at": "02:13"
         },
         {
-          "title": "Huge blast at Serbian explosives factory kills at least 11, injures hundreds",
+          "title": "Baby boy delivered by C-section after mother killed in Israeli air strike",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-13/baby-born-c-section-in-gaza-after-mother-killed-in-israel-strike/107493866",
+          "published_at": "00:15"
+        },
+        {
+          "title": "Gaza doctors save baby after mother killed in Israeli airstrike",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/gaza-baby-hospital-israel-strike-palestine-b3101719.html",
+          "published_at": "22:22"
+        },
+        {
+          "title": "Gaza baby saved from womb of mother killed in Israeli strike",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377855/gaza-baby-saved-womb-mother-killed-israeli-strike",
+          "published_at": "22:20"
+        },
+        {
+          "title": "Gaza doctors save baby from womb of mother killed in Israeli airstrike",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike",
+          "published_at": "14:45"
+        },
+        {
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "published_at": "12:44"
+        }
+      ]
+    },
+    {
+      "id": "world-113",
+      "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+      "title_en": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+      "title_source": "earliest_pick",
+      "title_url": "https://abcnews.com/International/wireStory/huge-blast-serbian-explosives-factory-injures-forcing-evacuations-138867034",
+      "category": "기타",
+      "primary_source": "ABC News",
+      "excerpt": "An explosion at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, authorities have said. Residents were evacuated from the area as firefighters battled the result",
+      "excerpt_en": "An explosion at a Serbian explosives factory has killed at least 11 people and injured more than 1,700, authorities have said. Residents were evacuated from the area as firefighters battled the result",
+      "excerpt_source": "DW",
+      "excerpt_url": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-over-1-700/a-80206839?maca=en-rss-en-all-1573-xml-mrss",
+      "translation_status": "failed",
+      "score": 89,
+      "score_breakdown": {
+        "article_score": 22,
+        "diversity_score": 20,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 67
+      },
+      "area_value": 5,
+      "article_count": 5,
+      "syndicated_count": 0,
+      "source_count": 4,
+      "sources": [
+        "ABC News",
+        "CBS News",
+        "DW",
+        "Sydney Morning Herald"
+      ],
+      "first_published_at": "2026-12-12T11:30:21+09:00",
+      "latest_published_at": "2026-12-13T07:41:09+09:00",
+      "articles": [
+        {
+          "title": "At least 11 killed in Serbia explosion",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/at-least-11-killed-in-serbia-explosion-20261213-p61lzn.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "07:41"
+        },
+        {
+          "title": "At least 11 dead, more than 1,700 injured in blasts at explosives factory",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+          "published_at": "03:20"
+        },
+        {
+          "title": "Blasts at Serbian explosives factory kill at least 11, injure hundreds",
           "source_name": "Sydney Morning Herald",
           "url": "https://www.smh.com.au/world/europe/huge-blast-at-serbian-explosives-factory-injures-many-forcing-evacuations-20261212-p61lyz.html?ref=rss&utm_medium=rss&utm_source=rss_world",
           "published_at": "13:06"
@@ -82,244 +156,185 @@
           "source_name": "ABC News",
           "url": "https://abcnews.com/International/wireStory/huge-blast-serbian-explosives-factory-injures-forcing-evacuations-138867034",
           "published_at": "11:30"
-        },
-        {
-          "title": "Massive blast at Serbian explosives factory leaves at least 11 dead, 1,600 injured and town evacuated",
-          "source_name": "CBC",
-          "url": "https://www.cbc.ca/news/world/serbia-industrial-explosion-9.7458927?cmp=rss",
-          "published_at": "10:30"
-        },
-        {
-          "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
-          "source_name": "NPR",
-          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-          "published_at": "09:18"
-        },
-        {
-          "title": "Video shows smoke and damaged homes after huge blast at Serbian explosives factory",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/12/video-shows-smoke-and-damaged-homes-after-huge-blast-at-serbian-explosives-factory",
-          "published_at": "08:50"
-        },
-        {
-          "title": "🔴 Massive blast at Serbian explosives factory causes fatalities, injures hundreds",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/europe/20261212-massive-blast-at-serbian-explosives-factory-injures-many-forces-evacuations",
-          "published_at": "08:50"
-        },
-        {
-          "title": "Huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-          "published_at": "08:36"
-        },
-        {
-          "title": "Powerful blast at Serbian explosives factory injures many",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/powerful-blast-at-serbian-explosives-factory-injures-many-20261212-p61lyx.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "08:20"
-        },
-        {
-          "title": "Mass casualties feared as huge blast rips through Serbian explosives factory",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070",
-          "published_at": "07:25"
-        },
-        {
-          "title": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
-          "source_name": "NBC News",
-          "url": "https://www.nbcnews.com/world/europe/powerful-explosions-rip-industrial-area-serbia-rcna614184",
-          "published_at": "07:16"
-        },
-        {
-          "title": "About 300 injured in Serbian explosives factory blast, says Belgrade hospital doctor",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/massive-explosions-rip-through-industrial-area-in-serbia-belgrade-101797055156751.html",
-          "published_at": "06:05"
         }
       ]
     },
     {
-      "id": "world-35",
-      "title": "US Senate passes stopgap bill to avert weekend government shutdown",
-      "title_en": "US Senate passes stopgap bill to avert weekend government shutdown",
+      "id": "world-14",
+      "title": "Fundraiser for family of Chinese chef killed on NYC subway tops $12 million",
+      "title_en": "Fundraiser for family of Chinese chef killed on NYC subway tops $12 million",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWh4d0o0LTkxU3g2dkNDdXdHcWZCUzR2R3JOR1ZfcUdRaHd0ZVgyYlV1NGRnS0dmTzZrTklEUThndWR1b3BzSHBrYXFySUZMNWk5UDdmbkJIYmFKN044LThFUVc4ZTA2X3hoN2NyenFES1BEOU5vT0pBWm5ORlIyRVdtdE9pcGFJZmo2UjJuTldvNnIzMDZYUXBQQy1sTExvQ3FGemFOTjE?oc=5",
-      "category": "중동",
-      "primary_source": "Reuters",
-      "excerpt": "The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While Democrats failed to include restrictions on mili",
-      "excerpt_en": "The Republican-led ⁠US Senate passed legislation late Friday to avert a holiday-season government shutdown just hours before a midnight deadline. While Democrats failed to include restrictions on mili",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
+      "title_url": "https://www.bangkokpost.com/world/3371596/fundraiser-for-family-of-chinese-chef-killed-on-nyc-subway-tops-12-million",
+      "category": "아시아",
+      "primary_source": "Bangkok Post",
+      "excerpt": "NEW YORK - An online fundraiser for the family of Chinese chef Liang \"Jacky\" Jiecai, whose violent killing on the New York subway has sparked protests and international outrage, topped $12 million on ",
+      "excerpt_en": "NEW YORK - An online fundraiser for the family of Chinese chef Liang \"Jacky\" Jiecai, whose violent killing on the New York subway has sparked protests and international outrage, topped $12 million on ",
+      "excerpt_source": "Bangkok Post",
+      "excerpt_url": "https://www.bangkokpost.com/world/3371596/fundraiser-for-family-of-chinese-chef-killed-on-nyc-subway-tops-12-million",
       "translation_status": "failed",
-      "score": 89,
-      "score_breakdown": {
-        "article_score": 25,
-        "diversity_score": 20,
-        "major_score": 15,
-        "breaking_score": 4,
-        "time_score": 3,
-        "raw75": 67
-      },
-      "area_value": 6,
-      "article_count": 6,
-      "syndicated_count": 0,
-      "source_count": 5,
-      "sources": [
-        "BBC",
-        "Bangkok Post",
-        "France24",
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-12T02:06:18+09:00",
-      "latest_published_at": "2026-12-12T18:35:31+09:00",
-      "articles": [
-        {
-          "title": "Senate passes funding bill to avert US government shutdown",
-          "source_name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-          "published_at": "18:35"
-        },
-        {
-          "title": "US Senate passes bill to avert government shutdown, sending it to Trump",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
-          "published_at": "13:31"
-        },
-        {
-          "title": "US Senate votes to avert a shutdown, advancing House stopgap bill",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/senate-votes-to-avert-a-shutdown-advancing-house-stopgap-bill-101797046597920.html",
-          "published_at": "03:44"
-        },
-        {
-          "title": "US Congress passes funding bill to avert shutdown",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3371174/us-congress-passes-funding-bill-to-avert-shutdown",
-          "published_at": "03:15"
-        },
-        {
-          "title": "US Senate passes stopgap funding bill to avert Christmas shutdown",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
-          "published_at": "02:07"
-        },
-        {
-          "title": "US Senate passes stopgap bill to avert weekend government shutdown",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWh4d0o0LTkxU3g2dkNDdXdHcWZCUzR2R3JOR1ZfcUdRaHd0ZVgyYlV1NGRnS0dmTzZrTklEUThndWR1b3BzSHBrYXFySUZMNWk5UDdmbkJIYmFKN044LThFUVc4ZTA2X3hoN2NyenFES1BEOU5vT0pBWm5ORlIyRVdtdE9pcGFJZmo2UjJuTldvNnIzMDZYUXBQQy1sTExvQ3FGemFOTjE?oc=5",
-          "published_at": "02:06"
-        }
-      ]
-    },
-    {
-      "id": "world-37",
-      "title": "Data breaches hit European budget airlines including Ryanair, Jet2",
-      "title_en": "Data breaches hit European budget airlines including Ryanair, Jet2",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.scmp.com/news/world/europe/article/3377840/data-breach-hits-european-airlines-including-ryanair-wizz-air",
-      "category": "유럽",
-      "primary_source": "SCMP",
-      "excerpt": "The personal data ⁠of more than 575,000 passengers was stolen in cyberattacks reported on Friday at three budget airlines operating in Europe – Ryanair, Wizz Air and Jet2 – according to the companies ",
-      "excerpt_en": "The personal data ⁠of more than 575,000 passengers was stolen in cyberattacks reported on Friday at three budget airlines operating in Europe – Ryanair, Wizz Air and Jet2 – according to the companies ",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/europe/article/3377840/data-breach-hits-european-airlines-including-ryanair-wizz-air",
-      "translation_status": "failed",
-      "score": 89,
+      "score": 88,
       "score_breakdown": {
         "article_score": 22,
         "diversity_score": 20,
         "major_score": 15,
         "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 67
+        "time_score": 2,
+        "raw75": 66
       },
       "area_value": 4,
       "article_count": 4,
       "syndicated_count": 0,
       "source_count": 4,
       "sources": [
-        "ABC News",
-        "Channel News Asia",
+        "Bangkok Post",
+        "Hindustan Times",
         "Reuters",
-        "SCMP"
+        "Sky News"
       ],
-      "first_published_at": "2026-12-12T11:58:08+09:00",
-      "latest_published_at": "2026-12-12T16:32:28+09:00",
+      "first_published_at": "2026-12-12T21:21:00+09:00",
+      "latest_published_at": "2026-12-13T03:16:52+09:00",
       "articles": [
         {
-          "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/data-breaches-hit-european-budget-airlines-including-ryanair-and-jet2-6712216",
-          "published_at": "16:32"
-        },
-        {
-          "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
+          "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says",
           "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2l3UTZQbFVYWHBSSlZpZXhHMVJoWWMwU0UyRGFOV204QkM5cnM4bFFJb2lfNWNZenRoNEFiYmFRaEU0UWdqQXg4VWZjYVluYm5Pc1Z2ZXdYTk01el9JVWlxMVRQTmFIQkl1VXBGS1F4VUpWMnkzT1ZaWlpUMmt3dzZLOVpXdkw2V1ltTlk0UmY0VFhTQV9ZWHM3aGw1b0tQOGlpV1pac2hkV21FdFdTcXpNbDJrMy1xVWlfdEQxMjdOaUNXTW5IeVV3?oc=5",
-          "published_at": "15:51"
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOampfWmRkRjd4UmpYY0x1OU5FX2VGek9IOXh0RWtRR2FCekRwb19hTkRSSjRsWmpFQkMtQ1V5cHFkdzhBZExKdURYUS1HcGVxTFNVZDU1YmJzVjNfQzByRkV0TzJueDRGR2VTVXJXaF9YYS0takZacXdzc0pSN2xQSlBiaWZqZEQwQ0MwUHlCUjM2NGdTNFVLcENUUTd0bnpEXzA4NV9Ha0J4ejJ0YVp1OEY4NDRrdmZTRXhDSldn?oc=5",
+          "published_at": "03:16"
         },
         {
-          "title": "Airlines say data from over half a million customers has been compromised",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/airlines-data-half-million-customers-compromised-138868860",
-          "published_at": "12:50"
+          "title": "Family of Chinese chef killed in subway attack arrive in US, Trump confirms",
+          "source_name": "Sky News",
+          "url": "https://news.sky.com/story/family-of-chinese-chef-killed-in-subway-attack-arrive-in-us-trump-confirms-13623244",
+          "published_at": "00:59"
         },
         {
-          "title": "Data breaches hit European budget airlines including Ryanair, Jet2",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3377840/data-breach-hits-european-airlines-including-ryanair-wizz-air",
-          "published_at": "11:58"
+          "title": "Fundraiser for family of Chinese chef killed in New York tops $12 mn",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/fundraiser-for-family-of-chinese-chef-killed-in-new-york-tops-12-mn-101797121666638.html",
+          "published_at": "00:27"
+        },
+        {
+          "title": "Fundraiser for family of Chinese chef killed on NYC subway tops $12 million",
+          "source_name": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/world/3371596/fundraiser-for-family-of-chinese-chef-killed-on-nyc-subway-tops-12-million",
+          "published_at": "21:21"
         }
       ]
     },
     {
-      "id": "world-9",
-      "title": "World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
-      "title_en": "World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
+      "id": "world-193",
+      "title": "EXCLUSIVE: Former Balkan leader delivers grim Ukraine war prediction as Trump pushes for peace",
+      "title_en": "EXCLUSIVE: Former Balkan leader delivers grim Ukraine war prediction as Trump pushes for peace",
       "title_source": "earliest_pick",
-      "title_url": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii",
+      "title_url": "https://www.foxnews.com/world/exclusive-former-balkan-leader-delivers-grim-ukraine-war-prediction-trump-pushes-peace",
       "category": "유럽",
-      "primary_source": "SCMP",
-      "excerpt": "A British great-grandmother who held the record as the world’s oldest person has died aged 117. Ethel Caterham died in her sleep at a care home in Surrey on Thursday morning, according to LongeviQuest",
-      "excerpt_en": "A British great-grandmother who held the record as the world’s oldest person has died aged 117. Ethel Caterham died in her sleep at a care home in Surrey on Thursday morning, according to LongeviQuest",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii",
+      "primary_source": "Fox News",
+      "excerpt": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month.",
+      "excerpt_en": "The president's comments come after he said Friday that Putin had agreed to a ceasefire with Ukraine to mark the new year and Orthodox Christmas later this month.",
+      "excerpt_source": "CBS News",
+      "excerpt_url": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
       "translation_status": "failed",
-      "score": 85,
+      "score": 88,
+      "score_breakdown": {
+        "article_score": 22,
+        "diversity_score": 20,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 66
+      },
+      "area_value": 4,
+      "article_count": 4,
+      "syndicated_count": 0,
+      "source_count": 4,
+      "sources": [
+        "CBS News",
+        "Fox News",
+        "Hindustan Times",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-12T11:00:48+09:00",
+      "latest_published_at": "2026-12-12T20:18:37+09:00",
+      "articles": [
+        {
+          "title": "Trump says Ukraine war needs to end, confident Putin will stop escalations",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-ukraine-russia-war-putin-escalations/",
+          "published_at": "20:18"
+        },
+        {
+          "title": "Trump responds to Zelensky’s offer to visit Ukraine and insists Putin will ‘stop’ escalation",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/trump-putin-zelensky-ukraine-war-peace-negotiations-b3101676.html",
+          "published_at": "20:10"
+        },
+        {
+          "title": "Trump raises voice at Zelensky in tense call after Putin ceasefire announcement, clashes over Ukraine war claims: Report",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-raises-voice-at-zelensky-in-tense-call-after-putin-ceasefire-announcement-clashes-over-ukraine-war-claims-101797095334475.html",
+          "published_at": "17:49"
+        },
+        {
+          "title": "EXCLUSIVE: Former Balkan leader delivers grim Ukraine war prediction as Trump pushes for peace",
+          "source_name": "Fox News",
+          "url": "https://www.foxnews.com/world/exclusive-former-balkan-leader-delivers-grim-ukraine-war-prediction-trump-pushes-peace",
+          "published_at": "11:00"
+        }
+      ]
+    },
+    {
+      "id": "world-36",
+      "title": "World's oldest recorded person dies at 117",
+      "title_en": "World's oldest recorded person dies at 117",
+      "title_source": "earliest_pick",
+      "title_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWkx2S0FCOVFSZFZtN1R5WUh2QkRCLVdhYmtTXzNGeEVHSkQyR2liSXI2VWEycDdZZXdBTzRXX0JCOTVNY3BCV1NxZTdGUU5vZFVCRXc2aDJ3UHJ0OWlNRXEzaFVwVTBJWlMwbkZMdUpZQVRmTGVLM2J1VUlIbjRLNEFKNnJ2VmpSNkZN?oc=5",
+      "category": "유럽",
+      "primary_source": "Reuters",
+      "excerpt": "British supercentenarian Ethel Caterham, the world's oldest person, has died at the age of 117. Asked last year about the secret to her longevity, Caterham said: \"Never arguing with anyone. I listen a",
+      "excerpt_en": "British supercentenarian Ethel Caterham, the world's oldest person, has died at the age of 117. Asked last year about the secret to her longevity, Caterham said: \"Never arguing with anyone. I listen a",
+      "excerpt_source": "CBC",
+      "excerpt_url": "https://www.cbc.ca/news/world/world-oldest-person-ethel-caterham-obit-9.7459072?cmp=rss",
+      "translation_status": "failed",
+      "score": 84,
       "score_breakdown": {
         "article_score": 25,
         "diversity_score": 20,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 64
+        "time_score": 2,
+        "raw75": 63
       },
-      "area_value": 10,
-      "article_count": 10,
+      "area_value": 6,
+      "article_count": 6,
       "syndicated_count": 0,
-      "source_count": 10,
+      "source_count": 6,
       "sources": [
         "ABC News",
-        "ABC News Australia",
         "AP News",
-        "Bangkok Post",
         "CBC",
-        "DW",
         "Hindustan Times",
         "New York Times",
-        "Reuters",
-        "SCMP"
+        "Reuters"
       ],
-      "first_published_at": "2026-12-12T02:00:39+09:00",
-      "latest_published_at": "2026-12-12T17:57:48+09:00",
+      "first_published_at": "2026-12-12T11:14:14+09:00",
+      "latest_published_at": "2026-12-12T22:37:02+09:00",
       "articles": [
+        {
+          "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+          "source_name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
+          "published_at": "22:37"
+        },
         {
           "title": "World's oldest person dies at 117",
           "source_name": "ABC News",
           "url": "https://abcnews.com/International/wireStory/ethel-caterham-worlds-oldest-person-dies-117-title-138868417",
           "published_at": "17:57"
+        },
+        {
+          "title": "Ethel Caterham, the world’s oldest person, dies at 117; the title passes to an American",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUGc2eFM1YVQ2ejVKVXRrWjNsSVVEMVEwQS1YelJtMG53cTFOT3JtdDd2amRlR0RYX09YN1dXR3M2dmNpSlJ2eVdGSmFrZnBjNGNpbTBsczRlTENneVRTOHZ2WHBqdlUzbzdxcXpKb3M0R1JqZVBITEp2R3lwY2tHUkNsRnp4eXl1WFM5am9yd09qd3A4RWJudg?oc=5",
+          "published_at": "16:51"
         },
         {
           "title": "World's oldest person, British supercentenarian Ethel Caterham, dies at 117",
@@ -334,250 +349,25 @@
           "published_at": "11:43"
         },
         {
-          "title": "Ethel Caterham, world's oldest person, dies at 117",
-          "source_name": "DW",
-          "url": "https://www.dw.com/en/ethel-caterham-world-s-oldest-person-dies-at-117/a-80207786?maca=en-rss-en-all-1573-xml-mrss",
-          "published_at": "11:36"
-        },
-        {
           "title": "World's oldest recorded person dies at 117",
           "source_name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWkx2S0FCOVFSZFZtN1R5WUh2QkRCLVdhYmtTXzNGeEVHSkQyR2liSXI2VWEycDdZZXdBTzRXX0JCOTVNY3BCV1NxZTdGUU5vZFVCRXc2aDJ3UHJ0OWlNRXEzaFVwVTBJWlMwbkZMdUpZQVRmTGVLM2J1VUlIbjRLNEFKNnJ2VmpSNkZN?oc=5",
           "published_at": "11:14"
-        },
-        {
-          "title": "Ethel Caterham, the world’s oldest person, dies at 117; the title passes to an American",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUGc2eFM1YVQ2ejVKVXRrWjNsSVVEMVEwQS1YelJtMG53cTFOT3JtdDd2amRlR0RYX09YN1dXR3M2dmNpSlJ2eVdGSmFrZnBjNGNpbTBsczRlTENneVRTOHZ2WHBqdlUzbzdxcXpKb3M0R1JqZVBITEp2R3lwY2tHUkNsRnp4eXl1WFM5am9yd09qd3A4RWJudg?oc=5",
-          "published_at": "11:04"
-        },
-        {
-          "title": "Ethel Caterham, World’s Oldest Person, Dies at 117",
-          "source_name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
-          "published_at": "10:02"
-        },
-        {
-          "title": "World's oldest person dies aged 117",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-12/world-oldest-person-ethel-caterham-dies-117/107492780",
-          "published_at": "05:39"
-        },
-        {
-          "title": "World's oldest person Ethel Caterham dies at 117",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3371191/worlds-oldest-person-ethel-caterham-dies-at-117",
-          "published_at": "03:45"
-        },
-        {
-          "title": "World’s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii",
-          "published_at": "02:00"
         }
       ]
     },
     {
-      "id": "world-15",
-      "title": "Tributes pour in after death of Punch the monkey in Japan",
-      "title_en": "Tributes pour in after death of Punch the monkey in Japan",
+      "id": "world-34",
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "title_en": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
       "title_source": "earliest_pick",
-      "title_url": "https://www.cbsnews.com/video/tributes-pour-in-after-death-of-punch-the-monkey-in-japan/",
-      "category": "아시아",
-      "primary_source": "CBS News",
-      "excerpt": "ICHIKAWA, Japan - Hundreds of tearful fans gathered at a Japanese zoo on Saturday to mourn the sudden death of baby monkey Punch, who captured hearts worldwide with his search for companionship while ",
-      "excerpt_en": "ICHIKAWA, Japan - Hundreds of tearful fans gathered at a Japanese zoo on Saturday to mourn the sudden death of baby monkey Punch, who captured hearts worldwide with his search for companionship while ",
-      "excerpt_source": "Bangkok Post",
-      "excerpt_url": "https://www.bangkokpost.com/world/3371236/tearful-fans-mourn-death-of-beloved-monkey-punch",
-      "translation_status": "failed",
-      "score": 85,
-      "score_breakdown": {
-        "article_score": 25,
-        "diversity_score": 20,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 64
-      },
-      "area_value": 6,
-      "article_count": 6,
-      "syndicated_count": 0,
-      "source_count": 5,
-      "sources": [
-        "ABC News",
-        "Al Jazeera",
-        "Bangkok Post",
-        "CBS News",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-12T01:13:11+09:00",
-      "latest_published_at": "2026-12-12T16:10:54+09:00",
-      "articles": [
-        {
-          "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
-          "published_at": "16:10"
-        },
-        {
-          "title": "Tearful fans pray at Japanese zoo after Punch the monkey dies suddenly",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/tearful-fans-pray-japanese-zoo-after-punch-orphaned-138867322",
-          "published_at": "12:53"
-        },
-        {
-          "title": "Japan fans mourn death of Punch, the lonely monkey, with flowers",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0swWEZtUEJOTWhXclRNV3JUa3BKSDA0ZmxVa045bng3RUV4MnpzZHh2RkFRYmMwdUNPSmtHaW1GaHNES0lHVTNJNTdYYUR3ZDFpa3ZUeXd0TkIzakl0bnFnVTFNdmNfcGlvMkVpYWZjWGlrSVRuT0thNDlmTzBISXBYMUxjQVFQbHZndTNnT283VlczVkNRNFVGaGJaQQ?oc=5",
-          "published_at": "09:01"
-        },
-        {
-          "title": "Tearful fans mourn death of beloved monkey Punch",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3371236/tearful-fans-mourn-death-of-beloved-monkey-punch",
-          "published_at": "07:45"
-        },
-        {
-          "title": "Punch, the internet's favorite baby monkey, dies in Japan zoo",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/punch-the-monkey-dies-in-japan-zoo/",
-          "published_at": "01:46"
-        },
-        {
-          "title": "Tributes pour in after death of Punch the monkey in Japan",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/video/tributes-pour-in-after-death-of-punch-the-monkey-in-japan/",
-          "published_at": "01:13"
-        }
-      ]
-    },
-    {
-      "id": "world-104",
-      "title": "Belgian government collapses as king accepts prime minister’s resignation",
-      "title_en": "Belgian government collapses as king accepts prime minister’s resignation",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss",
-      "category": "기타",
-      "primary_source": "Al Jazeera",
-      "excerpt": "Belgian Prime Minister Bart De Wever resigned on Saturday after failing to break a budget deadlock that has plagued his government for more than a year, the Royal Palace said in a statement. “The prim",
-      "excerpt_en": "Belgian Prime Minister Bart De Wever resigned on Saturday after failing to break a budget deadlock that has plagued his government for more than a year, the Royal Palace said in a statement. “The prim",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/europe/article/3377850/belgiums-pm-quits-after-failing-break-budget-deadlock",
-      "translation_status": "failed",
-      "score": 85,
-      "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 20,
-        "major_score": 15,
-        "breaking_score": 4,
-        "time_score": 3,
-        "raw75": 64
-      },
-      "area_value": 4,
-      "article_count": 4,
-      "syndicated_count": 0,
-      "source_count": 4,
-      "sources": [
-        "ABC News Australia",
-        "Al Jazeera",
-        "SCMP",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-12T12:57:33+09:00",
-      "latest_published_at": "2026-12-12T16:15:14+09:00",
-      "articles": [
-        {
-          "title": "Belgian prime minister Bart De Wever quits over year-long budget deadlock",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/bart-de-wever-resigns-belgium-b3101638.html",
-          "published_at": "16:15"
-        },
-        {
-          "title": "Belgium’s PM quits after failing to break budget deadlock",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3377850/belgiums-pm-quits-after-failing-break-budget-deadlock",
-          "published_at": "14:44"
-        },
-        {
-          "title": "Belgian government collapses as PM resigns over budget deadlock",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428",
-          "published_at": "14:32"
-        },
-        {
-          "title": "Belgian government collapses as king accepts prime minister’s resignation",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss",
-          "published_at": "12:57"
-        }
-      ]
-    },
-    {
-      "id": "world-5",
-      "title": "UK Atomic Energy Authority hit by cyber incident",
-      "title_en": "UK Atomic Energy Authority hit by cyber incident",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/business/uk-atomic-energy-authority-hit-cyber-incident-6712016",
+      "title_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmxMdVVGWlNDR0FrQWNpNmJKdWUwSE5vV19GZlBSWnRMUnNxbW51UWxiU1R0YUNhR1F0YmZ4QVYtT1UwN2tjM3JxSldSUWQ2dzc5dkk3ZGZINThVVHNUYU14RHNESTg2SVRYTE92V1doSHNGdy1IQjNjZEU0aXNOUGRZbnpHdmkyVXMwTzhuX0cxakdGeXEzUjlmbjNnWTJvS0EzLUo2RGlKWlB0dGRsVw?oc=5",
       "category": "유럽",
-      "primary_source": "Channel News Asia",
-      "excerpt": "UK's cybersecurity agency working to assist the nuclear fusion research agency, which says its facilities remain secure.",
-      "excerpt_en": "UK's cybersecurity agency working to assist the nuclear fusion research agency, which says its facilities remain secure.",
-      "excerpt_source": "Al Jazeera",
-      "excerpt_url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
-      "translation_status": "failed",
-      "score": 80,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 9,
-        "time_score": 3,
-        "raw75": 60
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "Channel News Asia",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-12T12:53:19+09:00",
-      "latest_published_at": "2026-12-12T18:12:54+09:00",
-      "articles": [
-        {
-          "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
-          "published_at": "18:12"
-        },
-        {
-          "title": "UK Atomic Energy Authority hit by cyber incident",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU1ZMR3UxOEUyUFQ1RzJzSDdFODlza2F2TzhxSXFMS3c4YUNYczJnQmZNaERZQmNaSi1hMnlKT1dxS3hEUHZFeEZadW5qLTV0SnZiMFc2dWNEa2RMYjRFU3hlWkhuQzhDTndMbUxBY2Znc296OTg1bkJPOUxYTmwzTHpPTTY3YldNbklGTFh1YVVVWXpveUFmTUY5Qk9tNHk2V2pTcVF0ZHpxbE5zUkxicg?oc=5",
-          "published_at": "14:03"
-        },
-        {
-          "title": "UK Atomic Energy Authority hit by cyber incident",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/business/uk-atomic-energy-authority-hit-cyber-incident-6712016",
-          "published_at": "12:53"
-        }
-      ]
-    },
-    {
-      "id": "world-17",
-      "title": "Catalan separatist Puigdemont renews call for independence after return to Spain",
-      "title_en": "Catalan separatist Puigdemont renews call for independence after return to Spain",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
-      "category": "유럽",
-      "primary_source": "France24",
-      "excerpt": "Carles Puigdemont, who led Catalonia's failed 2017 bid for independence, returned to Spain on Saturday after nine years of self-imposed exile. He avoids arrest following a Spanish Supreme Court ruling",
-      "excerpt_en": "Carles Puigdemont, who led Catalonia's failed 2017 bid for independence, returned to Spain on Saturday after nine years of self-imposed exile. He avoids arrest following a Spanish Supreme Court ruling",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
+      "primary_source": "AP News",
+      "excerpt": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
+      "excerpt_en": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
+      "excerpt_source": "NPR",
+      "excerpt_url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
       "translation_status": "failed",
       "score": 80,
       "score_breakdown": {
@@ -588,31 +378,30 @@
         "time_score": 2,
         "raw75": 60
       },
-      "area_value": 5,
-      "article_count": 5,
+      "area_value": 4,
+      "article_count": 4,
       "syndicated_count": 0,
-      "source_count": 5,
+      "source_count": 4,
       "sources": [
         "ABC News",
         "AP News",
-        "France24",
         "NPR",
         "Reuters"
       ],
-      "first_published_at": "2026-12-12T09:48:44+09:00",
-      "latest_published_at": "2026-12-12T14:05:15+09:00",
+      "first_published_at": "2026-12-12T11:17:00+09:00",
+      "latest_published_at": "2026-12-12T21:39:46+09:00",
       "articles": [
+        {
+          "title": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5",
+          "published_at": "21:39"
+        },
         {
           "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
           "source_name": "NPR",
           "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
           "published_at": "14:05"
-        },
-        {
-          "title": "Catalan separatist Puigdemont returns from exile, vows to revive independence drive",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5",
-          "published_at": "14:03"
         },
         {
           "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
@@ -625,135 +414,81 @@
           "source_name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmxMdVVGWlNDR0FrQWNpNmJKdWUwSE5vV19GZlBSWnRMUnNxbW51UWxiU1R0YUNhR1F0YmZ4QVYtT1UwN2tjM3JxSldSUWQ2dzc5dkk3ZGZINThVVHNUYU14RHNESTg2SVRYTE92V1doSHNGdy1IQjNjZEU0aXNOUGRZbnpHdmkyVXMwTzhuX0cxakdGeXEzUjlmbjNnWTJvS0EzLUo2RGlKWlB0dGRsVw?oc=5",
           "published_at": "11:17"
-        },
-        {
-          "title": "Catalan separatist Puigdemont renews call for independence after return to Spain",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile",
-          "published_at": "09:48"
         }
       ]
     },
     {
-      "id": "world-42",
-      "title": "Ukraine-Russia war latest: Zelensky invites Trump to make first visit to Kyiv as Putin ‘agrees to holiday ceasefire’",
-      "title_en": "Ukraine-Russia war latest: Zelensky invites Trump to make first visit to Kyiv as Putin ‘agrees to holiday ceasefire’",
+      "id": "world-63",
+      "title": "Senate avoids government shutdown with last-minute bill, pending Trump’s signature",
+      "title_en": "Senate avoids government shutdown with last-minute bill, pending Trump’s signature",
       "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-zelensky-putin-trump-news-b3101606.html",
-      "category": "유럽",
+      "title_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-senate-government-shutdown-b3101628.html",
+      "category": "미국",
       "primary_source": "The Independent",
-      "excerpt": "Trump says Putin has agreed to a short ceasefire in the Ukraine war over New Year and Orthodox Christmas, but the deal is not final yet.",
-      "excerpt_en": "Trump says Putin has agreed to a short ceasefire in the Ukraine war over New Year and Orthodox Christmas, but the deal is not final yet.",
+      "excerpt": "The funding bill sets up another spending battle in March, when Democrats are expected to control both chambers following their November midterm gains.",
+      "excerpt_en": "The funding bill sets up another spending battle in March, when Democrats are expected to control both chambers following their November midterm gains.",
       "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/trump-raises-voice-at-zelensky-in-tense-call-after-putin-ceasefire-announcement-clashes-over-ukraine-war-claims-101797095334475.html",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/trump-signs-bill-averting-government-shutdown-extends-federal-funding-deadline-to-march-101797109860804.html",
       "translation_status": "failed",
       "score": 77,
       "score_breakdown": {
-        "article_score": 18,
+        "article_score": 22,
         "diversity_score": 15,
         "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
+        "breaking_score": 4,
+        "time_score": 2,
         "raw75": 58
       },
-      "area_value": 3,
-      "article_count": 3,
+      "area_value": 4,
+      "article_count": 4,
       "syndicated_count": 0,
       "source_count": 3,
       "sources": [
+        "BBC",
         "Hindustan Times",
-        "Reuters",
         "The Independent"
       ],
-      "first_published_at": "2026-12-12T13:45:01+09:00",
-      "latest_published_at": "2026-12-12T17:49:36+09:00",
+      "first_published_at": "2026-12-12T15:31:09+09:00",
+      "latest_published_at": "2026-12-12T21:20:51+09:00",
       "articles": [
         {
-          "title": "Trump raises voice at Zelensky in tense call after Putin ceasefire announcement, clashes over Ukraine war claims",
+          "title": "Trump signs bill averting government shutdown, extends federal funding deadline to March",
           "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-raises-voice-at-zelensky-in-tense-call-after-putin-ceasefire-announcement-clashes-over-ukraine-war-claims-101797095334475.html",
-          "published_at": "17:49"
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-signs-bill-averting-government-shutdown-extends-federal-funding-deadline-to-march-101797109860804.html",
+          "published_at": "21:20"
         },
         {
-          "title": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTlhTQXZtbFdmcWV3R3EzbzV6ZjBxWFNxbVpzd29aUTRBSU9wcGJ5ZmFjSzkwSEgxOGR0QWFlX2xXR01sektvVjEtVmJaVWl4SWtYcEpPXzNtdTRURS16Nng4akNHWEM1UXJ5YjV3bWJtRkZzRXR0dmhhRjZKcDNMdWdDMWotVGlkN2ZWQ25ES3lrWnNGemhqZVM0UURDOVNTQjZtSw?oc=5",
-          "published_at": "13:54"
-        },
-        {
-          "title": "Ukraine-Russia war latest: Zelensky invites Trump to make first visit to Kyiv as Putin ‘agrees to holiday ceasefire’",
+          "title": "Trump signs bill and says ‘there’ll be no shutdown’ after Senate comes to last-minute deal",
           "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-zelensky-putin-trump-news-b3101606.html",
-          "published_at": "13:45"
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-senate-government-shutdown-bill-b3101677.html",
+          "published_at": "18:49"
+        },
+        {
+          "title": "Senate passes funding bill to avert US government shutdown",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "published_at": "18:35"
+        },
+        {
+          "title": "Senate avoids government shutdown with last-minute bill, pending Trump’s signature",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-senate-government-shutdown-b3101628.html",
+          "published_at": "15:31"
         }
       ]
     },
     {
-      "id": "world-224",
-      "title": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
-      "title_en": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
+      "id": "world-32",
+      "title": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
+      "title_en": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
       "title_source": "earliest_pick",
-      "title_url": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
-      "category": "유럽",
-      "primary_source": "Fox News",
-      "excerpt": "Trump pressed Zelenskyy to reach a peace agreement with Russia during a phone call Friday. He questioned Kyiv's commitment and signalled no additional Patriot deliveries while urging negotiations with",
-      "excerpt_en": "Trump pressed Zelenskyy to reach a peace agreement with Russia during a phone call Friday. He questioned Kyiv's commitment and signalled no additional Patriot deliveries while urging negotiations with",
-      "excerpt_source": "Times of India",
-      "excerpt_url": "https://timesofindia.indiatimes.com/world/us/donald-trump-raises-voice-at-zelenskyy-in-tense-call-tells-him-to-negotiate-directly-with-putin-report/articleshow/136686981.cms",
-      "translation_status": "failed",
-      "score": 77,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 58
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "ABC News",
-        "Fox News",
-        "Times of India"
-      ],
-      "first_published_at": "2026-12-12T00:23:59+09:00",
-      "latest_published_at": "2026-12-12T17:54:47+09:00",
-      "articles": [
-        {
-          "title": "Trump raises voice at Zelenskyy in tense call, tells him to negotiate with Putin",
-          "source_name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/world/us/donald-trump-raises-voice-at-zelenskyy-in-tense-call-tells-him-to-negotiate-directly-with-putin-report/articleshow/136686981.cms",
-          "published_at": "17:54"
-        },
-        {
-          "title": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/zelenskyy-renews-invitation-trump-visit-ukraine-holiday-ceasefires-138867666",
-          "published_at": "10:46"
-        },
-        {
-          "title": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
-          "source_name": "Fox News",
-          "url": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
-          "published_at": "00:23"
-        }
-      ]
-    },
-    {
-      "id": "world-134",
-      "title": "Man kills one in ‘targeted attack’ at US mosque, police say",
-      "title_en": "Man kills one in ‘targeted attack’ at US mosque, police say",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.smh.com.au/world/north-america/man-kills-one-in-targeted-attack-at-us-mosque-police-say-20261212-p61lxf.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "category": "미국",
-      "primary_source": "Sydney Morning Herald",
-      "excerpt": "​A heavily armed gunman wearing ballistic armor with a swastika opened fire outside an Islamic centre in Milwaukee, killing one person and wounding another before he was shot dead by an observer. Poli",
-      "excerpt_en": "​A heavily armed gunman wearing ballistic armor with a swastika opened fire outside an Islamic centre in Milwaukee, killing one person and wounding another before he was shot dead by an observer. Poli",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque",
+      "title_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLVU5MXNHdzhzajhENFlvWENDa1hYaHVDeXZBYzAxT0hnaTZOdlNNc1pmX0tCRDJzazRNeXhqZ0dJc1hpdVVzR3VqdUs3bFlLN1MxWWFtbUR4LUE1QnB0dVV3bF90LS1MVTJYSGdZMXBQSEo3ODlKeFNHRmZUaVZfV3lsSmk0ZXowMW5uNDhjbF9KSTNVaEhyWGpXZnNLZ0JYMzY1dEMwMndwamJHeFd6dlFtUE0xZUVKQTlVeDZNN0cwV1pTNWFfaG5JRnRSSTg?oc=5",
+      "category": "중동",
+      "primary_source": "Reuters",
+      "excerpt": "Staff at Nasser Hospital said the boy was in critical condition with a piece of shrapnel in his back, close to his heart.",
+      "excerpt_en": "Staff at Nasser Hospital said the boy was in critical condition with a piece of shrapnel in his back, close to his heart.",
+      "excerpt_source": "CBS News",
+      "excerpt_url": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/",
       "translation_status": "failed",
       "score": 76,
       "score_breakdown": {
@@ -769,132 +504,240 @@
       "syndicated_count": 0,
       "source_count": 3,
       "sources": [
-        "Bangkok Post",
-        "France24",
-        "Sydney Morning Herald"
+        "AP News",
+        "CBS News",
+        "Reuters"
       ],
-      "first_published_at": "2026-12-12T00:43:02+09:00",
-      "latest_published_at": "2026-12-12T06:28:50+09:00",
+      "first_published_at": "2026-12-12T15:01:34+09:00",
+      "latest_published_at": "2026-12-12T18:29:00+09:00",
       "articles": [
         {
-          "title": "Gunman with swastika conducts deadly ‘targeted attack’ at US mosque",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque",
-          "published_at": "06:28"
+          "title": "A baby in Gaza is delivered alive but in critical condition after an Israeli strike kills his mother",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObktnRkZ1RllheTVUdE1hVl9Ec0xDb2VzVkNESm1wQkhZYnFPX1J6d01SZEV1RFd6dmd3S0dIOTBxeDBwa3BHVjhPRnpFM0RxVlZwZWhzVmVMZ0x5bkFtRDlGaFI3RHFHd3UzVjNjR3I4SHNlWnliMC1tOS1MY20wakZwX1RKd2V5RHpXSVRRczZFSXUwc0lqMFBsTXI5bzlGNkgzdzNlTWJlWnFMUkV6dE1PYw?oc=5",
+          "published_at": "18:29"
         },
         {
-          "title": "Swastika-wearing gunman shot dead after US mosque killing",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3371155/swastikawearing-gunman-shot-dead-after-us-mosque-killing",
-          "published_at": "03:45"
+          "title": "Baby delivered alive after Israeli strike kills his parents in Gaza",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/",
+          "published_at": "16:34"
         },
         {
-          "title": "Man kills one in ‘targeted attack’ at US mosque, police say",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/north-america/man-kills-one-in-targeted-attack-at-us-mosque-police-say-20261212-p61lxf.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "00:43"
+          "title": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLVU5MXNHdzhzajhENFlvWENDa1hYaHVDeXZBYzAxT0hnaTZOdlNNc1pmX0tCRDJzazRNeXhqZ0dJc1hpdVVzR3VqdUs3bFlLN1MxWWFtbUR4LUE1QnB0dVV3bF90LS1MVTJYSGdZMXBQSEo3ODlKeFNHRmZUaVZfV3lsSmk0ZXowMW5uNDhjbF9KSTNVaEhyWGpXZnNLZ0JYMzY1dEMwMndwamJHeFd6dlFtUE0xZUVKQTlVeDZNN0cwV1pTNWFfaG5JRnRSSTg?oc=5",
+          "published_at": "15:01"
         }
       ]
     },
     {
-      "id": "world-55",
-      "title": "US Senate passes bill to keep government open, sends it to Trump",
-      "title_en": "US Senate passes bill to keep government open, sends it to Trump",
+      "id": "world-62",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "title_en": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "title_source": "earliest_pick",
-      "title_url": "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump",
+      "title_url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
       "category": "유럽",
-      "primary_source": "SCMP",
-      "excerpt": "The Senate has passed stopgap legislation to keep the government open, averting a shutdown just hours before a midnight deadline. The bill funds most agencies through March 19, and will now go to Pres",
-      "excerpt_en": "The Senate has passed stopgap legislation to keep the government open, averting a shutdown just hours before a midnight deadline. The bill funds most agencies through March 19, and will now go to Pres",
+      "primary_source": "BBC",
+      "excerpt": "The personal data ⁠of more than 575,000 passengers was stolen in cyberattacks reported on Friday at three budget airlines operating in Europe – Ryanair, Wizz Air and Jet2 – according to the companies ",
+      "excerpt_en": "The personal data ⁠of more than 575,000 passengers was stolen in cyberattacks reported on Friday at three budget airlines operating in Europe – Ryanair, Wizz Air and Jet2 – according to the companies ",
       "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump",
+      "excerpt_url": "https://www.scmp.com/news/world/europe/article/3377840/data-breach-hits-european-airlines-including-ryanair-wizz-air",
       "translation_status": "failed",
-      "score": 72,
+      "score": 76,
       "score_breakdown": {
         "article_score": 18,
         "diversity_score": 15,
         "major_score": 15,
-        "breaking_score": 4,
+        "breaking_score": 7,
         "time_score": 2,
-        "raw75": 54
+        "raw75": 57
       },
       "area_value": 3,
       "article_count": 3,
       "syndicated_count": 0,
       "source_count": 3,
       "sources": [
-        "AP News",
-        "SCMP",
-        "The Independent"
+        "BBC",
+        "Bangkok Post",
+        "SCMP"
       ],
-      "first_published_at": "2026-12-12T02:49:09+09:00",
-      "latest_published_at": "2026-12-12T15:31:09+09:00",
+      "first_published_at": "2026-12-12T11:14:55+09:00",
+      "latest_published_at": "2026-12-12T22:26:00+09:00",
       "articles": [
         {
-          "title": "Senate avoids government shutdown with last-minute bill, pending Trump’s signature",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-senate-government-shutdown-b3101628.html",
-          "published_at": "15:31"
+          "title": "Data breach hits European airlines such as Ryanair, Wizz Air",
+          "source_name": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/world/3371470/data-breach-hits-european-airlines-such-as-ryanair-wizz-air",
+          "published_at": "22:26"
         },
         {
-          "title": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYkZKTUlJOXFIdDNneG9RaXkwbVRYWUlnV0h3NkpJaWZ1VTF5WFlMcVM2R1JOY29BMFZUMUI3SnZScVJVaGJLY2Q2dmxUM3Z0Sk1TWTdyVDhqWU5KQzUxREVVdDhKclFGUkVpM3kyRlZoTy1lLXNFQkVuU1FkQTBSYUowM0JlQW5Ebklwb1dfTS1jS0hyUHhmbkxjVV9Pa1hxVFZEVlJsQW02bVk?oc=5",
-          "published_at": "02:55"
-        },
-        {
-          "title": "US Senate passes bill to keep government open, sends it to Trump",
+          "title": "Data breaches hit European budget airlines including Ryanair, Jet2",
           "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump",
-          "published_at": "02:49"
+          "url": "https://www.scmp.com/news/world/europe/article/3377840/data-breach-hits-european-airlines-including-ryanair-wizz-air",
+          "published_at": "11:58"
+        },
+        {
+          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "published_at": "11:14"
         }
       ]
     },
     {
-      "id": "world-1",
+      "id": "world-107",
+      "title": "Belgium’s PM quits after failing to break budget deadlock",
+      "title_en": "Belgium’s PM quits after failing to break budget deadlock",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.scmp.com/news/world/europe/article/3377850/belgiums-pm-quits-after-failing-break-budget-deadlock",
+      "category": "기타",
+      "primary_source": "SCMP",
+      "excerpt": "Belgian Prime Minister Bart De Wever resigned on Saturday after failing to break a budget deadlock that has plagued his government for more than a year, the Royal Palace said in a statement. “The prim",
+      "excerpt_en": "Belgian Prime Minister Bart De Wever resigned on Saturday after failing to break a budget deadlock that has plagued his government for more than a year, the Royal Palace said in a statement. “The prim",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/world/europe/article/3377850/belgiums-pm-quits-after-failing-break-budget-deadlock",
+      "translation_status": "failed",
+      "score": 71,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 15,
+        "breaking_score": 4,
+        "time_score": 1,
+        "raw75": 53
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "DW",
+        "SCMP",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-12T14:44:12+09:00",
+      "latest_published_at": "2026-12-12T16:41:00+09:00",
+      "articles": [
+        {
+          "title": "Belgium: Prime Minister Bart de Wever resigns over budget impasse",
+          "source_name": "DW",
+          "url": "https://www.dw.com/en/belgium-prime-minister-bart-de-wever-resigns-over-budget-impasse/a-80209316?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "16:41"
+        },
+        {
+          "title": "Belgian prime minister Bart De Wever quits over year-long budget deadlock",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/bart-de-wever-resigns-belgium-b3101638.html",
+          "published_at": "16:15"
+        },
+        {
+          "title": "Belgium’s PM quits after failing to break budget deadlock",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3377850/belgiums-pm-quits-after-failing-break-budget-deadlock",
+          "published_at": "14:44"
+        }
+      ]
+    },
+    {
+      "id": "world-10",
+      "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
+      "title_en": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-101797098131735.html",
+      "category": "아시아",
+      "primary_source": "Hindustan Times",
+      "excerpt": "The United States is set to sign a trade agreement with Vietnam at next week's G20 summit, with negotiators also nearing a deal with India, White House officials said. No announcements are expected on",
+      "excerpt_en": "The United States is set to sign a trade agreement with Vietnam at next week's G20 summit, with negotiators also nearing a deal with India, White House officials said. No announcements are expected on",
+      "excerpt_source": "Channel News Asia",
+      "excerpt_url": "https://www.channelnewsasia.com/asia/trump-plans-vietnam-trade-agreement-g20-india-talks-make-progress-6712621",
+      "translation_status": "failed",
+      "score": 68,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 51
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "Channel News Asia",
+        "Hindustan Times",
+        "Reuters"
+      ],
+      "first_published_at": "2026-12-12T17:58:58+09:00",
+      "latest_published_at": "2026-12-13T01:57:29+09:00",
+      "articles": [
+        {
+          "title": "Trump plans Vietnam trade agreement at G20 as India talks make progress",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/asia/trump-plans-vietnam-trade-agreement-g20-india-talks-make-progress-6712621",
+          "published_at": "01:57"
+        },
+        {
+          "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+          "published_at": "20:00"
+        },
+        {
+          "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-to-sign-trade-deal-with-vietnam-during-g20-summit-white-house-says-101797098131735.html",
+          "published_at": "17:58"
+        }
+      ]
+    },
+    {
+      "id": "world-102",
       "title": "Trump, Xi Jinping to have dinner after  G20 Summit in Miami: White House",
       "title_en": "Trump, Xi Jinping to have dinner after  G20 Summit in Miami: White House",
       "title_source": "earliest_pick",
       "title_url": "https://www.hindustantimes.com/world-news/us-news/trump-xi-jinping-to-have-dinner-after-g20-summit-in-miami-white-house-101797090859452.html",
       "category": "아시아",
       "primary_source": "Hindustan Times",
-      "excerpt": "Trump will host Xi Jinping for dinner in Miami after the G20 summit on Tuesday. The leaders will discuss trade and consider extending their truce, which expires on January 10. They will address rare e",
-      "excerpt_en": "Trump will host Xi Jinping for dinner in Miami after the G20 summit on Tuesday. The leaders will discuss trade and consider extending their truce, which expires on January 10. They will address rare e",
-      "excerpt_source": "Times of India",
-      "excerpt_url": "https://timesofindia.indiatimes.com/world/us/fair-and-reciprocal-trump-to-host-xi-for-dinner-after-g20-summit-in-miami/articleshow/136684528.cms",
+      "excerpt": "DORAL, United States - As US President Donald Trump prepares to meet Chinese leader Xi Jinping on the sidelines of G20 talks, the two sides are seeking to extend their trade truce ahead of a potential",
+      "excerpt_en": "DORAL, United States - As US President Donald Trump prepares to meet Chinese leader Xi Jinping on the sidelines of G20 talks, the two sides are seeking to extend their trade truce ahead of a potential",
+      "excerpt_source": "Bangkok Post",
+      "excerpt_url": "https://www.bangkokpost.com/world/3371644/trump-xi-to-seek-stability-ahead-of-rockier-2027",
       "translation_status": "failed",
-      "score": 69,
+      "score": 68,
       "score_breakdown": {
         "article_score": 18,
         "diversity_score": 15,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 52
+        "time_score": 2,
+        "raw75": 51
       },
       "area_value": 3,
       "article_count": 3,
       "syndicated_count": 0,
       "source_count": 3,
       "sources": [
-        "Hindustan Times",
-        "Reuters",
-        "Times of India"
+        "Bangkok Post",
+        "DW",
+        "Hindustan Times"
       ],
       "first_published_at": "2026-12-12T15:56:57+09:00",
-      "latest_published_at": "2026-12-12T16:23:57+09:00",
+      "latest_published_at": "2026-12-13T02:01:00+09:00",
       "articles": [
         {
-          "title": "Trump to host Xi for dinner at end of G20 summit",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
-          "published_at": "16:23"
+          "title": "G20 summit: US downplays expectations for Trump-Xi dinner",
+          "source_name": "DW",
+          "url": "https://www.dw.com/en/g20-summit-us-downplays-expectations-for-trump-xi-dinner/a-80210928?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "02:01"
         },
         {
-          "title": "'Fair and reciprocal': Trump to host Xi for dinner after G20 summit in Miami",
-          "source_name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/world/us/fair-and-reciprocal-trump-to-host-xi-for-dinner-after-g20-summit-in-miami/articleshow/136684528.cms",
-          "published_at": "16:01"
+          "title": "Trump, Xi to seek stability ahead of rockier 2027",
+          "source_name": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/world/3371644/trump-xi-to-seek-stability-ahead-of-rockier-2027",
+          "published_at": "01:45"
         },
         {
           "title": "Trump, Xi Jinping to have dinner after  G20 Summit in Miami: White House",
@@ -905,26 +748,26 @@
       ]
     },
     {
-      "id": "world-213",
-      "title": "Nationwide protests take place after far right takes power in German state",
-      "title_en": "Nationwide protests take place after far right takes power in German state",
+      "id": "world-216",
+      "title": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest",
+      "title_en": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest",
       "title_source": "earliest_pick",
-      "title_url": "https://abcnews.com/International/wireStory/nationwide-protests-place-after-takes-power-german-state-138870606",
-      "category": "유럽",
-      "primary_source": "ABC News",
-      "excerpt": "Thousands of people protested across Germany after Ulrich Siegmund of the AfD won Saxony-Anhalt’s governorship. Demonstrations organised by Campact and civic groups took place in 40 locations, includi",
-      "excerpt_en": "Thousands of people protested across Germany after Ulrich Siegmund of the AfD won Saxony-Anhalt’s governorship. Demonstrations organised by Campact and civic groups took place in 40 locations, includi",
-      "excerpt_source": "Times of India",
-      "excerpt_url": "https://timesofindia.indiatimes.com/world/europe/never-again-thousands-protest-across-germany-after-far-right-afd-candidate-wins-historic-election/articleshow/136685661.cms",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/new-law-bans-japanese-princess-from-becoming-empress-her-fans-are-taking-to-the-streets-to-protest-101797123667220.html",
+      "category": "아시아",
+      "primary_source": "Hindustan Times",
+      "excerpt": "Admirers of Japan’s beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday",
+      "excerpt_en": "Admirers of Japan’s beloved Princess Aiko have long hoped to see the only daughter of Emperor Naruhito and Empress Masako become empress someday",
+      "excerpt_source": "ABC News",
+      "excerpt_url": "https://abcnews.com/International/wireStory/new-law-bans-japanese-princess-becoming-empress-fans-138879845",
       "translation_status": "failed",
-      "score": 69,
+      "score": 68,
       "score_breakdown": {
         "article_score": 18,
         "diversity_score": 15,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 52
+        "time_score": 2,
+        "raw75": 51
       },
       "area_value": 3,
       "article_count": 3,
@@ -932,17 +775,165 @@
       "source_count": 3,
       "sources": [
         "ABC News",
-        "Euronews",
-        "Times of India"
+        "ABC News Australia",
+        "Hindustan Times"
       ],
-      "first_published_at": "2026-12-12T14:59:03+09:00",
-      "latest_published_at": "2026-12-12T17:11:25+09:00",
+      "first_published_at": "2026-12-13T01:01:06+09:00",
+      "latest_published_at": "2026-12-13T03:22:01+09:00",
       "articles": [
         {
-          "title": "Thousands protest across Germany after far-right AfD candidate becomes governor",
-          "source_name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/world/europe/never-again-thousands-protest-across-germany-after-far-right-afd-candidate-wins-historic-election/articleshow/136685661.cms",
-          "published_at": "17:11"
+          "title": "Protesters take to streets over new law banning Japanese princess from throne",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-13/japan-princess-aiko-s-fans-protest-laws-that-prevent-her-rule/107494060",
+          "published_at": "03:22"
+        },
+        {
+          "title": "New law bans Japanese princess from becoming empress. Her fans protest in the streets",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/new-law-bans-japanese-princess-becoming-empress-fans-138879845",
+          "published_at": "01:50"
+        },
+        {
+          "title": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/new-law-bans-japanese-princess-from-becoming-empress-her-fans-are-taking-to-the-streets-to-protest-101797123667220.html",
+          "published_at": "01:01"
+        }
+      ]
+    },
+    {
+      "id": "world-91",
+      "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+      "title_en": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
+      "category": "기타",
+      "primary_source": "Al Jazeera",
+      "excerpt": "Nashville police have increased patrols around mosques and are in contact with local Muslim leaders after a targeted shooting at a Milwaukee Islamic centre.",
+      "excerpt_en": "Nashville police have increased patrols around mosques and are in contact with local Muslim leaders after a targeted shooting at a Milwaukee Islamic centre.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/milwaukee-shooting-update-police-increase-patrolling-around-nashville-mosques-as-local-muslim-community-understandably-concerned-101797140760071.html",
+      "translation_status": "failed",
+      "score": 63,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 47
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2026-12-12T21:41:21+09:00",
+      "latest_published_at": "2026-12-13T06:22:52+09:00",
+      "articles": [
+        {
+          "title": "Milwaukee shooting update: Police increase patrolling around Nashville mosques as local Muslim community ‘understandably concerned’",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/milwaukee-shooting-update-police-increase-patrolling-around-nashville-mosques-as-local-muslim-community-understandably-concerned-101797140760071.html",
+          "published_at": "06:22"
+        },
+        {
+          "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
+          "published_at": "21:41"
+        }
+      ]
+    },
+    {
+      "id": "world-12",
+      "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+      "title_en": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+      "title_source": "earliest_pick",
+      "title_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
+      "category": "중동",
+      "primary_source": "Reuters",
+      "excerpt": "IRAN-CRISIS-SAUDI-YEMEN:Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+      "excerpt_en": "IRAN-CRISIS-SAUDI-YEMEN:Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthi-run-agency-says-101797100521865.html",
+      "translation_status": "failed",
+      "score": 61,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 46
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Hindustan Times",
+        "Reuters"
+      ],
+      "first_published_at": "2026-12-12T18:34:20+09:00",
+      "latest_published_at": "2026-12-12T18:35:21+09:00",
+      "articles": [
+        {
+          "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthi-run-agency-says-101797100521865.html",
+          "published_at": "18:35"
+        },
+        {
+          "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
+          "published_at": "18:34"
+        }
+      ]
+    },
+    {
+      "id": "world-90",
+      "title": "Nationwide protests take place after far right takes power in German state",
+      "title_en": "Nationwide protests take place after far right takes power in German state",
+      "title_source": "earliest_pick",
+      "title_url": "https://abcnews.com/International/wireStory/nationwide-protests-place-after-takes-power-german-state-138870606",
+      "category": "유럽",
+      "primary_source": "ABC News",
+      "excerpt": "Thousands took to the streets of Rome and Berlin, protesting against Giorgia Meloni's government in Italy and the election of Germany's first far-right state premier since the second world war.",
+      "excerpt_en": "Thousands took to the streets of Rome and Berlin, protesting against Giorgia Meloni's government in Italy and the election of Germany's first far-right state premier since the second world war.",
+      "excerpt_source": "Euronews",
+      "excerpt_url": "https://www.euronews.com/video/2026/12/12/mass-protests-in-rome-and-berlin-over-italys-government-and-germanys-far-right",
+      "translation_status": "failed",
+      "score": 61,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 10,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 46
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "ABC News",
+        "Al Jazeera",
+        "Euronews"
+      ],
+      "first_published_at": "2026-12-12T14:59:03+09:00",
+      "latest_published_at": "2026-12-12T22:55:58+09:00",
+      "articles": [
+        {
+          "title": "Tens of thousands rally against far-right AfD across Germany",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss",
+          "published_at": "22:55"
         },
         {
           "title": "Mass protests in Rome and Berlin over Italy's government and Germany's far right",
@@ -959,274 +950,120 @@
       ]
     },
     {
-      "id": "world-227",
-      "title": "Ukrainian general among 4 killed in Kyiv car bombing",
-      "title_en": "Ukrainian general among 4 killed in Kyiv car bombing",
+      "id": "world-129",
+      "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+      "title_en": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
       "title_source": "earliest_pick",
-      "title_url": "https://www.cbsnews.com/video/ukrainian-general-among-4-killed-in-kyiv-car-bombing/",
-      "category": "유럽",
-      "primary_source": "CBS News",
-      "excerpt": "A car bombing in central Kyiv has left four people dead, including a high-ranking Ukrainian commander, in an attack Russia described as an “overdue response”.",
-      "excerpt_en": "A car bombing in central Kyiv has left four people dead, including a high-ranking Ukrainian commander, in an attack Russia described as an “overdue response”.",
-      "excerpt_source": "Sydney Morning Herald",
-      "excerpt_url": "https://www.smh.com.au/world/four-dead-including-decorated-ukrainian-commander-in-kyiv-car-bomb-attack-20261212-p61lyt.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "title_url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+      "category": "기타",
+      "primary_source": "New York Times",
+      "excerpt": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.",
+      "excerpt_en": "It was not immediately clear what caused the huge multiple explosions at a TNT plant near Belgrade, but officials said that sabotage could yet not be ruled out.",
+      "excerpt_source": "New York Times",
+      "excerpt_url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
       "translation_status": "failed",
-      "score": 69,
+      "score": 61,
       "score_breakdown": {
-        "article_score": 18,
+        "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 7,
         "time_score": 2,
-        "raw75": 52
+        "raw75": 46
       },
-      "area_value": 3,
-      "article_count": 3,
+      "area_value": 2,
+      "article_count": 2,
       "syndicated_count": 0,
       "source_count": 2,
-      "sources": [
-        "CBS News",
-        "Sydney Morning Herald"
-      ],
-      "first_published_at": "2026-12-12T01:10:06+09:00",
-      "latest_published_at": "2026-12-12T07:26:58+09:00",
-      "articles": [
-        {
-          "title": "Four dead, including decorated Ukrainian commander in Kyiv car bomb attack",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/four-dead-including-decorated-ukrainian-commander-in-kyiv-car-bomb-attack-20261212-p61lyt.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "07:26"
-        },
-        {
-          "title": "Ukrainian general among 4 people killed in Kyiv car explosion",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/",
-          "published_at": "01:40"
-        },
-        {
-          "title": "Ukrainian general among 4 killed in Kyiv car bombing",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/video/ukrainian-general-among-4-killed-in-kyiv-car-bombing/",
-          "published_at": "01:10"
-        }
-      ]
-    },
-    {
-      "id": "world-190",
-      "title": "Malaysia’s Sarawak election: ruling coalition strolls to landslide",
-      "title_en": "Malaysia’s Sarawak election: ruling coalition strolls to landslide",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.scmp.com/week-asia/politics/article/3377732/malaysias-oil-rich-sarawak-votes-ruling-coalition-eyes-another-landslide",
-      "category": "기타",
-      "primary_source": "SCMP",
-      "excerpt": "The governing coalition in Malaysia’s Borneo state of Sarawak won a near clean sweep of state assembly seats in a poll held on Saturday, as it extended its political hold on one of the country’s wealt",
-      "excerpt_en": "The governing coalition in Malaysia’s Borneo state of Sarawak won a near clean sweep of state assembly seats in a poll held on Saturday, as it extended its political hold on one of the country’s wealt",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/week-asia/politics/article/3377732/malaysias-oil-rich-sarawak-votes-ruling-coalition-eyes-another-landslide",
-      "translation_status": "failed",
-      "score": 65,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 10,
-        "breaking_score": 4,
-        "time_score": 2,
-        "raw75": 49
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
       "sources": [
         "ABC News Australia",
-        "Channel News Asia",
-        "SCMP"
+        "New York Times"
       ],
-      "first_published_at": "2026-12-12T01:00:09+09:00",
-      "latest_published_at": "2026-12-12T14:36:00+09:00",
+      "first_published_at": "2026-12-12T19:41:31+09:00",
+      "latest_published_at": "2026-12-13T03:11:10+09:00",
       "articles": [
         {
-          "title": "Incumbent GPS cements Sarawak dominance with landslide state election win",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/asia/malaysia-sarawak-election-gps-gabungan-parti-sarawak-abang-johari-6711976",
-          "published_at": "14:36"
-        },
-        {
-          "title": "Two more wins for the Liberals in Victorian election",
+          "title": "Serbian government not ruling out sabotage after deadly explosion",
           "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-12/liberals-win-sunbury-victoria-election/107493222",
-          "published_at": "11:35"
+          "url": "https://www.abc.net.au/news/2026-12-13/what-we-know-serbia-prva-iskra-explosion-why-it-matters/107493994",
+          "published_at": "03:11"
         },
         {
-          "title": "Malaysia’s Sarawak election: ruling coalition strolls to landslide",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/week-asia/politics/article/3377732/malaysias-oil-rich-sarawak-votes-ruling-coalition-eyes-another-landslide",
-          "published_at": "01:00"
+          "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+          "source_name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+          "published_at": "19:41"
         }
       ]
     },
     {
-      "id": "world-33",
-      "title": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen",
-      "title_en": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen",
+      "id": "world-89",
+      "title": "GiveSendGo co-founder Jacob Wells explains takedown of fundraiser for Milwaukee mosque shooter: ‘It crossed the line’",
+      "title_en": "GiveSendGo co-founder Jacob Wells explains takedown of fundraiser for Milwaukee mosque shooter: ‘It crossed the line’",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
-      "category": "중동",
-      "primary_source": "Reuters",
-      "excerpt": "IRAN-CRISIS-SAUDI-YEMEN:Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
-      "excerpt_en": "IRAN-CRISIS-SAUDI-YEMEN:Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthi-run-agency-says-101797100521865.html",
-      "translation_status": "failed",
-      "score": 63,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 47
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-12T17:40:00+09:00",
-      "latest_published_at": "2026-12-12T18:35:21+09:00",
-      "articles": [
-        {
-          "title": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/dozens-killed-in-saudi-strike-on-detention-facility-in-yemen-houthi-run-agency-says-101797100521865.html",
-          "published_at": "18:35"
-        },
-        {
-          "title": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
-          "published_at": "17:40"
-        }
-      ]
-    },
-    {
-      "id": "world-63",
-      "title": "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza",
-      "title_en": "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObktnRkZ1RllheTVUdE1hVl9Ec0xDb2VzVkNESm1wQkhZYnFPX1J6d01SZEV1RFd6dmd3S0dIOTBxeDBwa3BHVjhPRnpFM0RxVlZwZWhzVmVMZ0x5bkFtRDlGaFI3RHFHd3UzVjNjR3I4SHNlWnliMC1tOS1MY20wakZwX1RKd2V5RHpXSVRRczZFSXUwc0lqMFBsTXI5bzlGNkgzdzNlTWJlWnFMUkV6dE1PYw?oc=5",
-      "category": "중동",
-      "primary_source": "AP News",
-      "excerpt": "Staff at Nasser Hospital said the boy was in critical condition with a piece of shrapnel in his back, close to his heart.",
-      "excerpt_en": "Staff at Nasser Hospital said the boy was in critical condition with a piece of shrapnel in his back, close to his heart.",
-      "excerpt_source": "CBS News",
-      "excerpt_url": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/",
-      "translation_status": "failed",
-      "score": 63,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 47
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "AP News",
-        "CBS News"
-      ],
-      "first_published_at": "2026-12-12T14:37:00+09:00",
-      "latest_published_at": "2026-12-12T16:34:15+09:00",
-      "articles": [
-        {
-          "title": "Baby delivered alive after Israeli strike kills his parents in Gaza",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/baby-delivered-alive-after-israeli-strike-kills-his-parents-gaza/",
-          "published_at": "16:34"
-        },
-        {
-          "title": "Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObktnRkZ1RllheTVUdE1hVl9Ec0xDb2VzVkNESm1wQkhZYnFPX1J6d01SZEV1RFd6dmd3S0dIOTBxeDBwa3BHVjhPRnpFM0RxVlZwZWhzVmVMZ0x5bkFtRDlGaFI3RHFHd3UzVjNjR3I4SHNlWnliMC1tOS1MY20wakZwX1RKd2V5RHpXSVRRczZFSXUwc0lqMFBsTXI5bzlGNkgzdzNlTWJlWnFMUkV6dE1PYw?oc=5",
-          "published_at": "14:37"
-        }
-      ]
-    },
-    {
-      "id": "world-47",
-      "title": "Israeli strikes kill 10 Palestinians in Gaza on PM Gadi Eisenkot’s first full day in office",
-      "title_en": "Israeli strikes kill 10 Palestinians in Gaza on PM Gadi Eisenkot’s first full day in office",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/israeli-strikes-kill-10-palestinians-in-gaza-on-pm-gadi-eisenkot-s-first-full-day-in-office-101797058413573.html",
-      "category": "중동",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/givesendgo-co-founder-jacob-wells-explains-takedown-of-fundraiser-for-milwaukee-mosque-shooter-kaiden-fritterer-101797092333441.html",
+      "category": "미국",
       "primary_source": "Hindustan Times",
-      "excerpt": "Among those killed in the strike was Musa Khaled Musa, a player for Gaza's local Khadamat Al-Maghazi basketball team.",
-      "excerpt_en": "Among those killed in the strike was Musa Khaled Musa, a player for Gaza's local Khadamat Al-Maghazi basketball team.",
+      "excerpt": "GiveSendGo co-founder Jacob Wells removed fundraiser for Milwaukee mosque shooting suspect’s family, citing rules against glorifying or rewarding violence.",
+      "excerpt_en": "GiveSendGo co-founder Jacob Wells removed fundraiser for Milwaukee mosque shooting suspect’s family, citing rules against glorifying or rewarding violence.",
       "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/israeli-strikes-kill-10-palestinians-in-gaza-on-pm-gadi-eisenkot-s-first-full-day-in-office-101797058413573.html",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/givesendgo-co-founder-jacob-wells-explains-takedown-of-fundraiser-for-milwaukee-mosque-shooter-kaiden-fritterer-101797092333441.html",
       "translation_status": "failed",
-      "score": 61,
+      "score": 57,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
-        "breaking_score": 7,
+        "breaking_score": 4,
         "time_score": 2,
-        "raw75": 46
+        "raw75": 43
       },
       "area_value": 2,
       "article_count": 2,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Hindustan Times",
-        "Reuters"
+        "Al Jazeera",
+        "Hindustan Times"
       ],
-      "first_published_at": "2026-12-12T08:43:46+09:00",
-      "latest_published_at": "2026-12-12T14:53:43+09:00",
+      "first_published_at": "2026-12-12T16:47:54+09:00",
+      "latest_published_at": "2026-12-12T23:35:36+09:00",
       "articles": [
         {
-          "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
-          "published_at": "14:53"
+          "title": "Trump condemns Milwaukee mosque shooting",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
+          "published_at": "23:35"
         },
         {
-          "title": "Israeli strikes kill 10 Palestinians in Gaza on PM Gadi Eisenkot’s first full day in office",
+          "title": "GiveSendGo co-founder Jacob Wells explains takedown of fundraiser for Milwaukee mosque shooter: ‘It crossed the line’",
           "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/israeli-strikes-kill-10-palestinians-in-gaza-on-pm-gadi-eisenkot-s-first-full-day-in-office-101797058413573.html",
-          "published_at": "08:43"
+          "url": "https://www.hindustantimes.com/world-news/us-news/givesendgo-co-founder-jacob-wells-explains-takedown-of-fundraiser-for-milwaukee-mosque-shooter-kaiden-fritterer-101797092333441.html",
+          "published_at": "16:47"
         }
       ]
     },
     {
-      "id": "world-65",
-      "title": "Death toll from strike on Houthi-run prison climbs to 41, and more Mideast news",
-      "title_en": "Death toll from strike on Houthi-run prison climbs to 41, and more Mideast news",
+      "id": "world-175",
+      "title": "Nicaraguan President Ortega is in hospital in serious condition, exiled news outlets say",
+      "title_en": "Nicaraguan President Ortega is in hospital in serious condition, exiled news outlets say",
       "title_source": "earliest_pick",
-      "title_url": "https://abcnews.com/International/wireStory/death-toll-strike-houthi-run-prison-climbs-41-138868235",
-      "category": "중동",
+      "title_url": "https://abcnews.com/International/wireStory/nicaraguan-president-ortega-hospital-condition-exiled-news-outlets-138872723",
+      "category": "기타",
       "primary_source": "ABC News",
-      "excerpt": "The death toll from an airstrike on a Houthi-run prison in Yemen climbed to 41 people Saturday, according to health authorities",
-      "excerpt_en": "The death toll from an airstrike on a Houthi-run prison in Yemen climbed to 41 people Saturday, according to health authorities",
-      "excerpt_source": "ABC News",
-      "excerpt_url": "https://abcnews.com/International/wireStory/death-toll-strike-houthi-run-prison-climbs-41-138868235",
+      "excerpt": "Nicaragua’s President Daniel Ortega was in hospital in a serious health condition on Friday, according to reports from two independent Nicaraguan media outlets operating in exile. The Nicaraguan gover",
+      "excerpt_en": "Nicaragua’s President Daniel Ortega was in hospital in a serious health condition on Friday, according to reports from two independent Nicaraguan media outlets operating in exile. The Nicaraguan gover",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/world/americas/article/3377854/nicaragua-president-ortega-hospital-amid-reports-health-crisis",
       "translation_status": "failed",
-      "score": 61,
+      "score": 57,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
-        "breaking_score": 7,
+        "breaking_score": 4,
         "time_score": 2,
-        "raw75": 46
+        "raw75": 43
       },
       "area_value": 2,
       "article_count": 2,
@@ -1234,184 +1071,37 @@
       "source_count": 2,
       "sources": [
         "ABC News",
-        "AP News"
+        "SCMP"
       ],
-      "first_published_at": "2026-12-12T11:42:16+09:00",
-      "latest_published_at": "2026-12-12T15:47:00+09:00",
+      "first_published_at": "2026-12-12T17:15:59+09:00",
+      "latest_published_at": "2026-12-12T20:47:54+09:00",
       "articles": [
         {
-          "title": "Death toll from strike on Houthi-run prison climbs to 57, and more Mideast news",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObVA0M21rakJyU2JJd3hyd093QWVMZGtTWmVldGxXbkIzNVl3blMyczhULXpWQkNDcW5fd3dwdWoyWkN1YXIxM2taLVVKNk1sNjMzZzltNWpFR0wyS1JLN2dfZVgtUVZlRWp5LWN6SkgtenVFMEtkUTNqSU54MHFvbXZ4QUgtTmI0LXFnQg?oc=5",
-          "published_at": "15:47"
+          "title": "Nicaragua President Ortega in hospital, amid reports of health crisis",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3377854/nicaragua-president-ortega-hospital-amid-reports-health-crisis",
+          "published_at": "20:47"
         },
         {
-          "title": "Death toll from strike on Houthi-run prison climbs to 41, and more Mideast news",
+          "title": "Nicaraguan President Ortega is in hospital in serious condition, exiled news outlets say",
           "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/death-toll-strike-houthi-run-prison-climbs-41-138868235",
-          "published_at": "11:42"
+          "url": "https://abcnews.com/International/wireStory/nicaraguan-president-ortega-hospital-condition-exiled-news-outlets-138872723",
+          "published_at": "17:15"
         }
       ]
     },
     {
-      "id": "world-207",
-      "title": "Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline",
-      "title_en": "Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline",
+      "id": "world-255",
+      "title": "Trump says US not considering Cuba attack 'quite yet' as Havana bolsters defences amid 'growing threat'",
+      "title_en": "Trump says US not considering Cuba attack 'quite yet' as Havana bolsters defences amid 'growing threat'",
       "title_source": "earliest_pick",
-      "title_url": "https://www.cbc.ca/news/world/houthi-attacks-saudi-arabia-riyadh-skyscrapers-9.7457627?cmp=rss",
-      "category": "중동",
-      "primary_source": "CBC",
-      "excerpt": "Shattered windows on Riyadh's iconic Kingdom Tower have become the latest symbol of a conflict Saudi Arabia can no longer contain. As Iran-backed Houthi strikes batter the Saudi economy and threaten C",
-      "excerpt_en": "Shattered windows on Riyadh's iconic Kingdom Tower have become the latest symbol of a conflict Saudi Arabia can no longer contain. As Iran-backed Houthi strikes batter the Saudi economy and threaten C",
-      "excerpt_source": "CBC",
-      "excerpt_url": "https://www.cbc.ca/news/world/houthi-attacks-saudi-arabia-riyadh-skyscrapers-9.7457627?cmp=rss",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "CBC",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-12T09:00:00+09:00",
-      "latest_published_at": "2026-12-12T11:08:15+09:00",
-      "articles": [
-        {
-          "title": "Inside the Houthi attacks on ‘safe haven’ Riyadh’s billion dollar skyscrapers",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/middle-east/houthis-saudi-arabia-skyscraper-strikes-riyadh-b3100557.html",
-          "published_at": "11:08"
-        },
-        {
-          "title": "Why Saudi Arabia is struggling to stop Houthi drones from hitting Riyadh's skyline",
-          "source_name": "CBC",
-          "url": "https://www.cbc.ca/news/world/houthi-attacks-saudi-arabia-riyadh-skyscrapers-9.7457627?cmp=rss",
-          "published_at": "09:00"
-        }
-      ]
-    },
-    {
-      "id": "world-225",
-      "title": "‘Holiday ceasefire’ called after Russian strikes on buses, car kill dozens in Ukraine",
-      "title_en": "‘Holiday ceasefire’ called after Russian strikes on buses, car kill dozens in Ukraine",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.smh.com.au/world/europe/absolutely-insane-dozens-killed-in-russian-bus-strikes-car-bombing-in-ukraine-20261212-p61lw6.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "category": "유럽",
-      "primary_source": "Sydney Morning Herald",
-      "excerpt": "Russia carried out a pair of deadly attacks in Ukraine Friday, including a car bombing that killed military leaders and civilians. President Trump continues to say there's hope for peace after speakin",
-      "excerpt_en": "Russia carried out a pair of deadly attacks in Ukraine Friday, including a car bombing that killed military leaders and civilians. President Trump continues to say there's hope for peace after speakin",
-      "excerpt_source": "CBS News",
-      "excerpt_url": "https://www.cbsnews.com/video/russian-car-bomb-attack-kills-civilians-military-leaders-ukraine/",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "CBS News",
-        "Sydney Morning Herald"
-      ],
-      "first_published_at": "2026-12-12T00:16:24+09:00",
-      "latest_published_at": "2026-12-12T14:17:35+09:00",
-      "articles": [
-        {
-          "title": "Russian car bomb attack kills civilians, military leaders in Ukraine",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/video/russian-car-bomb-attack-kills-civilians-military-leaders-ukraine/",
-          "published_at": "14:17"
-        },
-        {
-          "title": "‘Holiday ceasefire’ called after Russian strikes on buses, car kill dozens in Ukraine",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/europe/absolutely-insane-dozens-killed-in-russian-bus-strikes-car-bombing-in-ukraine-20261212-p61lw6.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "00:16"
-        }
-      ]
-    },
-    {
-      "id": "world-124",
-      "title": "Belgium government collapses, PM resigns after budget talks fail",
-      "title_en": "Belgium government collapses, PM resigns after budget talks fail",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
-      "category": "유럽",
-      "primary_source": "France24",
-      "excerpt": "Belgium’s government has collapsed after Prime Minister Bart De Wever submitted his resignation to the King on Saturday, according to the Royal Palace. The move follows weeks of disagreements within t",
-      "excerpt_en": "Belgium’s government has collapsed after Prime Minister Bart De Wever submitted his resignation to the King on Saturday, according to the Royal Palace. The move follows weeks of disagreements within t",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail",
-      "translation_status": "failed",
-      "score": 60,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 10,
-        "major_score": 10,
-        "breaking_score": 4,
-        "time_score": 3,
-        "raw75": 45
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Channel News Asia",
-        "France24"
-      ],
-      "first_published_at": "2026-12-12T15:04:37+09:00",
-      "latest_published_at": "2026-12-12T17:38:00+09:00",
-      "articles": [
-        {
-          "title": "Belgian government collapses: King accepts PM's resignation after budget talks fail",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail",
-          "published_at": "17:38"
-        },
-        {
-          "title": "Belgian government resigns after budget talks fail",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/belgian-prime-minister-resign-budget-talks-fail-6712281",
-          "published_at": "17:32"
-        },
-        {
-          "title": "Belgium government collapses, PM resigns after budget talks fail",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail",
-          "published_at": "15:04"
-        }
-      ]
-    },
-    {
-      "id": "world-198",
-      "title": "David Alston, Milwaukee mosque shooting victim, was a volunteer security guard killed by Kaiden Fitterer",
-      "title_en": "David Alston, Milwaukee mosque shooting victim, was a volunteer security guard killed by Kaiden Fitterer",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/david-alston-was-a-volunteer-security-guard-killed-by-kaiden-fitterer-in-milwaukee-mosque-shooting-101797040402138.html",
-      "category": "기타",
+      "title_url": "https://www.hindustantimes.com/world-news/trump-says-us-not-considering-cuba-attack-quite-yet-as-havana-bolsters-defences-amid-growing-threat-101797136120369.html",
+      "category": "미국",
       "primary_source": "Hindustan Times",
-      "excerpt": "The Milwaukee mosque shooting left one person dead, along with the 19-year-old gunman identified as Kaiden Fitterer.",
-      "excerpt_en": "The Milwaukee mosque shooting left one person dead, along with the 19-year-old gunman identified as Kaiden Fitterer.",
+      "excerpt": "The Trump administration has previously hinted that it could overthrow Cuba's ruling party, prompting Havana to step up defence preparations.",
+      "excerpt_en": "The Trump administration has previously hinted that it could overthrow Cuba's ruling party, prompting Havana to step up defence preparations.",
       "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/david-alston-was-a-volunteer-security-guard-killed-by-kaiden-fitterer-in-milwaukee-mosque-shooting-101797040402138.html",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/trump-says-us-not-considering-cuba-attack-quite-yet-as-havana-bolsters-defences-amid-growing-threat-101797136120369.html",
       "translation_status": "failed",
       "score": 56,
       "score_breakdown": {
@@ -1427,28 +1117,269 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Hindustan Times",
-        "The Independent"
+        "Channel News Asia",
+        "Hindustan Times"
       ],
-      "first_published_at": "2026-12-12T02:16:37+09:00",
-      "latest_published_at": "2026-12-12T17:16:50+09:00",
+      "first_published_at": "2026-12-13T04:34:27+09:00",
+      "latest_published_at": "2026-12-13T04:56:31+09:00",
       "articles": [
         {
-          "title": "Teen named as shooter in ‘targeted attack’ on Wisconsin mosque that left 1 victim dead as racist screed found",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/wisconsin-shooting-kaiden-fitterer-suspect-milwaukee-b3101642.html",
-          "published_at": "17:16"
+          "title": "Cuba boosts defences as Trump plays down reports of attack plans",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/cuba-boosts-defences-trump-plays-down-reports-attack-plans-6712771",
+          "published_at": "04:56"
         },
         {
-          "title": "David Alston, Milwaukee mosque shooting victim, was a volunteer security guard killed by Kaiden Fitterer",
+          "title": "Trump says US not considering Cuba attack 'quite yet' as Havana bolsters defences amid 'growing threat'",
           "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/david-alston-was-a-volunteer-security-guard-killed-by-kaiden-fitterer-in-milwaukee-mosque-shooting-101797040402138.html",
-          "published_at": "02:16"
+          "url": "https://www.hindustantimes.com/world-news/trump-says-us-not-considering-cuba-attack-quite-yet-as-havana-bolsters-defences-amid-growing-threat-101797136120369.html",
+          "published_at": "04:34"
+        }
+      ]
+    },
+    {
+      "id": "world-0",
+      "title": "Judge deals blow to Trump's Washington golf course project",
+      "title_en": "Judge deals blow to Trump's Washington golf course project",
+      "title_source": "earliest_pick",
+      "title_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRkZ3YkRfRXVFNkczYkV6dklFQzc1NEJUN2t3a0VOLWo2c2Nkc3haQnl5QU4tdEYtSnhCRjVLLTdUWWctNXU5UFJndjBoZ1Q5ZnppSlhJRHQ1VWVuTnpBeDZDdkN0VlJ1WDR1czN4NVYtTzdkcGxZYkpKYzl3cUlheVlIZWFaTk5Gc2RLMmxmSGRlZWZhRUFVTXNhaDh2QWtwZHc4MkFic2FLbms?oc=5",
+      "category": "미국",
+      "primary_source": "Reuters",
+      "excerpt": "Judge deals blow to Trump's Washington golf course project Reuters",
+      "excerpt_en": "Judge deals blow to Trump's Washington golf course project Reuters",
+      "excerpt_source": "Reuters",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRkZ3YkRfRXVFNkczYkV6dklFQzc1NEJUN2t3a0VOLWo2c2Nkc3haQnl5QU4tdEYtSnhCRjVLLTdUWWctNXU5UFJndjBoZ1Q5ZnppSlhJRHQ1VWVuTnpBeDZDdkN0VlJ1WDR1czN4NVYtTzdkcGxZYkpKYzl3cUlheVlIZWFaTk5Gc2RLMmxmSGRlZWZhRUFVTXNhaDh2QWtwZHc4MkFic2FLbms?oc=5",
+      "translation_status": "failed",
+      "score": 55,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 41
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Reuters",
+        "Times of India"
+      ],
+      "first_published_at": "2026-12-13T05:06:08+09:00",
+      "latest_published_at": "2026-12-13T06:09:29+09:00",
+      "articles": [
+        {
+          "title": "Trump’s plan to transform historic Washington golf course blocked by US judge",
+          "source_name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/us/trumps-plan-to-transform-historic-washington-golf-course-blocked-by-us-judge/articleshow/136695228.cms",
+          "published_at": "06:09"
+        },
+        {
+          "title": "Judge deals blow to Trump's Washington golf course project",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRkZ3YkRfRXVFNkczYkV6dklFQzc1NEJUN2t3a0VOLWo2c2Nkc3haQnl5QU4tdEYtSnhCRjVLLTdUWWctNXU5UFJndjBoZ1Q5ZnppSlhJRHQ1VWVuTnpBeDZDdkN0VlJ1WDR1czN4NVYtTzdkcGxZYkpKYzl3cUlheVlIZWFaTk5Gc2RLMmxmSGRlZWZhRUFVTXNhaDh2QWtwZHc4MkFic2FLbms?oc=5",
+          "published_at": "05:06"
         }
       ]
     },
     {
       "id": "world-2",
+      "title": "Escaped tiger from Indian zoo caught after massive search",
+      "title_en": "Escaped tiger from Indian zoo caught after massive search",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.abc.net.au/news/2026-12-13/indian-authorities-say-escaped-tiger-captured-drones-deployed/107494220",
+      "category": "아시아",
+      "primary_source": "ABC News Australia",
+      "excerpt": "A tiger that escaped from an Indian zoo and sparked a massive search operation involving commandos, drones and elephants was caught early on Sunday, officials said.",
+      "excerpt_en": "A tiger that escaped from an Indian zoo and sparked a massive search operation involving commandos, drones and elephants was caught early on Sunday, officials said.",
+      "excerpt_source": "ABC News Australia",
+      "excerpt_url": "https://www.abc.net.au/news/2026-12-13/indian-authorities-say-escaped-tiger-captured-drones-deployed/107494220",
+      "translation_status": "failed",
+      "score": 55,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 41
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "ABC News Australia",
+        "Reuters"
+      ],
+      "first_published_at": "2026-12-13T04:30:37+09:00",
+      "latest_published_at": "2026-12-13T06:35:43+09:00",
+      "articles": [
+        {
+          "title": "Tiger that escaped Indian zoo safely recaptured, forest minister says",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNGFKSzJlY2Z6aTNKeXFCaTJVVzJ5UjZwMGRpdlFzVDJLc1poUmViWjQyQkZwWmNVa1lXb2pvNUVEX1Z1aDdJb1VQUWhtQzZXT0ZCRnY1ejdXcms1N0FILVV1WW42SUpfQnZvSkZZeWhPT1pLNU9EOUdFdVFJc3BiX3dJa2RKd1M0ZVZWVHZlQThDdU83b2lVbUJXYU1TeS1NNHZleHVQSDVBcmN2cm1Eb1Vhdks2SHFMaTROUTdrcGlqdkE?oc=5",
+          "published_at": "06:35"
+        },
+        {
+          "title": "Escaped tiger from Indian zoo caught after massive search",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-13/indian-authorities-say-escaped-tiger-captured-drones-deployed/107494220",
+          "published_at": "04:30"
+        }
+      ]
+    },
+    {
+      "id": "world-17",
+      "title": "Trump to host Xi for dinner at end of G20 summit",
+      "title_en": "Trump to host Xi for dinner at end of G20 summit",
+      "title_source": "earliest_pick",
+      "title_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
+      "category": "아시아",
+      "primary_source": "Reuters",
+      "excerpt": "DORAL United States - Donald Trump will host G20 leaders for a summit at his Miami golf club on Sunday, with Ukraine, trade tensions and dinner with China's leader all on the US president's plate.",
+      "excerpt_en": "DORAL United States - Donald Trump will host G20 leaders for a summit at his Miami golf club on Sunday, with Ukraine, trade tensions and dinner with China's leader all on the US president's plate.",
+      "excerpt_source": "Bangkok Post",
+      "excerpt_url": "https://www.bangkokpost.com/world/3371649/trump-to-host-g20-xi-dinner-at-his-golf-club",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Bangkok Post",
+        "Reuters"
+      ],
+      "first_published_at": "2026-12-12T16:23:57+09:00",
+      "latest_published_at": "2026-12-13T01:45:00+09:00",
+      "articles": [
+        {
+          "title": "Trump to host G20, Xi dinner at his golf club",
+          "source_name": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/world/3371649/trump-to-host-g20-xi-dinner-at-his-golf-club",
+          "published_at": "01:45"
+        },
+        {
+          "title": "Trump to host Xi for dinner at end of G20 summit",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
+          "published_at": "16:23"
+        }
+      ]
+    },
+    {
+      "id": "world-117",
+      "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
+      "title_en": "Serbia begins three days of national mourning after deadly explosives plant blast",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
+      "category": "아시아",
+      "primary_source": "France24",
+      "excerpt": "Serbia on Sunday began three days of national mourning for the victims of a massive blast at an explosives factory near Belgrade that killed 11 people and injured nearly 1,800. A police officer and a ",
+      "excerpt_en": "Serbia on Sunday began three days of national mourning for the victims of a massive blast at an explosives factory near Belgrade that killed 11 people and injured nearly 1,800. A police officer and a ",
+      "excerpt_source": "France24",
+      "excerpt_url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 10,
+        "major_score": 5,
+        "breaking_score": 4,
+        "time_score": 3,
+        "raw75": 40
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "France24",
+        "Sky News"
+      ],
+      "first_published_at": "2026-12-13T01:39:28+09:00",
+      "latest_published_at": "2026-12-13T06:36:24+09:00",
+      "articles": [
+        {
+          "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
+          "published_at": "06:36"
+        },
+        {
+          "title": "Three days of mourning begin after deadly blast at Serbia explosives factory",
+          "source_name": "Sky News",
+          "url": "https://news.sky.com/story/at-least-20-chinese-workers-among-1770-injured-after-blast-at-serbia-explosives-factory-13623247",
+          "published_at": "04:06"
+        },
+        {
+          "title": "Serbia begins three days of national mourning after deadly explosives plant blast",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
+          "published_at": "01:39"
+        }
+      ]
+    },
+    {
+      "id": "world-215",
+      "title": "Catholic faithful converge on Mexico City to honor the Virgin of Guadalupe",
+      "title_en": "Catholic faithful converge on Mexico City to honor the Virgin of Guadalupe",
+      "title_source": "earliest_pick",
+      "title_url": "https://abcnews.com/International/wireStory/catholic-faithful-converge-mexico-city-honor-virgin-guadalupe-138872016",
+      "category": "기타",
+      "primary_source": "ABC News",
+      "excerpt": "Thousands of pilgrims have gathered at the Basilica of Guadalupe in Mexico City, carrying images of the Virgin Mary",
+      "excerpt_en": "Thousands of pilgrims have gathered at the Basilica of Guadalupe in Mexico City, carrying images of the Virgin Mary",
+      "excerpt_source": "ABC News",
+      "excerpt_url": "https://abcnews.com/International/wireStory/catholic-faithful-converge-mexico-city-honor-virgin-guadalupe-138872016",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "ABC News",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2026-12-12T16:57:12+09:00",
+      "latest_published_at": "2026-12-12T19:56:33+09:00",
+      "articles": [
+        {
+          "title": "Catholic faithful converge on Mexico City to honor the Virgin of Guadalupe",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/catholic-faithful-converge-on-mexico-city-to-honor-the-virgin-of-guadalupe-101797105394071.html",
+          "published_at": "19:56"
+        },
+        {
+          "title": "Catholic faithful converge on Mexico City to honor the Virgin of Guadalupe",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/catholic-faithful-converge-mexico-city-honor-virgin-guadalupe-138872016",
+          "published_at": "16:57"
+        }
+      ]
+    },
+    {
+      "id": "world-16",
       "title": "Iran Supreme Leader Mojtaba Khamenei rejects clerics' call to act as top Shi'ite Muslim authority",
       "title_en": "Iran Supreme Leader Mojtaba Khamenei rejects clerics' call to act as top Shi'ite Muslim authority",
       "title_source": "earliest_pick",
@@ -1460,14 +1391,14 @@
       "excerpt_source": "Hindustan Times",
       "excerpt_url": "https://www.hindustantimes.com/world-news/iran-supreme-leader-mojtaba-khamenei-rejects-call-to-act-as-top-shiite-muslim-authority-101797089404550.html",
       "translation_status": "failed",
-      "score": 55,
+      "score": 52,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
+        "time_score": 1,
+        "raw75": 39
       },
       "area_value": 2,
       "article_count": 2,
@@ -1495,165 +1426,105 @@
       ]
     },
     {
-      "id": "world-116",
-      "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
-      "title_en": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
+      "id": "world-81",
+      "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
+      "title_en": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
       "title_source": "earliest_pick",
-      "title_url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-xml-mrss",
-      "category": "유럽",
-      "primary_source": "DW",
-      "excerpt": "Former Catalan leader Carles Puigdemont has returned to Barcelona, nearly a decade after fleeing Spain following the failed 2017 independence bid. He moved to Belgium to avoid arrest on rebellion char",
-      "excerpt_en": "Former Catalan leader Carles Puigdemont has returned to Barcelona, nearly a decade after fleeing Spain following the failed 2017 independence bid. He moved to Belgium to avoid arrest on rebellion char",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+      "title_url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
+      "category": "중동",
+      "primary_source": "Al Jazeera",
+      "excerpt": "Israeli police arrest 30 people blocking Tel Aviv's main highway as they protest against the new government of Gadi Eisenkot, while a pro-government rally expresses relief at the end of Benjamin Netan",
+      "excerpt_en": "Israeli police arrest 30 people blocking Tel Aviv's main highway as they protest against the new government of Gadi Eisenkot, while a pro-government rally expresses relief at the end of Benjamin Netan",
+      "excerpt_source": "ABC News Australia",
+      "excerpt_url": "https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256",
       "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 5,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 41
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "DW",
-        "Euronews",
-        "France24"
-      ],
-      "first_published_at": "2026-12-12T09:13:00+09:00",
-      "latest_published_at": "2026-12-12T14:57:34+09:00",
-      "articles": [
-        {
-          "title": "Spain: Standing ovation for Puigdemont on his return to Catalan parliament",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/12/spain-standing-ovation-for-puigdemont-on-his-return-to-catalan-parliament",
-          "published_at": "14:57"
-        },
-        {
-          "title": "Catalan separatist leader Carles Puigdemont returns to Spain after nearly a decade in exile",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
-          "published_at": "09:27"
-        },
-        {
-          "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
-          "source_name": "DW",
-          "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-all-1573-xml-mrss",
-          "published_at": "09:13"
-        }
-      ]
-    },
-    {
-      "id": "world-201",
-      "title": "US Commerce Secretary Lutnick blames Treasury Secretary Bessent over China chip exports ahead of Senate hearing",
-      "title_en": "US Commerce Secretary Lutnick blames Treasury Secretary Bessent over China chip exports ahead of Senate hearing",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/us-commerce-secretary-howard-lutnick-blames-treasury-secretary-scott-bessent-over-china-chip-exports-ahead-of-senate-hearing-101797042773108.html",
-      "category": "아시아",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Signs of a tentative approach became clear in the first three months of Howard Lutnick's tenure as commerce secretary in early 2025, the report noted.",
-      "excerpt_en": "Signs of a tentative approach became clear in the first three months of Howard Lutnick's tenure as commerce secretary in early 2025, the report noted.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/nvidia-ceo-jensen-huangs-clout-with-donald-trump-blamed-for-slow-commerce-department-probe-into-export-controls-involving-china-report-101797057153530.html",
-      "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 10,
-        "major_score": 10,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 41
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-12T03:09:31+09:00",
-      "latest_published_at": "2026-12-12T14:12:05+09:00",
-      "articles": [
-        {
-          "title": "Howard Lutnick is pointing fingers over Nvidia scandal before his Senate hearing this week",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/howard-lutnick-nvidia-hearing-scott-bessent-b3101443.html",
-          "published_at": "14:12"
-        },
-        {
-          "title": "Nvidia CEO's clout with Trump blamed for slow Commerce Department probe into export controls involving China: Report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-ceo-jensen-huangs-clout-with-donald-trump-blamed-for-slow-commerce-department-probe-into-export-controls-involving-china-report-101797057153530.html",
-          "published_at": "07:31"
-        },
-        {
-          "title": "US Commerce Secretary Lutnick blames Treasury Secretary Bessent over China chip exports ahead of Senate hearing",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-commerce-secretary-howard-lutnick-blames-treasury-secretary-scott-bessent-over-china-chip-exports-ahead-of-senate-hearing-101797042773108.html",
-          "published_at": "03:09"
-        }
-      ]
-    },
-    {
-      "id": "world-223",
-      "title": "Carney sees predecessor’s diplomacy as ‘preachy,’ ex-adviser says, as Canada-India trade deal nears",
-      "title_en": "Carney sees predecessor’s diplomacy as ‘preachy,’ ex-adviser says, as Canada-India trade deal nears",
-      "title_source": "earliest_pick",
-      "title_url": "https://abcnews.com/International/wireStory/carney-sees-predecessors-diplomacy-preachy-adviser-canada-india-138868896",
-      "category": "아시아",
-      "primary_source": "ABC News",
-      "excerpt": "Mark Carney, Canada's Prime Minister, has announced that trade negotiations with the United States remain at a standstill, with no advancements since last month’s summit with President Donald Trump. T",
-      "excerpt_en": "Mark Carney, Canada's Prime Minister, has announced that trade negotiations with the United States remain at a standstill, with no advancements since last month’s summit with President Donald Trump. T",
-      "excerpt_source": "Times of India",
-      "excerpt_url": "https://timesofindia.indiatimes.com/world/rest-of-world/canadian-pm-mark-carney-said-the-us-and-canada-had-made-no-progress-in-trade-negotiations-since-his-meeting-with-donald-trump-in-nov-trump-has-also-threatened-to-raise-tariffs-on-canadian-cars-trucks-and-parts-from-25-to-50-starting-january-1-2027/articleshow/136644919.cms",
-      "translation_status": "failed",
-      "score": 55,
+      "score": 52,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
+        "major_score": 10,
+        "breaking_score": 4,
         "time_score": 3,
-        "raw75": 41
+        "raw75": 39
       },
       "area_value": 2,
       "article_count": 2,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "ABC News",
-        "Times of India"
+        "ABC News Australia",
+        "Al Jazeera"
       ],
-      "first_published_at": "2026-12-12T12:49:18+09:00",
-      "latest_published_at": "2026-12-12T18:23:00+09:00",
+      "first_published_at": "2026-12-13T02:51:10+09:00",
+      "latest_published_at": "2026-12-13T06:57:15+09:00",
       "articles": [
         {
-          "title": "US-Canada Trade Relations: Carney says talks remain stalled; threatened 2027 tariffs could raise costs",
-          "source_name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/world/rest-of-world/canadian-pm-mark-carney-said-the-us-and-canada-had-made-no-progress-in-trade-negotiations-since-his-meeting-with-donald-trump-in-nov-trump-has-also-threatened-to-raise-tariffs-on-canadian-cars-trucks-and-parts-from-25-to-50-starting-january-1-2027/articleshow/136644919.cms",
-          "published_at": "18:23"
+          "title": "Israelis hold rival rallies over Eisenkot’s government, 30 arrested in Tel Aviv",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-13/israel-reallies-eisenkot-netanyahu-tel-aviv-arrests/107494256",
+          "published_at": "06:57"
         },
         {
-          "title": "Carney sees predecessor’s diplomacy as ‘preachy,’ ex-adviser says, as Canada-India trade deal nears",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/carney-sees-predecessors-diplomacy-preachy-adviser-canada-india-138868896",
-          "published_at": "12:49"
+          "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
+          "published_at": "02:51"
         }
       ]
     },
     {
-      "id": "world-309",
-      "title": "‘I still can’t accept his death’: Tearful fans pay tribute to Punch the monkey",
-      "title_en": "‘I still can’t accept his death’: Tearful fans pay tribute to Punch the monkey",
+      "id": "world-194",
+      "title": "Trump to dine with Xi Jinping after G20 as US officials downplay tensions",
+      "title_en": "Trump to dine with Xi Jinping after G20 as US officials downplay tensions",
       "title_source": "earliest_pick",
-      "title_url": "https://www.smh.com.au/world/asia/tearful-fans-of-punch-the-monkey-pay-tribute-20261212-p61lz1.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "title_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-xi-erdogan-g20-vietnam-b3101670.html",
+      "category": "아시아",
+      "primary_source": "The Independent",
+      "excerpt": "As world leaders meet in Miami, Donald Trump and Xi Jinping will be focused on their trade truce that expires in weeks – and faces new threats thanks to the Nvidia scandal.",
+      "excerpt_en": "As world leaders meet in Miami, Donald Trump and Xi Jinping will be focused on their trade truce that expires in weeks – and faces new threats thanks to the Nvidia scandal.",
+      "excerpt_source": "Sydney Morning Herald",
+      "excerpt_url": "https://www.smh.com.au/world/north-america/trump-the-g20-and-the-looming-deadline-that-could-upend-the-world-economy-20261213-p61lze.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "translation_status": "failed",
+      "score": 52,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 10,
+        "breaking_score": 4,
+        "time_score": 3,
+        "raw75": 39
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Sydney Morning Herald",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-12T18:35:42+09:00",
+      "latest_published_at": "2026-12-13T05:30:00+09:00",
+      "articles": [
+        {
+          "title": "Trump, the G20 and the looming deadline that could upend the world economy",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/north-america/trump-the-g20-and-the-looming-deadline-that-could-upend-the-world-economy-20261213-p61lze.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "05:30"
+        },
+        {
+          "title": "Trump to dine with Xi Jinping after G20 as US officials downplay tensions",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-xi-erdogan-g20-vietnam-b3101670.html",
+          "published_at": "18:35"
+        }
+      ]
+    },
+    {
+      "id": "world-214",
+      "title": "Fans of Punch the monkey pay tribute",
+      "title_en": "Fans of Punch the monkey pay tribute",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.smh.com.au/world/asia/fans-of-punch-the-monkey-pay-tribute-20261212-p61lz7.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "category": "아시아",
       "primary_source": "Sydney Morning Herald",
       "excerpt": "Mourners brought bouquets of flowers, apples and other offerings for Punch and placed them on a table decorated with framed photos of the orphaned monkey.",
@@ -1661,466 +1532,37 @@
       "excerpt_source": "Sydney Morning Herald",
       "excerpt_url": "https://www.smh.com.au/world/asia/fans-of-punch-the-monkey-pay-tribute-20261212-p61lz7.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "translation_status": "failed",
-      "score": 55,
+      "score": 52,
       "score_breakdown": {
-        "article_score": 18,
+        "article_score": 12,
         "diversity_score": 10,
-        "major_score": 10,
+        "major_score": 15,
         "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 41
+        "time_score": 1,
+        "raw75": 39
       },
-      "area_value": 3,
-      "article_count": 3,
+      "area_value": 2,
+      "article_count": 2,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "ABC News Australia",
+        "ABC News",
         "Sydney Morning Herald"
       ],
-      "first_published_at": "2026-12-12T09:00:47+09:00",
-      "latest_published_at": "2026-12-12T13:29:03+09:00",
+      "first_published_at": "2026-12-12T11:07:58+09:00",
+      "latest_published_at": "2026-12-12T12:53:17+09:00",
       "articles": [
         {
-          "title": "Tears, prayers as fans gather to mourn Punch the monkey",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-13/fans-mourn-punch-the-monkey/107493248",
-          "published_at": "13:29"
+          "title": "Tearful fans pray at Japanese zoo after Punch the monkey dies suddenly",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/tearful-fans-pray-japanese-zoo-after-punch-orphaned-138867322",
+          "published_at": "12:53"
         },
         {
           "title": "Fans of Punch the monkey pay tribute",
           "source_name": "Sydney Morning Herald",
           "url": "https://www.smh.com.au/world/asia/fans-of-punch-the-monkey-pay-tribute-20261212-p61lz7.html?ref=rss&utm_medium=rss&utm_source=rss_world",
           "published_at": "11:07"
-        },
-        {
-          "title": "‘I still can’t accept his death’: Tearful fans pay tribute to Punch the monkey",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/asia/tearful-fans-of-punch-the-monkey-pay-tribute-20261212-p61lz1.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "09:00"
-        }
-      ]
-    },
-    {
-      "id": "world-8",
-      "title": "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback",
-      "title_en": "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-in-new-setback-6712096",
-      "category": "아시아",
-      "primary_source": "Channel News Asia",
-      "excerpt": "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback Reuters",
-      "excerpt_en": "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback Reuters",
-      "excerpt_source": "Reuters",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZERHNjRqR0R3MzdmU3ctR1gtV05WVldKaDAteGN5b2RjTE84ZVM3NnVZdkpjUWRyeF81NlFmSHJWMVJodGlWVjlZRTlaTHM3RF9sNEhxWU9wM0xKZkJIMjBSTkNWREtTZWVyRU9RT2poTUlvR2k1Q0pxbDJRZFMtVW1acExmZWFWNFo3b0JJcnFGTkdZa0R3UmhZTmFRb3lHYk5hdWRVZ3k5R3JHV0lzbzgtY09vSzNnemJvb3g4M3BtV0xzY3h0SzNYZw?oc=5",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Channel News Asia",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-12T14:32:47+09:00",
-      "latest_published_at": "2026-12-12T15:19:31+09:00",
-      "articles": [
-        {
-          "title": "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZERHNjRqR0R3MzdmU3ctR1gtV05WVldKaDAteGN5b2RjTE84ZVM3NnVZdkpjUWRyeF81NlFmSHJWMVJodGlWVjlZRTlaTHM3RF9sNEhxWU9wM0xKZkJIMjBSTkNWREtTZWVyRU9RT2poTUlvR2k1Q0pxbDJRZFMtVW1acExmZWFWNFo3b0JJcnFGTkdZa0R3UmhZTmFRb3lHYk5hdWRVZ3k5R3JHV0lzbzgtY09vSzNnemJvb3g4M3BtV0xzY3h0SzNYZw?oc=5",
-          "published_at": "15:19"
-        },
-        {
-          "title": "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-in-new-setback-6712096",
-          "published_at": "14:32"
-        }
-      ]
-    },
-    {
-      "id": "world-11",
-      "title": "AI upends mathematics as machines tackle problems once reserved for humans",
-      "title_en": "AI upends mathematics as machines tackle problems once reserved for humans",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-6711951",
-      "category": "기타",
-      "primary_source": "Channel News Asia",
-      "excerpt": "AI upends mathematics as machines tackle problems once reserved for humans Reuters",
-      "excerpt_en": "AI upends mathematics as machines tackle problems once reserved for humans Reuters",
-      "excerpt_source": "Reuters",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWxRR0ZxdExNZkgyYm81X1cxRE9WZ0JTT0N1MGsyZUhNcEJiZGxSQWhYeEprU3VzaGVRX2w3SXhHSEowcFJTWDlkN09ucUFmRl9SVFBSTUVGM2pFNk9yTHBxSmllTXFCQzVyUkJVRzBQZHVwUGFUSDktSHF6ZFZ6a3RqX0VSVTMyUXVJb0w5V0dTYTJNTERXN3hkTENaTi1tLVdRM25saUJ2LW1wWFQzM3Z3?oc=5",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Channel News Asia",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-12T11:03:05+09:00",
-      "latest_published_at": "2026-12-12T15:03:36+09:00",
-      "articles": [
-        {
-          "title": "AI upends mathematics as machines tackle problems once reserved for humans",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWxRR0ZxdExNZkgyYm81X1cxRE9WZ0JTT0N1MGsyZUhNcEJiZGxSQWhYeEprU3VzaGVRX2w3SXhHSEowcFJTWDlkN09ucUFmRl9SVFBSTUVGM2pFNk9yTHBxSmllTXFCQzVyUkJVRzBQZHVwUGFUSDktSHF6ZFZ6a3RqX0VSVTMyUXVJb0w5V0dTYTJNTERXN3hkTENaTi1tLVdRM25saUJ2LW1wWFQzM3Z3?oc=5",
-          "published_at": "15:03"
-        },
-        {
-          "title": "AI upends mathematics as machines tackle problems once reserved for humans",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-6711951",
-          "published_at": "11:03"
-        }
-      ]
-    },
-    {
-      "id": "world-13",
-      "title": "China summons GM, other US automakers over connected-vehicle security bill",
-      "title_en": "China summons GM, other US automakers over connected-vehicle security bill",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSlIxMm1CNTNsVnFHQWVHUlFBaHVtendBRTh6UGROZG9tdGtTODJ3SWhBdXNMUzhMSHNaVkVMNnV6SnUtWXZwOU03emdzVFliOVRDYklpMmtWVUlhTVI1Y3ZuVDFIS2NUV0daZWJWZER5UVZhd3l5RVMzVkgzNzA2djVTQXhnOHBlOTlrRlQtOGw1djUwYVI2SXhucHdacE1PSVlBSjNlOEFjVnVhMU9KcFhtaDhERXBmcTh2WVFmejZpbUliTzg3VG1DaTRWZzFtTVp1MEJ3?oc=5",
-      "category": "아시아",
-      "primary_source": "Reuters",
-      "excerpt": "The US House of Representatives unanimously approved a Bill this week that would effectively bar Chinese cars from the American market until at least 2042.",
-      "excerpt_en": "The US House of Representatives unanimously approved a Bill this week that would effectively bar Chinese cars from the American market until at least 2042.",
-      "excerpt_source": "Channel News Asia",
-      "excerpt_url": "https://www.channelnewsasia.com/east-asia/us-bar-chinese-cars-legislation-china-general-motors-6711966",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Channel News Asia",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-12T11:35:43+09:00",
-      "latest_published_at": "2026-12-12T11:41:00+09:00",
-      "articles": [
-        {
-          "title": "China summons General Motors, other US automakers over connected-vehicle security Bill",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/east-asia/us-bar-chinese-cars-legislation-china-general-motors-6711966",
-          "published_at": "11:41"
-        },
-        {
-          "title": "China summons GM, other US automakers over connected-vehicle security bill",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSlIxMm1CNTNsVnFHQWVHUlFBaHVtendBRTh6UGROZG9tdGtTODJ3SWhBdXNMUzhMSHNaVkVMNnV6SnUtWXZwOU03emdzVFliOVRDYklpMmtWVUlhTVI1Y3ZuVDFIS2NUV0daZWJWZER5UVZhd3l5RVMzVkgzNzA2djVTQXhnOHBlOTlrRlQtOGw1djUwYVI2SXhucHdacE1PSVlBSjNlOEFjVnVhMU9KcFhtaDhERXBmcTh2WVFmejZpbUliTzg3VG1DaTRWZzFtTVp1MEJ3?oc=5",
-          "published_at": "11:35"
-        }
-      ]
-    },
-    {
-      "id": "world-51",
-      "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports",
-      "title_en": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZHJmVUFUMEFRZG9OMmQxUXJxbTQ2bEpianhuRGJXR0dWZnNrckpkd181MlRwZVE3Q2FGNS1MZW1JTFJwVWVGUFE2UnJyNXRPRzE3MEdGQ0x3MUtGVVloX1pPSV9ST2F3UDkyRzAxNmE0Q3ZKcUJxYmlxRktWd1BMR2pmSHdId2QtQzBzLUZYUmVtVUFJUkxJMk5Ga2lBQkJ4Sk1tQ2VyeUlfaU1yd0FkSXN3T1dRLUo5Y0c5OWd0alJSSGdrM0FNa2xXaXJYOUh4RGc?oc=5",
-      "category": "기타",
-      "primary_source": "Reuters",
-      "excerpt": "SoftBank has reportedly returned data centre company SkyVault to its founders days after acquiring it.",
-      "excerpt_en": "SoftBank has reportedly returned data centre company SkyVault to its founders days after acquiring it.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/softbank-sells-data-centre-firm-skyvault-amid-concerns-over-links-to-alice-huang-report-101797076649237.html",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-12T04:59:56+09:00",
-      "latest_published_at": "2026-12-12T12:03:45+09:00",
-      "articles": [
-        {
-          "title": "SoftBank sells data centre firm SkyVault amid concerns over links to Alice Huang: Report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/softbank-sells-data-centre-firm-skyvault-amid-concerns-over-links-to-alice-huang-report-101797076649237.html",
-          "published_at": "12:03"
-        },
-        {
-          "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZHJmVUFUMEFRZG9OMmQxUXJxbTQ2bEpianhuRGJXR0dWZnNrckpkd181MlRwZVE3Q2FGNS1MZW1JTFJwVWVGUFE2UnJyNXRPRzE3MEdGQ0x3MUtGVVloX1pPSV9ST2F3UDkyRzAxNmE0Q3ZKcUJxYmlxRktWd1BMR2pmSHdId2QtQzBzLUZYUmVtVUFJUkxJMk5Ga2lBQkJ4Sk1tQ2VyeUlfaU1yd0FkSXN3T1dRLUo5Y0c5OWd0alJSSGdrM0FNa2xXaXJYOUh4RGc?oc=5",
-          "published_at": "04:59"
-        }
-      ]
-    },
-    {
-      "id": "world-62",
-      "title": "A former inmate returns to Syria's notorious prison, reliving torture and the moment of his release",
-      "title_en": "A former inmate returns to Syria's notorious prison, reliving torture and the moment of his release",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVGJtcGhJRnRQVUxVdjhYcElHeUJEZzZheGl3RHB6MEtNNm9uOGMyMktFdXFtRHpSZ0E4a1FWRXNaRm1LZ242RmNUNlBiZk4tcmgtVTVGZFVrYjYwc0g4Rkd6TExyV3NBc2FHS05HLVBEVnprdnZRY3JRMnlSaUNlcHRBMmlCdXJRNV9rZlJNRzhPakRvbEduR1dwYUJYUQ?oc=5",
-      "category": "중동",
-      "primary_source": "AP News",
-      "excerpt": "Omar Alshogre, a Syrian human rights activist, recently returned to Syria for the first time since fleeing to Europe",
-      "excerpt_en": "Omar Alshogre, a Syrian human rights activist, recently returned to Syria for the first time since fleeing to Europe",
-      "excerpt_source": "ABC News",
-      "excerpt_url": "https://abcnews.com/International/wireStory/former-inmate-returns-syrias-notorious-prison-reliving-torture-138866591",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "ABC News",
-        "AP News"
-      ],
-      "first_published_at": "2026-12-12T05:00:00+09:00",
-      "latest_published_at": "2026-12-12T05:28:50+09:00",
-      "articles": [
-        {
-          "title": "A former inmate returns to Syria's notorious prison, reliving torture and the moment of his release",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/former-inmate-returns-syrias-notorious-prison-reliving-torture-138866591",
-          "published_at": "05:28"
-        },
-        {
-          "title": "A former inmate returns to Syria's notorious prison, reliving torture and the moment of his release",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVGJtcGhJRnRQVUxVdjhYcElHeUJEZzZheGl3RHB6MEtNNm9uOGMyMktFdXFtRHpSZ0E4a1FWRXNaRm1LZ242RmNUNlBiZk4tcmgtVTVGZFVrYjYwc0g4Rkd6TExyV3NBc2FHS05HLVBEVnprdnZRY3JRMnlSaUNlcHRBMmlCdXJRNV9rZlJNRzhPakRvbEduR1dwYUJYUQ?oc=5",
-          "published_at": "05:00"
-        }
-      ]
-    },
-    {
-      "id": "world-75",
-      "title": "Ryanair hit by data breach; personal details of half a million passengers exposed",
-      "title_en": "Ryanair hit by data breach; personal details of half a million passengers exposed",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/ryanair-hit-by-data-breach-personal-details-of-half-a-million-passengers-exposed-101797043135454.html",
-      "category": "기타",
-      "primary_source": "Hindustan Times",
-      "excerpt": "The airline said the breach was limited to the systems of APEXX, the company that processes payments, and did not compromise Ryanair's own IT infrastructure.",
-      "excerpt_en": "The airline said the breach was limited to the systems of APEXX, the company that processes payments, and did not compromise Ryanair's own IT infrastructure.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/ryanair-hit-by-data-breach-personal-details-of-half-a-million-passengers-exposed-101797043135454.html",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "BBC",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2026-12-12T04:03:03+09:00",
-      "latest_published_at": "2026-12-12T11:14:55+09:00",
-      "articles": [
-        {
-          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-          "source_name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-          "published_at": "11:14"
-        },
-        {
-          "title": "Ryanair hit by data breach; personal details of half a million passengers exposed",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/ryanair-hit-by-data-breach-personal-details-of-half-a-million-passengers-exposed-101797043135454.html",
-          "published_at": "04:03"
-        }
-      ]
-    },
-    {
-      "id": "world-210",
-      "title": "Anwar hails China’s 'fairer' trade as Malaysia opens a major Beijing-backed rail link",
-      "title_en": "Anwar hails China’s 'fairer' trade as Malaysia opens a major Beijing-backed rail link",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/malaysia-anwar-ibrahim-china-kuala-lumpur-beijing-b3101555.html",
-      "category": "아시아",
-      "primary_source": "The Independent",
-      "excerpt": "Malaysian Prime Minister Anwar Ibrahim has praised China's \"fairer\" trade approach, contrasting it with U.S. restrictions that he says threaten developing economies",
-      "excerpt_en": "Malaysian Prime Minister Anwar Ibrahim has praised China's \"fairer\" trade approach, contrasting it with U.S. restrictions that he says threaten developing economies",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/americas/malaysia-anwar-ibrahim-china-kuala-lumpur-beijing-b3101555.html",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "ABC News",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-12T09:02:30+09:00",
-      "latest_published_at": "2026-12-12T11:42:22+09:00",
-      "articles": [
-        {
-          "title": "Anwar hails China’s 'fairer' trade as Malaysia opens a major Beijing-backed rail link",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/anwar-hails-chinas-fairer-trade-malaysia-opens-major-138867925",
-          "published_at": "11:42"
-        },
-        {
-          "title": "Anwar hails China’s 'fairer' trade as Malaysia opens a major Beijing-backed rail link",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/malaysia-anwar-ibrahim-china-kuala-lumpur-beijing-b3101555.html",
-          "published_at": "09:02"
-        }
-      ]
-    },
-    {
-      "id": "world-61",
-      "title": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders",
-      "title_en": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdy1PeVdPQXlxVHhDVWZNSlFEekdrTEFFSERhWmtEM0M5VFUtN1pwd3NUSU9NaFBoSVZmZVkwbGxrTDljWm1pdkJjMk96YWg4YlVsSVlIMWlxdlRIeURPZ1B6U0lhRzNoZ0RHNWlTM3FLa2sydEt3VTZlZ2ZYUjA4U2VCdW5xODNldXBmeQ?oc=5",
-      "category": "미국",
-      "primary_source": "AP News",
-      "excerpt": "In November 2025, Kelly and five others appeared in a video in which they urged troops not to follow unlawful military directives from Trump’s administration.",
-      "excerpt_en": "In November 2025, Kelly and five others appeared in a video in which they urged troops not to follow unlawful military directives from Trump’s administration.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/hegseth-vows-to-appeal-us-court-ruling-that-pentagon-cant-punish-lawmaker-mark-kelly-for-urging-troops-to-refuse-illegal-orders-101797042330007.html",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "AP News",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2026-12-12T00:47:00+09:00",
-      "latest_published_at": "2026-12-12T03:20:42+09:00",
-      "articles": [
-        {
-          "title": "Hegseth vows to appeal US court ruling that Pentagon can't punish lawmaker Mark Kelly for urging troops to refuse illegal orders",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/hegseth-vows-to-appeal-us-court-ruling-that-pentagon-cant-punish-lawmaker-mark-kelly-for-urging-troops-to-refuse-illegal-orders-101797042330007.html",
-          "published_at": "03:20"
-        },
-        {
-          "title": "Appeals court rules Pentagon can’t punish Mark Kelly for urging troops to refuse illegal orders",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdy1PeVdPQXlxVHhDVWZNSlFEekdrTEFFSERhWmtEM0M5VFUtN1pwd3NUSU9NaFBoSVZmZVkwbGxrTDljWm1pdkJjMk96YWg4YlVsSVlIMWlxdlRIeURPZ1B6U0lhRzNoZ0RHNWlTM3FLa2sydEt3VTZlZ2ZYUjA4U2VCdW5xODNldXBmeQ?oc=5",
-          "published_at": "00:47"
-        }
-      ]
-    },
-    {
-      "id": "world-64",
-      "title": "Federal ban on hemp THC gummies, seltzers and other products comes into force",
-      "title_en": "Federal ban on hemp THC gummies, seltzers and other products comes into force",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/hemp-ban-thc-gummies-congress-seltzers-cbd-b3101450.html",
-      "category": "미국",
-      "primary_source": "The Independent",
-      "excerpt": "Hemp-industry advocates filed a last-ditch lawsuit in federal court in Texas on Wednesday, seeking an emergency order hoping to block the ban",
-      "excerpt_en": "Hemp-industry advocates filed a last-ditch lawsuit in federal court in Texas on Wednesday, seeking an emergency order hoping to block the ban",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/americas/hemp-ban-thc-gummies-congress-seltzers-cbd-b3101450.html",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "AP News",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-11T21:59:27+09:00",
-      "latest_published_at": "2026-12-12T00:24:00+09:00",
-      "articles": [
-        {
-          "title": "A new federal ban will eviscerate the market for hemp THC seltzers and gummies, industry says",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnZyaWdUblJIMVV3WFk4ZGM5Rkx6Q3lvSzV3T0Y0SUNDZkJPRkJaeXBlb2FhVUhuMTdSUExHelFjNmRlXzhHNXN6RGpHSnlEMUhhU09DbUhuQnZaOTZyOUpuZURWcGVXRVFELTRzRXl0WngtY3Vvcy1NWFUwbEh3eExyQTBOZEg0ckZEb245R2FBN2h4cHc?oc=5",
-          "published_at": "00:24"
-        },
-        {
-          "title": "Federal ban on hemp THC gummies, seltzers and other products comes into force",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/hemp-ban-thc-gummies-congress-seltzers-cbd-b3101450.html",
-          "published_at": "21:59"
         }
       ]
     },
@@ -2137,14 +1579,14 @@
       "excerpt_source": "France24",
       "excerpt_url": "https://www.france24.com/en/video/20261212-several-killed-in-serbia-explosions",
       "translation_status": "failed",
-      "score": 52,
+      "score": 51,
       "score_breakdown": {
         "article_score": 18,
         "diversity_score": 4,
         "major_score": 5,
         "breaking_score": 9,
-        "time_score": 3,
-        "raw75": 39
+        "time_score": 2,
+        "raw75": 38
       },
       "area_value": 3,
       "article_count": 3,
@@ -2173,100 +1615,6 @@
           "source_name": "France24",
           "url": "https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people",
           "published_at": "14:28"
-        }
-      ]
-    },
-    {
-      "id": "world-232",
-      "title": "Iran rejects $300 million US humanitarian aid offer despite growing health crisis: Report",
-      "title_en": "Iran rejects $300 million US humanitarian aid offer despite growing health crisis: Report",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/iran-rejects-300-million-us-humanitarian-aid-offer-despite-growing-health-crisis-report-101797029472565.html",
-      "category": "중동",
-      "primary_source": "Hindustan Times",
-      "excerpt": "The Trump administration reportedly offered up to $300 million in U.S.-made medicine for the Islamic Republic, but the IRGC rejected it as an \"insult.\"",
-      "excerpt_en": "The Trump administration reportedly offered up to $300 million in U.S.-made medicine for the Islamic Republic, but the IRGC rejected it as an \"insult.\"",
-      "excerpt_source": "Fox News",
-      "excerpt_url": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Fox News",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2026-12-11T23:07:40+09:00",
-      "latest_published_at": "2026-12-12T00:53:12+09:00",
-      "articles": [
-        {
-          "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
-          "source_name": "Fox News",
-          "url": "https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report",
-          "published_at": "00:53"
-        },
-        {
-          "title": "Iran rejects $300 million US humanitarian aid offer despite growing health crisis: Report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/iran-rejects-300-million-us-humanitarian-aid-offer-despite-growing-health-crisis-report-101797029472565.html",
-          "published_at": "23:07"
-        }
-      ]
-    },
-    {
-      "id": "world-239",
-      "title": "Trump pressing Saudi Arabia to mend ties with Israel before signing proposed civil nuclear deal: Report",
-      "title_en": "Trump pressing Saudi Arabia to mend ties with Israel before signing proposed civil nuclear deal: Report",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/trump-pressing-saudi-arabia-to-mend-ties-with-israel-before-signing-proposed-civil-nuclear-deal-report-101797030900849.html",
-      "category": "중동",
-      "primary_source": "Hindustan Times",
-      "excerpt": "The Trump administration says a US-Saudi nuclear technology agreement will not be finalised until Riyadh joins the Abraham Accords. The condition was absent from the agreement submitted to Congress, p",
-      "excerpt_en": "The Trump administration says a US-Saudi nuclear technology agreement will not be finalised until Riyadh joins the Abraham Accords. The condition was absent from the agreement submitted to Congress, p",
-      "excerpt_source": "Times of India",
-      "excerpt_url": "https://timesofindia.indiatimes.com/world/us/us-saudi-nuclear-deal-hinges-on-riyadh-recognising-israel-report/articleshow/136686848.cms",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 5,
-        "breaking_score": 9,
-        "time_score": 3,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Times of India"
-      ],
-      "first_published_at": "2026-12-11T23:50:01+09:00",
-      "latest_published_at": "2026-12-12T17:40:43+09:00",
-      "articles": [
-        {
-          "title": "US-Saudi nuclear deal hinges on Riyadh recognising Israel: Report",
-          "source_name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/world/us/us-saudi-nuclear-deal-hinges-on-riyadh-recognising-israel-report/articleshow/136686848.cms",
-          "published_at": "17:40"
-        },
-        {
-          "title": "Trump pressing Saudi Arabia to mend ties with Israel before signing proposed civil nuclear deal: Report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-pressing-saudi-arabia-to-mend-ties-with-israel-before-signing-proposed-civil-nuclear-deal-report-101797030900849.html",
-          "published_at": "23:50"
         }
       ]
     }
