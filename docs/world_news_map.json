@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "batch_time": "00:00",
+  "batch_time": "06:00",
   "timezone": "Asia/Seoul",
   "batch_slots": [
     "00:00",
@@ -8,27 +8,161 @@
     "12:00",
     "18:00"
   ],
-  "updated_at": "2026-12-19T00:41:35.502939+09:00",
+  "updated_at": "2026-12-19T08:41:55.580359+09:00",
   "score_version": "world-0.1",
   "clustering_method": "tfidf_word1-2gram_greedy_centroid(en)",
   "translation_engine": "deep-translator(google)",
   "view_mode": "world",
   "source_count_total": 26,
-  "article_count_total": 579,
-  "cluster_count_total": 476,
+  "article_count_total": 557,
+  "cluster_count_total": 454,
   "clusters": [
     {
-      "id": "world-150",
-      "title": "Ukraine strikes Crimea-Russia bridge again",
-      "title_en": "Ukraine strikes Crimea-Russia bridge again",
+      "id": "world-20",
+      "title": "Timeline: How Luigi Mangione went from Ivy League student to facing life in prison for killing a CEO",
+      "title_en": "Timeline: How Luigi Mangione went from Ivy League student to facing life in prison for killing a CEO",
       "title_source": "earliest_pick",
-      "title_url": "https://www.bangkokpost.com/world/3374744/ukraine-strikes-crimearussia-bridge-again",
+      "title_url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-brian-thompson-sentencing-b3105038.html",
+      "category": "미국",
+      "primary_source": "The Independent",
+      "excerpt": "Luigi Mangione was sentenced to more than 35 years in federal ⁠prison on Friday for stalking and fatally shooting a health insurance executive on a Manhattan pavement, a deeply polarising crime that u",
+      "excerpt_en": "Luigi Mangione was sentenced to more than 35 years in federal ⁠prison on Friday for stalking and fatally shooting a health insurance executive on a Manhattan pavement, a deeply polarising crime that u",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
+      "translation_status": "failed",
+      "score": 89,
+      "score_breakdown": {
+        "article_score": 25,
+        "diversity_score": 20,
+        "major_score": 15,
+        "breaking_score": 4,
+        "time_score": 3,
+        "raw75": 67
+      },
+      "area_value": 16,
+      "article_count": 16,
+      "syndicated_count": 0,
+      "source_count": 11,
+      "sources": [
+        "ABC News Australia",
+        "BBC",
+        "CBC",
+        "Channel News Asia",
+        "DW",
+        "France24",
+        "Hindustan Times",
+        "Reuters",
+        "SCMP",
+        "Sydney Morning Herald",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-18T08:10:02+09:00",
+      "latest_published_at": "2026-12-18T22:56:55+09:00",
+      "articles": [
+        {
+          "title": "Luigi Mangione jailed for more than 35 years for killing health insurance CEO",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/north-america/luigi-mangione-jailed-for-more-than-35-years-for-killing-health-insurance-ceo-20261219-p61noe.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "22:56"
+        },
+        {
+          "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
+          "published_at": "22:50"
+        },
+        {
+          "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+          "published_at": "22:41"
+        },
+        {
+          "title": "Luigi Mangione could be released from prison early as judge opts against life sentence: Expert",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/luigi-mangione-could-be-released-from-prison-early-as-judge-denies-push-for-life-sentence-expert-says-101797632428723.html",
+          "published_at": "22:40"
+        },
+        {
+          "title": "Luigi Mangione says he’s not a hero for killing healthcare CEO as judge delivers prison sentence",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-sentencing-updates-b3105243.html",
+          "published_at": "22:37"
+        },
+        {
+          "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
+          "published_at": "21:45"
+        },
+        {
+          "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+          "published_at": "21:37"
+        },
+        {
+          "title": "Luigi Mangione sentenced to over 35 years in prison for fatally shooting UnitedHealthcare CEO",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/luigi-mangione-sentenced-to-over-35-years-in-prison-for-fatally-shooting-unitedhealthcare-ceo-101797614204136.html",
+          "published_at": "21:37"
+        },
+        {
+          "title": "Luigi Mangione jailed for 35 years for stalking CEO before killing",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-19/luigi-mangione-sentenced-stalking-intent-to-kill-brian-thompson/107509682",
+          "published_at": "21:32"
+        },
+        {
+          "title": "Luigi Mangione sentenced to 35 years over healthcare CEO killing",
+          "source_name": "DW",
+          "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "21:30"
+        },
+        {
+          "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+          "source_name": "CBC",
+          "url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993?cmp=rss",
+          "published_at": "21:25"
+        },
+        {
+          "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/luigi-mangione-murder-case-sentencing-35-years-6726111",
+          "published_at": "18:11"
+        },
+        {
+          "title": "The Latest: Luigi Mangione will be sentenced in killing of UnitedHealthcare CEO Brian Thompson",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/luigi-mangione-brian-thompson-manhattan-new-york-pennsylvania-b3105311.html",
+          "published_at": "14:29"
+        },
+        {
+          "title": "Luigi Mangione faces life at sentencing today with a New York murder trial still looming",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-brian-thompson-sentencing-b3105092.html",
+          "published_at": "09:23"
+        },
+        {
+          "title": "Luigi Mangione to be sentenced tonight for killing of UnitedHealthcare CEO: The case so far",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/luigi-mangione-to-be-sentenced-tonight-for-killing-of-unitedhealthcare-ceo-the-case-so-far-101797580007700.html",
+          "published_at": "08:28"
+        }
+      ]
+    },
+    {
+      "id": "world-105",
+      "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
+      "title_en": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
       "category": "유럽",
-      "primary_source": "Bangkok Post",
-      "excerpt": "MOSCOW - Ukrainian drones on Friday attacked the bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month caused severe damage and halted road traffic.",
-      "excerpt_en": "MOSCOW - Ukrainian drones on Friday attacked the bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month caused severe damage and halted road traffic.",
-      "excerpt_source": "Bangkok Post",
-      "excerpt_url": "https://www.bangkokpost.com/world/3374744/ukraine-strikes-crimearussia-bridge-again",
+      "primary_source": "CBS News",
+      "excerpt": "Ukraine strikes 12-mile bridge linking Russia to Crimea, Moscow says. The bridge, a symbol of Russia's occupation, has been a key target for Kyiv.",
+      "excerpt_en": "Ukraine strikes 12-mile bridge linking Russia to Crimea, Moscow says. The bridge, a symbol of Russia's occupation, has been a key target for Kyiv.",
+      "excerpt_source": "CBS News",
+      "excerpt_url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
       "translation_status": "failed",
       "score": 89,
       "score_breakdown": {
@@ -39,64 +173,57 @@
         "time_score": 3,
         "raw75": 67
       },
-      "area_value": 5,
-      "article_count": 5,
+      "area_value": 4,
+      "article_count": 4,
       "syndicated_count": 0,
-      "source_count": 5,
+      "source_count": 4,
       "sources": [
-        "ABC News Australia",
-        "Al Jazeera",
-        "Bangkok Post",
+        "BBC",
         "CBS News",
-        "Hindustan Times"
+        "Channel News Asia",
+        "The Independent"
       ],
-      "first_published_at": "2026-12-18T09:45:00+09:00",
-      "latest_published_at": "2026-12-18T15:16:57+09:00",
+      "first_published_at": "2026-12-18T18:12:00+09:00",
+      "latest_published_at": "2026-12-18T21:45:15+09:00",
       "articles": [
+        {
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "published_at": "21:45"
+        },
+        {
+          "title": "Putin humiliated again after Ukraine strikes key bridge to Crimea",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/putin-ukraine-crimea-bridge-strike-b3105500.html",
+          "published_at": "21:15"
+        },
+        {
+          "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281",
+          "published_at": "20:17"
+        },
         {
           "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
           "source_name": "CBS News",
           "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
-          "published_at": "15:16"
-        },
-        {
-          "title": "Ukraine targets Crimean bridge, one week before Christmas ceasefire",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126",
-          "published_at": "11:46"
-        },
-        {
-          "title": "Ukraine strikes key bridge that connects Russia with Crimea",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
-          "published_at": "10:34"
-        },
-        {
-          "title": "Ukraine launches another attack on Kerch Bridge, says Russia-appointed official",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/ukraine-launches-another-attack-on-kerch-bridge-says-russia-appointed-official-101797586432531.html",
-          "published_at": "09:48"
-        },
-        {
-          "title": "Ukraine strikes Crimea-Russia bridge again",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3374744/ukraine-strikes-crimearussia-bridge-again",
-          "published_at": "09:45"
+          "published_at": "18:12"
         }
       ]
     },
     {
-      "id": "world-327",
-      "title": "India mine blast toll hits 42, fears grow for missing workers",
-      "title_en": "India mine blast toll hits 42, fears grow for missing workers",
+      "id": "world-332",
+      "title": "7.2 magnitude earthquake shakes eastern Hokkaido, Japan's weather agency says",
+      "title_en": "7.2 magnitude earthquake shakes eastern Hokkaido, Japan's weather agency says",
       "title_source": "earliest_pick",
-      "title_url": "https://www.bangkokpost.com/world/3374719/india-mine-blast-toll-hits-42-fears-grow-for-missing-workers",
+      "title_url": "https://www.hindustantimes.com/world-news/72-magnitude-shakes-eastern-hokkaido-japans-weather-agency-says-101797600179882.html",
       "category": "아시아",
-      "primary_source": "Bangkok Post",
-      "excerpt": "The death toll from an explosion at an underground coal mine in eastern India rose to 42 on Friday as rescue teams battled toxic gases and a possible fire, ‌with hopes fading of finding any trapped wo",
-      "excerpt_en": "The death toll from an explosion at an underground coal mine in eastern India rose to 42 on Friday as rescue teams battled toxic gases and a possible fire, ‌with hopes fading of finding any trapped wo",
-      "excerpt_source": "CBC",
-      "excerpt_url": "https://www.cbc.ca/news/world/india-west-bengal-chinakuri-mine-9.7466926?cmp=rss",
+      "primary_source": "Hindustan Times",
+      "excerpt": "The Japan Meteorological Agency said the quake struck off the eastern coast of Hokkaido. The Bureau of Meteorology said there was no tsunami threat to Australia.",
+      "excerpt_en": "The Japan Meteorological Agency said the quake struck off the eastern coast of Hokkaido. The Bureau of Meteorology said there was no tsunami threat to Australia.",
+      "excerpt_source": "Sydney Morning Herald",
+      "excerpt_url": "https://www.smh.com.au/world/asia/magnitude-7-2-earthquake-strikes-off-japan-20261219-p61nob.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "translation_status": "failed",
       "score": 89,
       "score_breakdown": {
@@ -113,113 +240,102 @@
       "source_count": 4,
       "sources": [
         "ABC News",
-        "Bangkok Post",
-        "CBC",
-        "Euronews"
-      ],
-      "first_published_at": "2026-12-18T07:45:00+09:00",
-      "latest_published_at": "2026-12-18T14:58:45+09:00",
-      "articles": [
-        {
-          "title": "Death toll at explosion-hit coal mine in eastern India rises to 42",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/death-toll-explosion-hit-coal-mine-eastern-india-139030258",
-          "published_at": "14:58"
-        },
-        {
-          "title": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
-          "published_at": "13:29"
-        },
-        {
-          "title": "India coal mine search crews encounter setback as death toll rises to 42",
-          "source_name": "CBC",
-          "url": "https://www.cbc.ca/news/world/india-west-bengal-chinakuri-mine-9.7466926?cmp=rss",
-          "published_at": "12:31"
-        },
-        {
-          "title": "India mine blast toll hits 42, fears grow for missing workers",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3374719/india-mine-blast-toll-hits-42-fears-grow-for-missing-workers",
-          "published_at": "07:45"
-        }
-      ]
-    },
-    {
-      "id": "world-188",
-      "title": "Timeline: How Luigi Mangione went from Ivy League student to facing life in prison for killing a CEO",
-      "title_en": "Timeline: How Luigi Mangione went from Ivy League student to facing life in prison for killing a CEO",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-brian-thompson-sentencing-b3105038.html",
-      "category": "미국",
-      "primary_source": "The Independent",
-      "excerpt": "Luigi Mangione will be sentenced Friday on federal stalking charges related to his deadly shooting of a US health insurance executive in New York, with prosecutors seeking life in prison for what they",
-      "excerpt_en": "Luigi Mangione will be sentenced Friday on federal stalking charges related to his deadly shooting of a US health insurance executive in New York, with prosecutors seeking life in prison for what they",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss",
-      "translation_status": "failed",
-      "score": 83,
-      "score_breakdown": {
-        "article_score": 25,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 4,
-        "time_score": 3,
-        "raw75": 62
-      },
-      "area_value": 6,
-      "article_count": 6,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "France24",
+        "ABC News Australia",
         "Hindustan Times",
-        "The Independent"
+        "Sydney Morning Herald"
       ],
-      "first_published_at": "2026-12-18T08:10:02+09:00",
-      "latest_published_at": "2026-12-18T15:34:01+09:00",
+      "first_published_at": "2026-12-18T13:26:49+09:00",
+      "latest_published_at": "2026-12-18T22:34:31+09:00",
       "articles": [
         {
-          "title": "Brian Thompson’s wife and his family arrive at courthouse as Luigi Mangione learns fate over CEO’s murder",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-sentencing-updates-b3105243.html",
-          "published_at": "15:34"
+          "title": "'Megaquake' advisory in Japan after magnitude-7.2 tremor off Hokkaido",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620",
+          "published_at": "22:34"
         },
         {
-          "title": "The Latest: Luigi Mangione will be sentenced in killing of UnitedHealthcare CEO Brian Thompson",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/luigi-mangione-brian-thompson-manhattan-new-york-pennsylvania-b3105311.html",
-          "published_at": "14:29"
+          "title": "Magnitude 7.2 quake shakes Japan",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
+          "published_at": "19:19"
         },
         {
-          "title": "Mangione faces sentencing over killing of US health care boss",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/video/20261218-mangione-faces-sentencing-over-killing-of-us-health-care-boss",
-          "published_at": "11:12"
+          "title": "Magnitude 7.2 earthquake strikes off Japan",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/asia/magnitude-7-2-earthquake-strikes-off-japan-20261219-p61nob.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "13:48"
         },
         {
-          "title": "Luigi Mangione faces life at sentencing today with a New York murder trial still looming",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-brian-thompson-sentencing-b3105092.html",
-          "published_at": "09:23"
-        },
-        {
-          "title": "Luigi Mangione to be sentenced tonight for killing of UnitedHealthcare CEO: The case so far",
+          "title": "7.2 magnitude earthquake shakes eastern Hokkaido, Japan's weather agency says",
           "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/luigi-mangione-to-be-sentenced-tonight-for-killing-of-unitedhealthcare-ceo-the-case-so-far-101797580007700.html",
-          "published_at": "08:28"
-        },
-        {
-          "title": "Timeline: How Luigi Mangione went from Ivy League student to facing life in prison for killing a CEO",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-brian-thompson-sentencing-b3105038.html",
-          "published_at": "08:10"
+          "url": "https://www.hindustantimes.com/world-news/72-magnitude-shakes-eastern-hokkaido-japans-weather-agency-says-101797600179882.html",
+          "published_at": "13:26"
         }
       ]
     },
     {
-      "id": "world-299",
+      "id": "world-5",
+      "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
+      "title_en": "UN Security Council backs phased UNIFIL exit from Lebanon",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/un-security-council-backs-phased-unifil-exit-from-lebanon-101797620200741.html",
+      "category": "중동",
+      "primary_source": "Hindustan Times",
+      "excerpt": "UNITED NATIONS (UNITED STATES) - The Security Council on Friday agreed that the UN peacekeepers in Lebanon will be able to continue some of their work before a phased withdrawal concludes at the end o",
+      "excerpt_en": "UNITED NATIONS (UNITED STATES) - The Security Council on Friday agreed that the UN peacekeepers in Lebanon will be able to continue some of their work before a phased withdrawal concludes at the end o",
+      "excerpt_source": "Bangkok Post",
+      "excerpt_url": "https://www.bangkokpost.com/world/3375175/lebanon-peacekeepers-to-continue-missions-during-2027-drawdown-un-security-council",
+      "translation_status": "failed",
+      "score": 81,
+      "score_breakdown": {
+        "article_score": 22,
+        "diversity_score": 20,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 61
+      },
+      "area_value": 4,
+      "article_count": 4,
+      "syndicated_count": 0,
+      "source_count": 4,
+      "sources": [
+        "Bangkok Post",
+        "Channel News Asia",
+        "Hindustan Times",
+        "Reuters"
+      ],
+      "first_published_at": "2026-12-18T18:56:40+09:00",
+      "latest_published_at": "2026-12-18T21:18:25+09:00",
+      "articles": [
+        {
+          "title": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/lebanon-peacekeepers-continue-missions-during-2027-drawdown-un-security-council-6726326",
+          "published_at": "21:18"
+        },
+        {
+          "title": "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council",
+          "source_name": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/world/3375175/lebanon-peacekeepers-to-continue-missions-during-2027-drawdown-un-security-council",
+          "published_at": "20:45"
+        },
+        {
+          "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
+          "published_at": "19:37"
+        },
+        {
+          "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/un-security-council-backs-phased-unifil-exit-from-lebanon-101797620200741.html",
+          "published_at": "18:56"
+        }
+      ]
+    },
+    {
+      "id": "world-307",
       "title": "Theranos founder Elizabeth Holmes fights to have fraud conviction thrown out",
       "title_en": "Theranos founder Elizabeth Holmes fights to have fraud conviction thrown out",
       "title_source": "earliest_pick",
@@ -231,21 +347,20 @@
       "excerpt_source": "CBC",
       "excerpt_url": "https://www.cbc.ca/news/world/elizabeth-holmes-seeks-overturn-conviction-9.7466987?cmp=rss",
       "translation_status": "failed",
-      "score": 81,
+      "score": 80,
       "score_breakdown": {
         "article_score": 22,
         "diversity_score": 20,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 61
+        "time_score": 2,
+        "raw75": 60
       },
-      "area_value": 5,
-      "article_count": 5,
+      "area_value": 4,
+      "article_count": 4,
       "syndicated_count": 0,
-      "source_count": 5,
+      "source_count": 4,
       "sources": [
-        "ABC News Australia",
         "CBC",
         "Hindustan Times",
         "Sydney Morning Herald",
@@ -267,12 +382,6 @@
           "published_at": "09:30"
         },
         {
-          "title": "Elizabeth Holmes files motion to be released from prison",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-18/elizabeth-holmes-files-motion-to-vacate-fraud-conviction/107517146",
-          "published_at": "05:13"
-        },
-        {
           "title": "Elizabeth Holmes seeks to toss verdict after claiming prosecutor misconduct in Theranos case",
           "source_name": "Hindustan Times",
           "url": "https://www.hindustantimes.com/world-news/us-news/elizabeth-holmes-seeks-to-toss-verdict-after-claiming-prosecutor-misconduct-in-theranos-case-101797565890485.html",
@@ -287,229 +396,121 @@
       ]
     },
     {
-      "id": "world-269",
-      "title": "Cyber attacks could cut off entire cities, warns Canadian PM",
-      "title_en": "Cyber attacks could cut off entire cities, warns Canadian PM",
+      "id": "world-11",
+      "title": "US lawmakers press FIFA for details on Netflix World Cup deal",
+      "title_en": "US lawmakers press FIFA for details on Netflix World Cup deal",
       "title_source": "earliest_pick",
-      "title_url": "https://news.sky.com/story/cyber-attacks-could-cut-off-entire-cities-warns-canadian-pm-13625063",
+      "title_url": "https://www.channelnewsasia.com/business/us-lawmakers-press-fifa-details-netflix-world-cup-deal-6726271",
       "category": "미국",
-      "primary_source": "Sky News",
-      "excerpt": "Canadian Prime Minister Mark Carney says that cyberattacks could temporarily cut off cities as AI threats grow, explaining why his government urged Canadians this week to keep emergency cash, paper ma",
-      "excerpt_en": "Canadian Prime Minister Mark Carney says that cyberattacks could temporarily cut off cities as AI threats grow, explaining why his government urged Canadians this week to keep emergency cash, paper ma",
-      "excerpt_source": "ABC News",
-      "excerpt_url": "https://abcnews.com/International/wireStory/carney-cyberattacks-cut-off-cities-canada-urges-citizens-139017452",
+      "primary_source": "Channel News Asia",
+      "excerpt": "US lawmakers press FIFA for details on Netflix World Cup deal Reuters",
+      "excerpt_en": "US lawmakers press FIFA for details on Netflix World Cup deal Reuters",
+      "excerpt_source": "Reuters",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczZ1YkRvRFR2R2pvRHFNWTZmQTU3Y1hXWmJiVmJsZ2JYS0ZISE5sWTc0VzVnakRxTi0yaXVNTkt6c1J6ajVqX24tSzhxOWhwWThZOVRJRy1Ka3Y3cEhqS2FoSGtLQWF0S1hXZlpyVGdBVGs2LW5SM3NfNG5mUVRXUERHck9zMXNWZ01uYy12T2JlcEdjVVpMcDd3Y3V6dHhCbi04cWl3SWdpT21peUlwTHFOZw?oc=5",
       "translation_status": "failed",
-      "score": 77,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 58
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "ABC News",
-        "Hindustan Times",
-        "Sky News"
-      ],
-      "first_published_at": "2026-12-17T19:42:00+09:00",
-      "latest_published_at": "2026-12-18T13:07:57+09:00",
-      "articles": [
-        {
-          "title": "‘Please tell me you stole a towel’: Canadian PM Mark Carney’s ‘no branding’ dig at Trump’s Florida resort sparks laughter",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/please-tell-me-you-stole-a-towel-canadian-pm-mark-carney-s-no-branding-dig-at-trump-s-florida-resort-sparks-laughter-101797597995972.html",
-          "published_at": "13:07"
-        },
-        {
-          "title": "Carney says cyberattacks could cut off cities as Canada urges citizens to prepare",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/carney-cyberattacks-cut-off-cities-canada-urges-citizens-139017452",
-          "published_at": "20:08"
-        },
-        {
-          "title": "Cyber attacks could cut off entire cities, warns Canadian PM",
-          "source_name": "Sky News",
-          "url": "https://news.sky.com/story/cyber-attacks-could-cut-off-entire-cities-warns-canadian-pm-13625063",
-          "published_at": "19:42"
-        }
-      ]
-    },
-    {
-      "id": "world-343",
-      "title": "Magnitude 7.2 quake shakes Japan",
-      "title_en": "Magnitude 7.2 quake shakes Japan",
-      "title_source": "earliest_pick",
-      "title_url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
-      "category": "아시아",
-      "primary_source": "ABC News",
-      "excerpt": "The Japan Meteorological Agency said the quake struck off the eastern coast of Hokkaido. The Bureau of Meteorology said there was no tsunami threat to Australia.",
-      "excerpt_en": "The Japan Meteorological Agency said the quake struck off the eastern coast of Hokkaido. The Bureau of Meteorology said there was no tsunami threat to Australia.",
-      "excerpt_source": "Sydney Morning Herald",
-      "excerpt_url": "https://www.smh.com.au/world/asia/magnitude-7-2-earthquake-strikes-off-japan-20261219-p61nob.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "translation_status": "failed",
-      "score": 77,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 58
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "ABC News",
-        "Hindustan Times",
-        "Sydney Morning Herald"
-      ],
-      "first_published_at": "2026-12-18T13:25:29+09:00",
-      "latest_published_at": "2026-12-18T13:48:47+09:00",
-      "articles": [
-        {
-          "title": "Magnitude 7.2 earthquake strikes off Japan",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/asia/magnitude-7-2-earthquake-strikes-off-japan-20261219-p61nob.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "13:48"
-        },
-        {
-          "title": "7.2 magnitude earthquake shakes eastern Hokkaido, Japan's weather agency says",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/72-magnitude-shakes-eastern-hokkaido-japans-weather-agency-says-101797600179882.html",
-          "published_at": "13:26"
-        },
-        {
-          "title": "Magnitude 7.2 quake shakes Japan",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
-          "published_at": "13:25"
-        }
-      ]
-    },
-    {
-      "id": "world-95",
-      "title": "Inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
-      "title_en": "Inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
-      "title_source": "earliest_pick",
-      "title_url": "https://abcnews.com/International/wireStory/australian-inquiry-antisemitism-finds-intelligence-failures-bondi-hanukkah-139022931",
-      "category": "아시아",
-      "primary_source": "ABC News",
-      "excerpt": "A major independent inquiry into antisemitism in Australia says in its final report that there was no intelligence failure among the country’s security and law enforcement agencies that might have kep",
-      "excerpt_en": "A major independent inquiry into antisemitism in Australia says in its final report that there was no intelligence failure among the country’s security and law enforcement agencies that might have kep",
-      "excerpt_source": "ABC News",
-      "excerpt_url": "https://abcnews.com/International/wireStory/australian-inquiry-antisemitism-finds-intelligence-failures-bondi-hanukkah-139022931",
-      "translation_status": "failed",
-      "score": 76,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 57
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "ABC News",
-        "AP News",
-        "Euronews"
-      ],
-      "first_published_at": "2026-12-18T01:40:22+09:00",
-      "latest_published_at": "2026-12-18T10:04:08+09:00",
-      "articles": [
-        {
-          "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/18/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-sh",
-          "published_at": "10:04"
-        },
-        {
-          "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNmZMZVUxZzBFR0xTWTFic2tQZ0hVeHhGN3p0blFmR3JEQmdKc1RxMkJTNzgxS3luRUk1UklDOGhzTm5wV2JWbU43cXY3OGl0SjJHdTJPWGw1Z0RYTUlYalAxc2R2RUpKVEhjNjBMYkVPUUtoWldjSmVaMzV1VzBNYkJmVXdxOG1WQm1idndFSzJkM2ZmOV9XYkJheTFDUmJxRk1SaXlSNW5oX0F2OWJtel9VVnNpMUhubGM4bHp3?oc=5",
-          "published_at": "05:09"
-        },
-        {
-          "title": "Inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/australian-inquiry-antisemitism-finds-intelligence-failures-bondi-hanukkah-139022931",
-          "published_at": "01:40"
-        }
-      ]
-    },
-    {
-      "id": "world-300",
-      "title": "Trump says 'I have nothing to hide' after Senate overrides veto of Epstein files bill",
-      "title_en": "Trump says 'I have nothing to hide' after Senate overrides veto of Epstein files bill",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/trump-says-i-have-nothing-to-hide-after-senate-overrides-veto-of-epstein-files-bill-101797541920355.html",
-      "category": "미국",
-      "primary_source": "Hindustan Times",
-      "excerpt": "President Donald Trump rages that ‘nobody cared’ about Jeffrey Epstein’s crimes until he was re-elected and claimed the clamor for the release of the Department of Justice’s files, which he campaigned",
-      "excerpt_en": "President Donald Trump rages that ‘nobody cared’ about Jeffrey Epstein’s crimes until he was re-elected and claimed the clamor for the release of the Department of Justice’s files, which he campaigned",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-act-veto-congress-b3105078.html",
-      "translation_status": "failed",
-      "score": 73,
+      "score": 79,
       "score_breakdown": {
         "article_score": 22,
         "diversity_score": 15,
         "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 55
+        "breaking_score": 4,
+        "time_score": 3,
+        "raw75": 59
       },
       "area_value": 4,
       "article_count": 4,
       "syndicated_count": 0,
       "source_count": 3,
       "sources": [
-        "Euronews",
-        "Hindustan Times",
+        "Channel News Asia",
+        "Reuters",
         "The Independent"
       ],
-      "first_published_at": "2026-12-17T21:45:48+09:00",
-      "latest_published_at": "2026-12-18T09:19:09+09:00",
+      "first_published_at": "2026-12-18T19:54:05+09:00",
+      "latest_published_at": "2026-12-18T22:15:33+09:00",
       "articles": [
         {
-          "title": "Trump insists he has ‘nothing to hide’ after Congress overrides Epstein bill veto",
+          "title": "US lawmakers press FIFA for details on Netflix World Cup deal",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczZ1YkRvRFR2R2pvRHFNWTZmQTU3Y1hXWmJiVmJsZ2JYS0ZISE5sWTc0VzVnakRxTi0yaXVNTkt6c1J6ajVqX24tSzhxOWhwWThZOVRJRy1Ka3Y3cEhqS2FoSGtLQWF0S1hXZlpyVGdBVGs2LW5SM3NfNG5mUVRXUERHck9zMXNWZ01uYy12T2JlcEdjVVpMcDd3Y3V6dHhCbi04cWl3SWdpT21peUlwTHFOZw?oc=5",
+          "published_at": "22:15"
+        },
+        {
+          "title": "Sudan seeks automatic 2030 World Cup berth on humanitarian grounds",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/sport/sudan-seeks-automatic-2030-world-cup-berth-humanitarian-grounds-6726391",
+          "published_at": "21:35"
+        },
+        {
+          "title": "US lawmakers demand answers from Fifa over Netflix’s $3.75 billion World Cup deal",
           "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-act-veto-congress-b3105078.html",
-          "published_at": "09:19"
+          "url": "https://www.independent.co.uk/sport/football/netflix-world-cup-rights-deal-fifa-us-congress-b3105509.html",
+          "published_at": "20:15"
         },
         {
-          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
-          "published_at": "05:01"
-        },
-        {
-          "title": "Trump moans he’s not being asked to help fight crime in LA and NYC as Epstein bill dogs him",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-crime-new-york-los-angeles-b3104941.html",
-          "published_at": "23:24"
-        },
-        {
-          "title": "Trump says 'I have nothing to hide' after Senate overrides veto of Epstein files bill",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-says-i-have-nothing-to-hide-after-senate-overrides-veto-of-epstein-files-bill-101797541920355.html",
-          "published_at": "21:45"
+          "title": "US lawmakers press FIFA for details on Netflix World Cup deal",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/business/us-lawmakers-press-fifa-details-netflix-world-cup-deal-6726271",
+          "published_at": "19:54"
         }
       ]
     },
     {
-      "id": "world-167",
+      "id": "world-321",
+      "title": "The U.N. ​Is About to be Leaderless, Reflecting its Broader Paralysis",
+      "title_en": "The U.N. ​Is About to be Leaderless, Reflecting its Broader Paralysis",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/the-u-n-is-about-to-be-leaderless-reflecting-its-broader-paralysis-101797563978508.html",
+      "category": "기타",
+      "primary_source": "Hindustan Times",
+      "excerpt": "The apparent powerlessness of the United Nations is often lamented, but the top job is not a symbolic position amid unprecedented interstate conflict, says this think tank researcher.",
+      "excerpt_en": "The apparent powerlessness of the United Nations is often lamented, but the top job is not a symbolic position amid unprecedented interstate conflict, says this think tank researcher.",
+      "excerpt_source": "Channel News Asia",
+      "excerpt_url": "https://www.channelnewsasia.com/commentary/united-nations-secretary-general-deadlock-matters-world-6725331",
+      "translation_status": "failed",
+      "score": 73,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 15,
+        "breaking_score": 4,
+        "time_score": 3,
+        "raw75": 55
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "Channel News Asia",
+        "Euronews",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2026-12-18T03:21:35+09:00",
+      "latest_published_at": "2026-12-18T22:00:00+09:00",
+      "articles": [
+        {
+          "title": "Commentary: The UN can’t agree on a new secretary general – that deadlock matters for the world",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/commentary/united-nations-secretary-general-deadlock-matters-world-6725331",
+          "published_at": "22:00"
+        },
+        {
+          "title": "UN P5 'divided between themselves' amid deadlock for Secretary-General, says expert",
+          "source_name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/18/un-p5-divided-between-themselves-amid-deadlock-for-secretary-general-says-expert",
+          "published_at": "11:44"
+        },
+        {
+          "title": "The U.N. ​Is About to be Leaderless, Reflecting its Broader Paralysis",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/the-u-n-is-about-to-be-leaderless-reflecting-its-broader-paralysis-101797563978508.html",
+          "published_at": "03:21"
+        }
+      ]
+    },
+    {
+      "id": "world-162",
       "title": "Peruvian rescuers battle unstable ground in race to find survivors after mudslide",
       "title_en": "Peruvian rescuers battle unstable ground in race to find survivors after mudslide",
       "title_source": "earliest_pick",
@@ -563,7 +564,114 @@
       ]
     },
     {
-      "id": "world-118",
+      "id": "world-9",
+      "title": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year",
+      "title_en": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
+      "category": "아시아",
+      "primary_source": "SCMP",
+      "excerpt": "⁠US President ⁠Donald Trump on Friday said a meeting between himself and North Korean leader Kim Jong-un would be scheduled sometime next ‌year. “I have a very good relationship with Kim Jong-un, and ",
+      "excerpt_en": "⁠US President ⁠Donald Trump on Friday said a meeting between himself and North Korean leader Kim Jong-un would be scheduled sometime next ‌year. “I have a very good relationship with Kim Jong-un, and ",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
+      "translation_status": "failed",
+      "score": 69,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 52
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "Hindustan Times",
+        "Reuters",
+        "SCMP"
+      ],
+      "first_published_at": "2026-12-18T22:22:20+09:00",
+      "latest_published_at": "2026-12-18T22:51:27+09:00",
+      "articles": [
+        {
+          "title": "Trump anticipates meeting with Kim Jong Un next year, touts their ‘very good relationship’",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-anticipates-meeting-with-kim-jong-un-next-year-touts-their-very-good-relationship-101797631670675.html",
+          "published_at": "22:51"
+        },
+        {
+          "title": "Trump says a meeting with North Korean leader will be arranged next year",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjBjWGxkVmJ5ZS1mbVB1WW5CaGVpN29Fc284QkdEQWJ1dG0xOTYyRDI3UXJpOVF3Wlc4dTFER0MxdDBDV3BlREtXczgyN1pTdHh0eW1RaEVIRDR3T0ZFajlVeDRQWnBhczhkTUhib0ljM1N0RE9DZTFhWXgwOGdTcDJ6cGJJVnItaEFVWGRBQUI5TEJiYW5VaXpyZF96ekF4OWNpVmhIanFWalhvRGtKYlBicUxlSnVqY3o5aFR3RUQ0SVFQ?oc=5",
+          "published_at": "22:40"
+        },
+        {
+          "title": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
+          "published_at": "22:22"
+        }
+      ]
+    },
+    {
+      "id": "world-91",
+      "title": "Factory blasts come as third major disaster in 4 years in Serbia",
+      "title_en": "Factory blasts come as third major disaster in 4 years in Serbia",
+      "title_source": "earliest_pick",
+      "title_url": "https://abcnews.com/International/wireStory/factory-blasts-major-disaster-4-years-serbia-139028668",
+      "category": "기타",
+      "primary_source": "ABC News",
+      "excerpt": "Serbian authorities say that the death toll from a series of blasts at an explosives factory outside Serbia’s capital Belgrade has risen to 16",
+      "excerpt_en": "Serbian authorities say that the death toll from a series of blasts at an explosives factory outside Serbia’s capital Belgrade has risen to 16",
+      "excerpt_source": "ABC News",
+      "excerpt_url": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-rises-16-139038536",
+      "translation_status": "failed",
+      "score": 69,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 52
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "ABC News",
+        "AP News"
+      ],
+      "first_published_at": "2026-12-18T07:19:10+09:00",
+      "latest_published_at": "2026-12-18T15:38:30+09:00",
+      "articles": [
+        {
+          "title": "Death toll from Serbia's explosives factory blasts rises to 16",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/death-toll-serbias-explosives-factory-blasts-rises-16-139038536",
+          "published_at": "15:38"
+        },
+        {
+          "title": "Death toll from Serbia’s explosives factory blasts rises to 16",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN0JRTl9TYjlSOUdmLXp0Nmd6N2gyVnpXcllCbndyR3RlRmVtZmhJM3lHS2VWNzlIdURlNkZQVXJWX0lPaTRMajJ5SkVyUjJGQmd1NERiQ2YzZnJFcTlhR0xFMjltTXRhNExFSEV0RFNTaUNMcnY1Z2M4eFFnSVl3OXF5MEJkYkRnR2dFaHAzVXNRRlVsRG1EN1BJQy1fQk9kRF9tdm0zNnNFZ2lORGhB?oc=5",
+          "published_at": "15:21"
+        },
+        {
+          "title": "Factory blasts come as third major disaster in 4 years in Serbia",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/factory-blasts-major-disaster-4-years-serbia-139028668",
+          "published_at": "07:19"
+        }
+      ]
+    },
+    {
+      "id": "world-113",
       "title": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
       "title_en": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
       "title_source": "earliest_pick",
@@ -594,19 +702,19 @@
         "CBS News"
       ],
       "first_published_at": "2026-12-18T11:06:51+09:00",
-      "latest_published_at": "2026-12-18T12:05:11+09:00",
+      "latest_published_at": "2026-12-18T16:35:53+09:00",
       "articles": [
         {
-          "title": "14 migrants, including 6 children, dead in shipwreck off Italian island",
+          "title": "16 migrants, including 8 children, dead in shipwreck off Italian island",
           "source_name": "CBS News",
           "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
-          "published_at": "12:05"
+          "published_at": "16:35"
         },
         {
-          "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
           "source_name": "BBC",
           "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-          "published_at": "11:57"
+          "published_at": "16:24"
         },
         {
           "title": "At least 14 migrants dead after dinghy strikes rocks off Italian island of Lampedusa",
@@ -617,17 +725,17 @@
       ]
     },
     {
-      "id": "world-199",
-      "title": "Australia inquiry finds no intelligence failure before Bondi attack",
-      "title_en": "Australia inquiry finds no intelligence failure before Bondi attack",
+      "id": "world-254",
+      "title": "Australian inquiry concludes security agencies couldn’t have prevented Bondi attack",
+      "title_en": "Australian inquiry concludes security agencies couldn’t have prevented Bondi attack",
       "title_source": "earliest_pick",
-      "title_url": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
+      "title_url": "https://www.independent.co.uk/news/world/australasia/australia-bondi-beach-attack-anthony-albanese-royal-commission-b3104995.html",
       "category": "아시아",
-      "primary_source": "France24",
-      "excerpt": "Australia’s royal commission has recommended sweeping measures to combat antisemitism, including reforms to gun licensing, hate-crime reporting and education, while finding no intelligence failure tha",
-      "excerpt_en": "Australia’s royal commission has recommended sweeping measures to combat antisemitism, including reforms to gun licensing, hate-crime reporting and education, while finding no intelligence failure tha",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
+      "primary_source": "The Independent",
+      "excerpt": "A royal commission into antisemitism in Australia found \"no reasonable basis\" to say intelligence failures led to the Bondi Beach attack, but warned there was an enduring threat to Jewish Australians.",
+      "excerpt_en": "A royal commission into antisemitism in Australia found \"no reasonable basis\" to say intelligence failures led to the Bondi Beach attack, but warned there was an enduring threat to Jewish Australians.",
+      "excerpt_source": "Euronews",
+      "excerpt_url": "https://www.euronews.com/2026/12/18/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-sh",
       "translation_status": "failed",
       "score": 69,
       "score_breakdown": {
@@ -643,13 +751,19 @@
       "syndicated_count": 0,
       "source_count": 3,
       "sources": [
-        "France24",
+        "Euronews",
         "Sky News",
         "The Independent"
       ],
-      "first_published_at": "2026-12-18T04:16:03+09:00",
-      "latest_published_at": "2026-12-18T08:56:00+09:00",
+      "first_published_at": "2026-12-18T05:44:31+09:00",
+      "latest_published_at": "2026-12-18T10:04:08+09:00",
       "articles": [
+        {
+          "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
+          "source_name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/18/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-sh",
+          "published_at": "10:04"
+        },
         {
           "title": "Bondi inquiry finds no intelligence failure before deadly attack on Jewish event",
           "source_name": "Sky News",
@@ -661,378 +775,131 @@
           "source_name": "The Independent",
           "url": "https://www.independent.co.uk/news/world/australasia/australia-bondi-beach-attack-anthony-albanese-royal-commission-b3104995.html",
           "published_at": "05:44"
-        },
-        {
-          "title": "Australia inquiry finds no intelligence failure before Bondi attack",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
-          "published_at": "04:16"
         }
       ]
     },
     {
-      "id": "world-82",
-      "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
-      "title_en": "New York City moves to regulate Amazon deliveries as company threatens new fees",
+      "id": "world-320",
+      "title": "India coal mine search crews encounter setback as death toll rises to 42",
+      "title_en": "India coal mine search crews encounter setback as death toll rises to 42",
       "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/amazon-new-york-city-jeff-bezos-zohran-mamdani-fedex-b3104861.html",
-      "category": "미국",
-      "primary_source": "The Independent",
-      "excerpt": "It allows Amazon to continue using dozens of local delivery companies but bars them from controlling routes or hiring, firing and disciplining employees.",
-      "excerpt_en": "It allows Amazon to continue using dozens of local delivery companies but bars them from controlling routes or hiring, firing and disciplining employees.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/new-york-city-passes-bill-targeting-amazon-s-delivery-model-company-threatens-to-move-operations-out-of-city-101797560176053.html",
-      "translation_status": "failed",
-      "score": 68,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 51
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "Hindustan Times",
-        "Reuters",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-17T19:40:49+09:00",
-      "latest_published_at": "2026-12-18T02:26:05+09:00",
-      "articles": [
-        {
-          "title": "New York City passes bill targeting Amazon’s delivery model; company threatens to move operations out of city",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/new-york-city-passes-bill-targeting-amazon-s-delivery-model-company-threatens-to-move-operations-out-of-city-101797560176053.html",
-          "published_at": "02:26"
-        },
-        {
-          "title": "New York City approves safety bill regulating Amazon package deliveries",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTjA1ZE8xVjNOR252czJueE91Sk42WWdsVzlHNWQteGdQaXdHNXAyaC1jWmpfd2ZpOUNfRzNyRFducmY1MTlwTjlHVDZ3SXRkd1VrUng4LXIyb2VxeGs0bU9hai1DeGNZNk5hMGJzNXFvMnBvXzQxNURwb01rMVVEdmxHeFplYmhxNXh1UkRWN3lNNDhyYnZPR0l2ZmFSdlRxdHJhNTdFQ29zcHNFLXJHTW9CR296czlVV0pZUGt5UUZhQQ?oc=5",
-          "published_at": "22:23"
-        },
-        {
-          "title": "New York City moves to regulate Amazon deliveries as company threatens new fees",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/amazon-new-york-city-jeff-bezos-zohran-mamdani-fedex-b3104861.html",
-          "published_at": "19:40"
-        }
-      ]
-    },
-    {
-      "id": "world-89",
-      "title": "Congress sticks it to Trump and quickly overrides his veto of Epstein files bill",
-      "title_en": "Congress sticks it to Trump and quickly overrides his veto of Epstein files bill",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-congress-overrides-veto-epstein-bill-senate-vote-b3104842.html",
-      "category": "유럽",
-      "primary_source": "The Independent",
-      "excerpt": "The Republican-controlled Congress on Thursday quickly overrode President Donald Trump's veto of legislation that would force ​his administration to release more files related to the late sex offender",
-      "excerpt_en": "The Republican-controlled Congress on Thursday quickly overrode President Donald Trump's veto of legislation that would force ​his administration to release more files related to the late sex offender",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/video/20261218-historic-vote-defying-trump-republican-congress-quickly-overrides-his-epstein-veto",
-      "translation_status": "failed",
-      "score": 68,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 51
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "France24",
-        "Reuters",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-17T20:59:02+09:00",
-      "latest_published_at": "2026-12-18T11:32:02+09:00",
-      "articles": [
-        {
-          "title": "Defying Trump, Republican Congress quickly overrides his Epstein veto",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWZGTFVXMjliT1ZYVjkwcWNxZk9jbkJJN0llVzNVWURUTFBRcEI4d1lPcW9Ba1UzZmJXWVhfUnhLeWVqUl82YUF6RUFRUHVha0FGazZsSGUxUlNfb0Y1X3B5VE1QajNDdy1aN2hSTWxabVNZY2JRZWFTWDBDVlZIdEVITV9GMjJoVFJ1Z3J3VlJGU1o4YnVPVG5WcThqSVNES1hPTUhUWlp2bkQzMFln?oc=5",
-          "published_at": "11:32"
-        },
-        {
-          "title": "'Historic vote': Defying Trump, Republican Congress quickly overrides his Epstein veto",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/video/20261218-historic-vote-defying-trump-republican-congress-quickly-overrides-his-epstein-veto",
-          "published_at": "11:15"
-        },
-        {
-          "title": "Congress sticks it to Trump and quickly overrides his veto of Epstein files bill",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-congress-overrides-veto-epstein-bill-senate-vote-b3104842.html",
-          "published_at": "20:59"
-        }
-      ]
-    },
-    {
-      "id": "world-94",
-      "title": "‘No, no, no’: Lutnick seeks to shift blame over Nvidia scandal in combative Senate grilling",
-      "title_en": "‘No, no, no’: Lutnick seeks to shift blame over Nvidia scandal in combative Senate grilling",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.smh.com.au/world/north-america/chinese-businesswoman-alice-huang-to-be-indicted-very-soon-lutnick-tells-nvidia-hearing-20261218-p61nfb.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "category": "미국",
-      "primary_source": "Sydney Morning Herald",
-      "excerpt": "As the commerce secretary faced calls for his resignation, Lutnick denied “going soft on national security” and shifted blame towards other Trump officials.",
-      "excerpt_en": "As the commerce secretary faced calls for his resignation, Lutnick denied “going soft on national security” and shifted blame towards other Trump officials.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/howard-lutnick-shifts-blame-amid-nvidia-chip-smuggling-row-hints-at-indictment-for-alice-huang-key-takeaways-101797579211941.html",
-      "translation_status": "failed",
-      "score": 68,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 51
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "AP News",
-        "Hindustan Times",
-        "Sydney Morning Herald"
-      ],
-      "first_published_at": "2026-12-17T20:13:15+09:00",
-      "latest_published_at": "2026-12-18T09:02:31+09:00",
-      "articles": [
-        {
-          "title": "Lutnick shifts blame amid Nvidia chip smuggling row; hints at indictment for Alice Huang | Key takeaways",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/howard-lutnick-shifts-blame-amid-nvidia-chip-smuggling-row-hints-at-indictment-for-alice-huang-key-takeaways-101797579211941.html",
-          "published_at": "09:02"
-        },
-        {
-          "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
-          "published_at": "20:35"
-        },
-        {
-          "title": "‘No, no, no’: Lutnick seeks to shift blame over Nvidia scandal in combative Senate grilling",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/north-america/chinese-businesswoman-alice-huang-to-be-indicted-very-soon-lutnick-tells-nvidia-hearing-20261218-p61nfb.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "20:13"
-        }
-      ]
-    },
-    {
-      "id": "world-281",
-      "title": "Israeli spy targeted White House aide in ‘honeypot’ before US agencies foiled plot, report claims",
-      "title_en": "Israeli spy targeted White House aide in ‘honeypot’ before US agencies foiled plot, report claims",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/israeli-spy-targeted-white-house-aide-before-us-agencies-foiled-honeypot-plot-report-claims-101797537815455.html",
-      "category": "중동",
-      "primary_source": "Hindustan Times",
-      "excerpt": "A rambling late-night veto message on Truth Social, a toothless decoy bill rolled out Thursday morning, and a bizarre joint intervention by both the White House Counsel and the Attorney General were s",
-      "excerpt_en": "A rambling late-night veto message on Truth Social, a toothless decoy bill rolled out Thursday morning, and a bizarre joint intervention by both the White House Counsel and the Attorney General were s",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-transparency-veto-b3104889.html",
-      "translation_status": "failed",
-      "score": 68,
-      "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 15,
-        "major_score": 10,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 51
-      },
-      "area_value": 4,
-      "article_count": 4,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "Hindustan Times",
-        "The Independent",
-        "Times of India"
-      ],
-      "first_published_at": "2026-12-17T20:22:50+09:00",
-      "latest_published_at": "2026-12-18T14:34:01+09:00",
-      "articles": [
-        {
-          "title": "Soviet space dog’s daughter gifted to JFK had ‘pupniks’ at the White House",
-          "source_name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/world/us/a-soviet-space-dogs-daughter-was-gifted-to-john-f-kennedy-she-later-had-puppies-nicknamed-pupniks-at-the-white-house/articleshow/136847203.cms",
-          "published_at": "14:34"
-        },
-        {
-          "title": "Kevin Hassett says Trump will ‘make the call’ on Fed Governor Lisa Cook after she skips White House hearing",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-lisa-cook-fed-report-b3105312.html",
-          "published_at": "14:32"
-        },
-        {
-          "title": "Why is Trump making it look like he has something to hide over the Epstein Files?",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-transparency-veto-b3104889.html",
-          "published_at": "12:18"
-        },
-        {
-          "title": "Israeli spy targeted White House aide in ‘honeypot’ before US agencies foiled plot, report claims",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/israeli-spy-targeted-white-house-aide-before-us-agencies-foiled-honeypot-plot-report-claims-101797537815455.html",
-          "published_at": "20:22"
-        }
-      ]
-    },
-    {
-      "id": "world-295",
-      "title": "Oklahoma man who had 3 'last meals' on death row is back in court and hopes to stay free",
-      "title_en": "Oklahoma man who had 3 'last meals' on death row is back in court and hopes to stay free",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/oklahoma-man-who-had-3-last-meals-on-death-row-is-back-in-court-and-hopes-to-stay-free-101797532832442.html",
-      "category": "미국",
-      "primary_source": "Hindustan Times",
-      "excerpt": "During his nearly 30 years in prison, Richard Glossip had nine execution dates set for him and was once spared only because of a mix-up with a lethal injection drug.",
-      "excerpt_en": "During his nearly 30 years in prison, Richard Glossip had nine execution dates set for him and was once spared only because of a mix-up with a lethal injection drug.",
-      "excerpt_source": "Euronews",
-      "excerpt_url": "https://www.euronews.com/2026/12/18/us-death-row-inmate-who-had-three-last-meals-walks-free-after-plea-deal",
-      "translation_status": "failed",
-      "score": 68,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 51
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "Euronews",
-        "Hindustan Times",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-17T18:40:31+09:00",
-      "latest_published_at": "2026-12-18T10:52:53+09:00",
-      "articles": [
-        {
-          "title": "Former death row inmate Richard Glossip walks free after 3 ‘last meals’ and decades fighting for his life",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/richard-glossip-death-row-release-last-meal-b3105154.html",
-          "published_at": "10:52"
-        },
-        {
-          "title": "US death row inmate who had three 'last meals' walks free after plea deal",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/18/us-death-row-inmate-who-had-three-last-meals-walks-free-after-plea-deal",
-          "published_at": "08:58"
-        },
-        {
-          "title": "Oklahoma man who had 3 'last meals' on death row is back in court and hopes to stay free",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/oklahoma-man-who-had-3-last-meals-on-death-row-is-back-in-court-and-hopes-to-stay-free-101797532832442.html",
-          "published_at": "18:40"
-        }
-      ]
-    },
-    {
-      "id": "world-298",
-      "title": "US Senate votes to override Trump's veto of Epstein files bill",
-      "title_en": "US Senate votes to override Trump's veto of Epstein files bill",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/us-senate-votes-to-override-trumps-veto-of-epstein-files-bill-101797532067720.html",
-      "category": "유럽",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Both the House of Representatives and the Senate overwhelmingly voted to overturn the president’s veto of the Epstein Files Transparency Act II within hours of Trump’s attempt to block it.",
-      "excerpt_en": "Both the House of Representatives and the Senate overwhelmingly voted to overturn the president’s veto of the Epstein Files Transparency Act II within hours of Trump’s attempt to block it.",
-      "excerpt_source": "Sydney Morning Herald",
-      "excerpt_url": "https://www.smh.com.au/world/north-america/trump-vetoes-bill-to-force-the-release-of-additional-epstein-files-20261217-p61ncv.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "translation_status": "failed",
-      "score": 67,
-      "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 15,
-        "major_score": 10,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 50
-      },
-      "area_value": 5,
-      "article_count": 5,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "Hindustan Times",
-        "Sydney Morning Herald",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-17T18:50:31+09:00",
-      "latest_published_at": "2026-12-18T09:46:02+09:00",
-      "articles": [
-        {
-          "title": "GOP strategist says Trump’s veto power ‘didn’t even make it to January’ after Epstein files override",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-veto-override-b3105113.html",
-          "published_at": "09:46"
-        },
-        {
-          "title": "Congress overturns Trump’s veto of Epstein files bill in stunning rebuke",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/north-america/trump-vetoes-bill-to-force-the-release-of-additional-epstein-files-20261217-p61ncv.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "21:35"
-        },
-        {
-          "title": "Alabama's Tommy Tuberville, only Senator to vote against overriding Trump's veto on Epstein files bill, explains decision",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/alabamas-tommy-tuberville-only-senator-to-vote-against-overriding-trumps-veto-on-epstein-files-bill-explains-decision-101797534765038.html",
-          "published_at": "19:20"
-        },
-        {
-          "title": "Andy Ogles, Clay Higgins and Tom McClintock explain their vote against overriding Trump veto on Epstein files bill",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/andy-ogles-clay-higgins-and-tom-mcclintock-explain-their-vote-against-overriding-trump-veto-on-epstein-files-bill-101797531900583.html",
-          "published_at": "18:51"
-        },
-        {
-          "title": "US Senate votes to override Trump's veto of Epstein files bill",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-votes-to-override-trumps-veto-of-epstein-files-bill-101797532067720.html",
-          "published_at": "18:50"
-        }
-      ]
-    },
-    {
-      "id": "world-35",
-      "title": "North Korea says Japan readying to become 'war state' with nuclear-powered subs",
-      "title_en": "North Korea says Japan readying to become 'war state' with nuclear-powered subs",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdkVIZUx5STljM0FCM3FWQngxbU9uWndaT0RDbGdnRUM3R21XTkNyMVZYSVBYb01qbWc4YTZrdi15aXNuV0Ywd0lKQWhFaEtnRjREejdVeG15RUltZjd0Vjlia3VIc3AyekJrbmhXVE5wU0VseVZRaG1YNDFyRWc3RG91MU1WWVV0ejg0TGxnZEJMc3hyQjRnTW56RHZzaVMyaVB3dnhvYjZrdXB4VXFpQ0NLMmFHOGI4cUxpUnIyMXd3a2pEUXRFdElsNmswUTh4TTlZ?oc=5",
+      "title_url": "https://www.cbc.ca/news/world/india-west-bengal-chinakuri-mine-9.7466926?cmp=rss",
       "category": "아시아",
-      "primary_source": "Reuters",
-      "excerpt": "Japan is strengthening ⁠its ⁠military posture to acquire ⁠pre-emptive attack capabilities in its move to a new “war state”, North Korea’s state media said on Friday, after Tokyo released a new ‌securi",
-      "excerpt_en": "Japan is strengthening ⁠its ⁠military posture to acquire ⁠pre-emptive attack capabilities in its move to a new “war state”, North Korea’s state media said on Friday, after Tokyo released a new ‌securi",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/asia/east-asia/article/3378626/north-korea-blasts-japans-conspiratorial-way-build-nuclear-submarines",
+      "primary_source": "CBC",
+      "excerpt": "The death toll from an explosion at an underground coal mine in eastern India rose to 42 on Friday as rescue teams battled toxic gases and a possible fire, ‌with hopes fading of finding any trapped wo",
+      "excerpt_en": "The death toll from an explosion at an underground coal mine in eastern India rose to 42 on Friday as rescue teams battled toxic gases and a possible fire, ‌with hopes fading of finding any trapped wo",
+      "excerpt_source": "CBC",
+      "excerpt_url": "https://www.cbc.ca/news/world/india-west-bengal-chinakuri-mine-9.7466926?cmp=rss",
       "translation_status": "failed",
-      "score": 64,
+      "score": 69,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 10,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 52
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "ABC News",
+        "CBC",
+        "Euronews"
+      ],
+      "first_published_at": "2026-12-18T12:31:46+09:00",
+      "latest_published_at": "2026-12-18T14:58:45+09:00",
+      "articles": [
+        {
+          "title": "Death toll at explosion-hit coal mine in eastern India rises to 42",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/death-toll-explosion-hit-coal-mine-eastern-india-139030258",
+          "published_at": "14:58"
+        },
+        {
+          "title": "Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause",
+          "source_name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
+          "published_at": "13:29"
+        },
+        {
+          "title": "India coal mine search crews encounter setback as death toll rises to 42",
+          "source_name": "CBC",
+          "url": "https://www.cbc.ca/news/world/india-west-bengal-chinakuri-mine-9.7466926?cmp=rss",
+          "published_at": "12:31"
+        }
+      ]
+    },
+    {
+      "id": "world-265",
+      "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
+      "title_en": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
+      "title_source": "earliest_pick",
+      "title_url": "https://abcnews.com/International/wireStory/putin-outlines-plans-modernize-russias-military-vows-meet-139012686",
+      "category": "유럽",
+      "primary_source": "ABC News",
+      "excerpt": "Russian President Vladimir Putin has set ambitious goals for the country’s military modernization, pledging to build new nuclear-capable missiles, submarines and bombers, develop the broadband satelli",
+      "excerpt_en": "Russian President Vladimir Putin has set ambitious goals for the country’s military modernization, pledging to build new nuclear-capable missiles, submarines and bombers, develop the broadband satelli",
+      "excerpt_source": "ABC News",
+      "excerpt_url": "https://abcnews.com/International/wireStory/putin-outlines-plans-modernize-russias-military-vows-meet-139012686",
+      "translation_status": "failed",
+      "score": 65,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 9,
-        "time_score": 2,
-        "raw75": 48
+        "time_score": 3,
+        "raw75": 49
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "ABC News",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-18T07:29:04+09:00",
+      "latest_published_at": "2026-12-18T20:46:31+09:00",
+      "articles": [
+        {
+          "title": "Putin outlines ambitious military modernization plans and vows to achieve goals in Ukraine",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/vladimir-putin-ukraine-moscow-nato-europe-b3104797.html",
+          "published_at": "20:46"
+        },
+        {
+          "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/putin-outlines-plans-modernize-russias-military-vows-meet-139012686",
+          "published_at": "07:29"
+        }
+      ]
+    },
+    {
+      "id": "world-45",
+      "title": "US designates nihilist group Maniac Murder Cult a foreign terrorist organization",
+      "title_en": "US designates nihilist group Maniac Murder Cult a foreign terrorist organization",
+      "title_source": "earliest_pick",
+      "title_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDFMZ3JWWk8tb1RXdWF6bjZPY2lUcEhheEFvQ2VQd0FSQ09POU9NbmRKUWNLWjM2cW84eHUxd0h2T3k5Q1lJTHpvd05JZjhVR3JIWlIwYkstOWJESFZGeVpOekc3QmJwZFE1OUdBZ25ydFp3S2VZeFBLaTFaR3pIYXU2Y3YyNXRHbXk3dEhPSnA0clMwMEpCc01xemw5N1NPT190OTdQTjhFbE5o?oc=5",
+      "category": "미국",
+      "primary_source": "Reuters",
+      "excerpt": "One of its leaders was sentenced in May for plotting a mass-casualty attack in New York City",
+      "excerpt_en": "One of its leaders was sentenced in May for plotting a mass-casualty attack in New York City",
+      "excerpt_source": "The Independent",
+      "excerpt_url": "https://www.independent.co.uk/news/world/americas/us-politics/maniac-murder-cult-foreign-terrorist-designation-trump-b3105545.html",
+      "translation_status": "failed",
+      "score": 63,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 47
       },
       "area_value": 2,
       "article_count": 2,
@@ -1040,27 +907,229 @@
       "source_count": 2,
       "sources": [
         "Reuters",
-        "SCMP"
+        "The Independent"
       ],
-      "first_published_at": "2026-12-18T09:08:51+09:00",
-      "latest_published_at": "2026-12-18T10:00:30+09:00",
+      "first_published_at": "2026-12-18T16:41:19+09:00",
+      "latest_published_at": "2026-12-18T21:57:50+09:00",
       "articles": [
         {
-          "title": "North Korea blasts Japan’s ‘conspiratorial way’ to build nuclear submarines",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3378626/north-korea-blasts-japans-conspiratorial-way-build-nuclear-submarines",
-          "published_at": "10:00"
+          "title": "US labels nihilist group Maniac Murder Cult a foreign terrorist organization after NYC poison plot",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/maniac-murder-cult-foreign-terrorist-designation-trump-b3105545.html",
+          "published_at": "21:57"
         },
         {
-          "title": "North Korea says Japan readying to become 'war state' with nuclear-powered subs",
+          "title": "US designates nihilist group Maniac Murder Cult a foreign terrorist organization",
           "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdkVIZUx5STljM0FCM3FWQngxbU9uWndaT0RDbGdnRUM3R21XTkNyMVZYSVBYb01qbWc4YTZrdi15aXNuV0Ywd0lKQWhFaEtnRjREejdVeG15RUltZjd0Vjlia3VIc3AyekJrbmhXVE5wU0VseVZRaG1YNDFyRWc3RG91MU1WWVV0ejg0TGxnZEJMc3hyQjRnTW56RHZzaVMyaVB3dnhvYjZrdXB4VXFpQ0NLMmFHOGI4cUxpUnIyMXd3a2pEUXRFdElsNmswUTh4TTlZ?oc=5",
-          "published_at": "09:08"
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDFMZ3JWWk8tb1RXdWF6bjZPY2lUcEhheEFvQ2VQd0FSQ09POU9NbmRKUWNLWjM2cW84eHUxd0h2T3k5Q1lJTHpvd05JZjhVR3JIWlIwYkstOWJESFZGeVpOekc3QmJwZFE1OUdBZ25ydFp3S2VZeFBLaTFaR3pIYXU2Y3YyNXRHbXk3dEhPSnA0clMwMEpCc01xemw5N1NPT190OTdQTjhFbE5o?oc=5",
+          "published_at": "16:41"
         }
       ]
     },
     {
-      "id": "world-282",
+      "id": "world-112",
+      "title": "Canada’s top court sides with driver in battle over random traffic stops",
+      "title_en": "Canada’s top court sides with driver in battle over random traffic stops",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.independent.co.uk/news/world/americas/canada-random-police-stops-racial-profiling-court-ruling-b3105444.html",
+      "category": "미국",
+      "primary_source": "The Independent",
+      "excerpt": "The Supreme Court said that random traffic stops in Quebec impose \"significant harms\" on Black people. The challenge was filed by Joseph-Christopher Luamba, who was stopped nearly a dozen times within",
+      "excerpt_en": "The Supreme Court said that random traffic stops in Quebec impose \"significant harms\" on Black people. The challenge was filed by Joseph-Christopher Luamba, who was stopped nearly a dozen times within",
+      "excerpt_source": "DW",
+      "excerpt_url": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-xml-mrss",
+      "translation_status": "failed",
+      "score": 63,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 10,
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 47
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "BBC",
+        "DW",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-18T17:26:45+09:00",
+      "latest_published_at": "2026-12-18T20:39:00+09:00",
+      "articles": [
+        {
+          "title": "Canada Supreme Court rules random traffic stops 'racial profiling'",
+          "source_name": "DW",
+          "url": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "20:39"
+        },
+        {
+          "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+          "published_at": "19:09"
+        },
+        {
+          "title": "Canada’s top court sides with driver in battle over random traffic stops",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/canada-random-police-stops-racial-profiling-court-ruling-b3105444.html",
+          "published_at": "17:26"
+        }
+      ]
+    },
+    {
+      "id": "world-136",
+      "title": "Nepalis demand Israel ‘answer for the attack’ after UN peacekeepers killed in Syria",
+      "title_en": "Nepalis demand Israel ‘answer for the attack’ after UN peacekeepers killed in Syria",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria",
+      "category": "중동",
+      "primary_source": "SCMP",
+      "excerpt": "Dozens of Nepalis protested outside the ⁠embassy of Israel ⁠in Kathmandu on Friday, two ⁠days after an Israeli artillery strike killed four nationals of the Himalayan nation who were working as UN pea",
+      "excerpt_en": "Dozens of Nepalis protested outside the ⁠embassy of Israel ⁠in Kathmandu on Friday, two ⁠days after an Israeli artillery strike killed four nationals of the Himalayan nation who were working as UN pea",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria",
+      "translation_status": "failed",
+      "score": 61,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 46
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "SCMP"
+      ],
+      "first_published_at": "2026-12-18T07:07:05+09:00",
+      "latest_published_at": "2026-12-18T18:46:43+09:00",
+      "articles": [
+        {
+          "title": "Protesters rally outside Israeli Embassy in Kathmandu",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+          "published_at": "18:46"
+        },
+        {
+          "title": "Nepalis demand Israel ‘answer for the attack’ after UN peacekeepers killed in Syria",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria",
+          "published_at": "07:07"
+        }
+      ]
+    },
+    {
+      "id": "world-161",
+      "title": "Ukraine launches another attack on Kerch Bridge, says Russia-appointed official",
+      "title_en": "Ukraine launches another attack on Kerch Bridge, says Russia-appointed official",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/ukraine-launches-another-attack-on-kerch-bridge-says-russia-appointed-official-101797586432531.html",
+      "category": "유럽",
+      "primary_source": "Hindustan Times",
+      "excerpt": "The Kerch Bridge has provided a crucial link for moving Russian military and civilian supplies from Russia to Crimea and for supporting Russian troops.",
+      "excerpt_en": "The Kerch Bridge has provided a crucial link for moving Russian military and civilian supplies from Russia to Crimea and for supporting Russian troops.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/ukraine-launches-another-attack-on-kerch-bridge-says-russia-appointed-official-101797586432531.html",
+      "translation_status": "failed",
+      "score": 61,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 46
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "DW",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2026-12-18T09:48:27+09:00",
+      "latest_published_at": "2026-12-18T10:39:00+09:00",
+      "articles": [
+        {
+          "title": "Ukraine reportedly strikes Kerch Bridge linking Crimea with Russia",
+          "source_name": "DW",
+          "url": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "10:39"
+        },
+        {
+          "title": "Ukraine launches another attack on Kerch Bridge, says Russia-appointed official",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/ukraine-launches-another-attack-on-kerch-bridge-says-russia-appointed-official-101797586432531.html",
+          "published_at": "09:48"
+        }
+      ]
+    },
+    {
+      "id": "world-176",
+      "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "title_en": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
+      "category": "미국",
+      "primary_source": "Euronews",
+      "excerpt": "President Donald Trump rages that ‘nobody cared’ about Jeffrey Epstein’s crimes until he was re-elected and claimed the clamor for the release of the Department of Justice’s files, which he campaigned",
+      "excerpt_en": "President Donald Trump rages that ‘nobody cared’ about Jeffrey Epstein’s crimes until he was re-elected and claimed the clamor for the release of the Department of Justice’s files, which he campaigned",
+      "excerpt_source": "The Independent",
+      "excerpt_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-act-veto-congress-b3105078.html",
+      "translation_status": "failed",
+      "score": 61,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 10,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 46
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "Euronews",
+        "France24",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-18T05:01:08+09:00",
+      "latest_published_at": "2026-12-18T15:42:49+09:00",
+      "articles": [
+        {
+          "title": "Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/epstein-files-trump-says-he-has-nothing-to-hide-as-congress-overrides-veto",
+          "published_at": "15:42"
+        },
+        {
+          "title": "Trump insists he has ‘nothing to hide’ after Congress overrides Epstein bill veto",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-act-veto-congress-b3105078.html",
+          "published_at": "09:19"
+        },
+        {
+          "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+          "source_name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/18/trump-says-he-has-nothing-to-hide-after-congress-overrides-epstein-files-veto",
+          "published_at": "05:01"
+        }
+      ]
+    },
+    {
+      "id": "world-293",
       "title": "Germany approves sweeping intelligence overhaul",
       "title_en": "Germany approves sweeping intelligence overhaul",
       "title_source": "earliest_pick",
@@ -1072,14 +1141,14 @@
       "excerpt_source": "The Independent",
       "excerpt_url": "https://www.independent.co.uk/news/world/europe/berlin-interior-ministry-cabinet-roman-hesse-b3105280.html",
       "translation_status": "failed",
-      "score": 63,
+      "score": 61,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 47
+        "time_score": 2,
+        "raw75": 46
       },
       "area_value": 2,
       "article_count": 2,
@@ -1107,7 +1176,7 @@
       ]
     },
     {
-      "id": "world-36",
+      "id": "world-63",
       "title": "US military says strike killed three in Caribbean",
       "title_en": "US military says strike killed three in Caribbean",
       "title_source": "earliest_pick",
@@ -1119,14 +1188,14 @@
       "excerpt_source": "Euronews",
       "excerpt_url": "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
       "translation_status": "failed",
-      "score": 61,
+      "score": 60,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
+        "time_score": 1,
+        "raw75": 45
       },
       "area_value": 2,
       "article_count": 2,
@@ -1154,26 +1223,26 @@
       ]
     },
     {
-      "id": "world-40",
-      "title": "Elon Musk, SpaceX sued after Grok allegedly pushed man into gambling debt and advised him on suicide",
-      "title_en": "Elon Musk, SpaceX sued after Grok allegedly pushed man into gambling debt and advised him on suicide",
+      "id": "world-262",
+      "title": "‘I wouldn’t let the guy around my wife’: Sen. John Kennedy reacts to reports of Jensen Huang’s relationships with foreign nationals",
+      "title_en": "‘I wouldn’t let the guy around my wife’: Sen. John Kennedy reacts to reports of Jensen Huang’s relationships with foreign nationals",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/elon-musk-spacex-sued-after-grok-allegedly-pushed-man-into-gambling-debt-and-advised-him-on-suicide-101797546940273.html",
-      "category": "미국",
+      "title_url": "https://www.hindustantimes.com/world-news/i-wouldn-t-let-the-guy-around-my-wife-us-sen-john-kennedy-s-shocking-remark-on-nvidia-ceo-jensen-huang-101797611443818.html",
+      "category": "유럽",
       "primary_source": "Hindustan Times",
-      "excerpt": "Elon Musk and SpaceX have been sued by a family who says the Grok chatbot pushed their son into gambling debt and gave him suicide advice.",
-      "excerpt_en": "Elon Musk and SpaceX have been sued by a family who says the Grok chatbot pushed their son into gambling debt and gave him suicide advice.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/elon-musk-spacex-sued-after-grok-allegedly-pushed-man-into-gambling-debt-and-advised-him-on-suicide-101797546940273.html",
+      "excerpt": "In the days between Jensen Huang’s resignation and reinstatement as Nvidia’s CEO, company board members and representatives spoke with Trump administration officials including Director of National Int",
+      "excerpt_en": "In the days between Jensen Huang’s resignation and reinstatement as Nvidia’s CEO, company board members and representatives spoke with Trump administration officials including Director of National Int",
+      "excerpt_source": "The Independent",
+      "excerpt_url": "https://www.independent.co.uk/news/world/americas/cory-booker-ceo-nvidia-scott-bessent-director-of-national-intelligence-b3105541.html",
       "translation_status": "failed",
-      "score": 61,
+      "score": 56,
       "score_breakdown": {
         "article_score": 18,
         "diversity_score": 10,
-        "major_score": 15,
+        "major_score": 10,
         "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 46
+        "time_score": 3,
+        "raw75": 42
       },
       "area_value": 3,
       "article_count": 3,
@@ -1181,268 +1250,33 @@
       "source_count": 2,
       "sources": [
         "Hindustan Times",
-        "Reuters"
+        "The Independent"
       ],
-      "first_published_at": "2026-12-18T00:14:06+09:00",
-      "latest_published_at": "2026-12-18T10:11:03+09:00",
+      "first_published_at": "2026-12-18T16:57:48+09:00",
+      "latest_published_at": "2026-12-18T21:33:37+09:00",
       "articles": [
         {
-          "title": "Maye Musk defends sleeping in garage at son Elon Musk's Texas home: ‘You are welcome to apologise’",
+          "title": "Nvidia shares some details and faces more questions on Jensen Huang's reinstatement as CEO",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/cory-booker-ceo-nvidia-scott-bessent-director-of-national-intelligence-b3105541.html",
+          "published_at": "21:33"
+        },
+        {
+          "title": "Nvidia discussed Huang’s return with Bessent and Clayton before reinstating him; told Congress it had no clear replacement",
           "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/maye-musk-defends-sleeping-in-garage-at-elon-musks-texas-home-you-are-welcome-to-apologise-101797587640494.html",
-          "published_at": "10:11"
+          "url": "https://www.hindustantimes.com/world-news/us-news/nvidia-discussed-jensen-huang-s-return-with-scott-bessent-and-jay-clayton-before-reinstating-him-tells-congress-it-had-no-clear-replacement-101797614934245.html",
+          "published_at": "18:18"
         },
         {
-          "title": "Elon Musk says SpaceX and he will donate incremental shares monthly",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW9XdEtDbVpMTFNwVHRRUFJSNFZURkRYbmx3dHpfZDJ3UXdiX2M4T0xMQ244cmM2S0lEMktuXzJ2RU44d1Z2XzdENEl1ZWM3b1dDRVZrNGhXR0hJUE5janBPQmFBUDdQbnkzVDAwTjAwbU1XTTI3UUxJT3lxWDNkdksteF9palAyaXR4aDVJaTlmZnhkTVgxa0EzR3BfTVZoNHA5MXJaMGFtQTFwM18wcTFJV3dOOGZXUzQ0TUdLYw?oc=5",
-          "published_at": "02:41"
-        },
-        {
-          "title": "Elon Musk, SpaceX sued after Grok allegedly pushed man into gambling debt and advised him on suicide",
+          "title": "‘I wouldn’t let the guy around my wife’: Sen. John Kennedy reacts to reports of Jensen Huang’s relationships with foreign nationals",
           "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/elon-musk-spacex-sued-after-grok-allegedly-pushed-man-into-gambling-debt-and-advised-him-on-suicide-101797546940273.html",
-          "published_at": "00:14"
+          "url": "https://www.hindustantimes.com/world-news/i-wouldn-t-let-the-guy-around-my-wife-us-sen-john-kennedy-s-shocking-remark-on-nvidia-ceo-jensen-huang-101797611443818.html",
+          "published_at": "16:57"
         }
       ]
     },
     {
-      "id": "world-123",
-      "title": "NY judge orders release of 15-year-old girl arrested in fatal subway attack on Chinese chef Jacky Liang",
-      "title_en": "NY judge orders release of 15-year-old girl arrested in fatal subway attack on Chinese chef Jacky Liang",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/ny-judge-orders-release-of-15-year-old-girl-arrested-in-fatal-subway-attack-on-chinese-chef-jacky-liang-101797548278448.html",
-      "category": "아시아",
-      "primary_source": "Hindustan Times",
-      "excerpt": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-      "excerpt_en": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
-      "excerpt_source": "BBC",
-      "excerpt_url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "BBC",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2026-12-18T00:21:01+09:00",
-      "latest_published_at": "2026-12-18T01:30:09+09:00",
-      "articles": [
-        {
-          "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
-          "source_name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "01:30"
-        },
-        {
-          "title": "NY judge orders release of 15-year-old girl arrested in fatal subway attack on Chinese chef Jacky Liang",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/ny-judge-orders-release-of-15-year-old-girl-arrested-in-fatal-subway-attack-on-chinese-chef-jacky-liang-101797548278448.html",
-          "published_at": "00:21"
-        }
-      ]
-    },
-    {
-      "id": "world-193",
-      "title": "Israel’s new government vows to protect journalists after attacks during right-wing protests",
-      "title_en": "Israel’s new government vows to protect journalists after attacks during right-wing protests",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests",
-      "category": "중동",
-      "primary_source": "France24",
-      "excerpt": "JERUSALEM - Israel’s new government vowed Friday to protect journalists in the country after right-wing protesters harassed media in the latest demonstrations, in which an ally of ousted prime ministe",
-      "excerpt_en": "JERUSALEM - Israel’s new government vowed Friday to protect journalists in the country after right-wing protesters harassed media in the latest demonstrations, in which an ally of ousted prime ministe",
-      "excerpt_source": "Bangkok Post",
-      "excerpt_url": "https://www.bangkokpost.com/world/3374766/rightwing-protesters-target-media-in-israel",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Bangkok Post",
-        "France24"
-      ],
-      "first_published_at": "2026-12-18T10:11:35+09:00",
-      "latest_published_at": "2026-12-18T10:45:00+09:00",
-      "articles": [
-        {
-          "title": "Right-wing protesters target media in Israel",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3374766/rightwing-protesters-target-media-in-israel",
-          "published_at": "10:45"
-        },
-        {
-          "title": "Israel’s new government vows to protect journalists after attacks during right-wing protests",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests",
-          "published_at": "10:11"
-        }
-      ]
-    },
-    {
-      "id": "world-332",
-      "title": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase",
-      "title_en": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase-101797532717239.html",
-      "category": "중동",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Tehran said the ships hit mines on \"unauthorised routes\" in the crucial waterway, while the US rejected the claim, and Iraq reported drone strikes off Basra.",
-      "excerpt_en": "Tehran said the ships hit mines on \"unauthorised routes\" in the crucial waterway, while the US rejected the claim, and Iraq reported drone strikes off Basra.",
-      "excerpt_source": "Euronews",
-      "excerpt_url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Euronews",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2026-12-17T18:38:36+09:00",
-      "latest_published_at": "2026-12-18T09:36:24+09:00",
-      "articles": [
-        {
-          "title": "At least six tankers hit near Hormuz as IRGC announces 'new phase' of control",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
-          "published_at": "09:36"
-        },
-        {
-          "title": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase-101797532717239.html",
-          "published_at": "18:38"
-        }
-      ]
-    },
-    {
-      "id": "world-187",
-      "title": "At least 16 women and children drown in migrant shipwreck off Lampedusa",
-      "title_en": "At least 16 women and children drown in migrant shipwreck off Lampedusa",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.france24.com/en/italy/20261218-at-least-15-women-and-children-drown-in-migrant-shipwreck-off-lampedusa",
-      "category": "유럽",
-      "primary_source": "France24",
-      "excerpt": "At least 16 women and children drowned on Friday when a migrant boat from Libya capsized near Italy's Lampedusa island. The tragedy, which happened on International Migrants Day, has renewed calls to ",
-      "excerpt_en": "At least 16 women and children drowned on Friday when a migrant boat from Libya capsized near Italy's Lampedusa island. The tragedy, which happened on International Migrants Day, has renewed calls to ",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/italy/20261218-at-least-15-women-and-children-drown-in-migrant-shipwreck-off-lampedusa",
-      "translation_status": "failed",
-      "score": 57,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 4,
-        "time_score": 2,
-        "raw75": 43
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Bangkok Post",
-        "France24"
-      ],
-      "first_published_at": "2026-12-18T11:35:33+09:00",
-      "latest_published_at": "2026-12-18T11:45:00+09:00",
-      "articles": [
-        {
-          "title": "14 migrant women and children drown as boat hits rocks off Italy",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3374781/14-migrant-women-and-children-drown-as-boat-hits-rocks-off-italy",
-          "published_at": "11:45"
-        },
-        {
-          "title": "At least 16 women and children drown in migrant shipwreck off Lampedusa",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/italy/20261218-at-least-15-women-and-children-drown-in-migrant-shipwreck-off-lampedusa",
-          "published_at": "11:35"
-        }
-      ]
-    },
-    {
-      "id": "world-328",
-      "title": "The U.N. ​Is About to be Leaderless, Reflecting its Broader Paralysis",
-      "title_en": "The U.N. ​Is About to be Leaderless, Reflecting its Broader Paralysis",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/the-u-n-is-about-to-be-leaderless-reflecting-its-broader-paralysis-101797563978508.html",
-      "category": "기타",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Dr. Jan Wouters speaks to Euronews on the final vote on the next UN Secretary-General failing to agree on a candidate.",
-      "excerpt_en": "Dr. Jan Wouters speaks to Euronews on the final vote on the next UN Secretary-General failing to agree on a candidate.",
-      "excerpt_source": "Euronews",
-      "excerpt_url": "https://www.euronews.com/2026/12/18/un-p5-divided-between-themselves-amid-deadlock-for-secretary-general-says-expert",
-      "translation_status": "failed",
-      "score": 57,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 4,
-        "time_score": 2,
-        "raw75": 43
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Euronews",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2026-12-18T03:21:35+09:00",
-      "latest_published_at": "2026-12-18T11:44:32+09:00",
-      "articles": [
-        {
-          "title": "UN P5 'divided between themselves' amid deadlock for Secretary-General, says expert",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/18/un-p5-divided-between-themselves-amid-deadlock-for-secretary-general-says-expert",
-          "published_at": "11:44"
-        },
-        {
-          "title": "The U.N. ​Is About to be Leaderless, Reflecting its Broader Paralysis",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/the-u-n-is-about-to-be-leaderless-reflecting-its-broader-paralysis-101797563978508.html",
-          "published_at": "03:21"
-        }
-      ]
-    },
-    {
-      "id": "world-334",
+      "id": "world-326",
       "title": "At least 19 killed after heavy rain triggers landslide in Peru's Andes",
       "title_en": "At least 19 killed after heavy rain triggers landslide in Peru's Andes",
       "title_source": "earliest_pick",
@@ -1454,14 +1288,14 @@
       "excerpt_source": "Euronews",
       "excerpt_url": "https://www.euronews.com/video/2026/12/18/deadly-landslide-buries-homes-in-perus-andean-region",
       "translation_status": "failed",
-      "score": 57,
+      "score": 56,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 4,
-        "time_score": 2,
-        "raw75": 43
+        "time_score": 1,
+        "raw75": 42
       },
       "area_value": 2,
       "article_count": 2,
@@ -1489,107 +1323,60 @@
       ]
     },
     {
-      "id": "world-96",
-      "title": "Judge releases 15-year-old girl arrested after Jacky Liang’s fatal subway beating",
-      "title_en": "Judge releases 15-year-old girl arrested after Jacky Liang’s fatal subway beating",
+      "id": "world-12",
+      "title": "US Senate passes farm bill and sends it to Trump’s desk",
+      "title_en": "US Senate passes farm bill and sends it to Trump’s desk",
       "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-released-subway-killing-nyc-b3104909.html",
-      "category": "기타",
+      "title_url": "https://www.independent.co.uk/news/world/americas/us-politics/farm-bill-passes-senate-trump-e15-beef-labels-b3105412.html",
+      "category": "미국",
       "primary_source": "The Independent",
-      "excerpt": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai AP News",
-      "excerpt_en": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai AP News",
-      "excerpt_source": "AP News",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOExKRmNyV1ZEZkQ0ZXgyT0k1Yml2a2tkQ0tCSEpYeDdxUldtbWJ4cGloWUtRZlV1ZzROOWZ2NWtfckZqRkhqT3ZMTldSV2VoaFNYQnplV2NCb0FpazRqU0VicUJsdHY4dTB0N1cwbkJpWnJmbkVFZDNjZTRSWXBSSmZreTRGakoyTDhpMzZXRWtBcmFSSzlFWldwSU8?oc=5",
+      "excerpt": "US Senate passes farm bill, sending bipartisan legislation to Trump's desk Reuters",
+      "excerpt_en": "US Senate passes farm bill, sending bipartisan legislation to Trump's desk Reuters",
+      "excerpt_source": "Reuters",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEpxejRqaC1lRVRHOXNCd1ZRdGNjMmxKTDRyYi1fSHRPQzZrSHBuSnRCUlFDV2hrWjNzaERWMWR4V2swNnJZLWR3VjRIN0ZWT0NlRzR4NS1rYVJ4ODR4eG5aOU5HeUxrbU11bWdyUHBDNkowVmhfMFBDZWhyWXBjN0ozSzNxdGxNQld1VDBBYWdXWjFweHBrNmdfTGVuYkRjMk80ZVczbVFZTnVpdjJOSW1XTFVWbGZxaF9LYUUtYw?oc=5",
       "translation_status": "failed",
-      "score": 56,
+      "score": 55,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
-        "breaking_score": 4,
-        "time_score": 1,
-        "raw75": 42
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 41
       },
       "area_value": 2,
       "article_count": 2,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "AP News",
+        "Reuters",
         "The Independent"
       ],
-      "first_published_at": "2026-12-17T22:09:12+09:00",
-      "latest_published_at": "2026-12-17T23:46:35+09:00",
+      "first_published_at": "2026-12-18T16:58:29+09:00",
+      "latest_published_at": "2026-12-18T22:05:35+09:00",
       "articles": [
         {
-          "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOExKRmNyV1ZEZkQ0ZXgyT0k1Yml2a2tkQ0tCSEpYeDdxUldtbWJ4cGloWUtRZlV1ZzROOWZ2NWtfckZqRkhqT3ZMTldSV2VoaFNYQnplV2NCb0FpazRqU0VicUJsdHY4dTB0N1cwbkJpWnJmbkVFZDNjZTRSWXBSSmZreTRGakoyTDhpMzZXRWtBcmFSSzlFWldwSU8?oc=5",
-          "published_at": "23:46"
+          "title": "US Senate passes farm bill, sending bipartisan legislation to Trump's desk",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeEpxejRqaC1lRVRHOXNCd1ZRdGNjMmxKTDRyYi1fSHRPQzZrSHBuSnRCUlFDV2hrWjNzaERWMWR4V2swNnJZLWR3VjRIN0ZWT0NlRzR4NS1rYVJ4ODR4eG5aOU5HeUxrbU11bWdyUHBDNkowVmhfMFBDZWhyWXBjN0ozSzNxdGxNQld1VDBBYWdXWjFweHBrNmdfTGVuYkRjMk80ZVczbVFZTnVpdjJOSW1XTFVWbGZxaF9LYUUtYw?oc=5",
+          "published_at": "22:05"
         },
         {
-          "title": "Judge releases 15-year-old girl arrested after Jacky Liang’s fatal subway beating",
+          "title": "US Senate passes farm bill and sends it to Trump’s desk",
           "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-released-subway-killing-nyc-b3104909.html",
-          "published_at": "22:09"
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/farm-bill-passes-senate-trump-e15-beef-labels-b3105412.html",
+          "published_at": "16:58"
         }
       ]
     },
     {
-      "id": "world-244",
-      "title": "Fare reminder to passenger in Singapore leaves bus driver with swollen eye",
-      "title_en": "Fare reminder to passenger in Singapore leaves bus driver with swollen eye",
+      "id": "world-24",
+      "title": "DOJ tried to question Commerce official Jeffrey Kessler on role in Nvidia chip smuggling probe",
+      "title_en": "DOJ tried to question Commerce official Jeffrey Kessler on role in Nvidia chip smuggling probe",
       "title_source": "earliest_pick",
-      "title_url": "https://www.scmp.com/news/asia/southeast-asia/article/3378613/fare-reminder-passenger-singapore-leaves-bus-driver-swollen-eye",
-      "category": "아시아",
-      "primary_source": "SCMP",
-      "excerpt": "An SBS Transit bus driver was punched twice by a passenger after she reminded him to pay his fare upon boarding a bus in Singapore. In a social media post on Thursday, SBS Transit said the incident oc",
-      "excerpt_en": "An SBS Transit bus driver was punched twice by a passenger after she reminded him to pay his fare upon boarding a bus in Singapore. In a social media post on Thursday, SBS Transit said the incident oc",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/asia/southeast-asia/article/3378613/fare-reminder-passenger-singapore-leaves-bus-driver-swollen-eye",
-      "translation_status": "failed",
-      "score": 56,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 10,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 42
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Channel News Asia",
-        "SCMP"
-      ],
-      "first_published_at": "2026-12-18T09:03:54+09:00",
-      "latest_published_at": "2026-12-18T13:25:00+09:00",
-      "articles": [
-        {
-          "title": "‘Before I knew it, he punched me’: SBS Transit bus driver recounts attack over fare dispute",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/singapore/sbs-transit-bus-driver-punched-fare-dispute-6725691",
-          "published_at": "13:25"
-        },
-        {
-          "title": "Fare reminder to passenger in Singapore leaves bus driver with swollen eye",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378613/fare-reminder-passenger-singapore-leaves-bus-driver-swollen-eye",
-          "published_at": "09:03"
-        }
-      ]
-    },
-    {
-      "id": "world-3",
-      "title": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
-      "title_en": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5",
-      "category": "미국",
-      "primary_source": "Reuters",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/doj-tried-to-question-commerce-official-jeffrey-kessler-on-role-in-nvidia-chip-smuggling-probe-101797605890648.html",
+      "category": "기타",
+      "primary_source": "Hindustan Times",
       "excerpt": "Justice Department officials tried to interview Commerce export-control chief about a suspected Nvidia chip-smuggling investigation, but he declined to answer.",
       "excerpt_en": "Justice Department officials tried to interview Commerce export-control chief about a suspected Nvidia chip-smuggling investigation, but he declined to answer.",
       "excerpt_source": "Hindustan Times",
@@ -1612,35 +1399,82 @@
         "Hindustan Times",
         "Reuters"
       ],
-      "first_published_at": "2026-12-18T13:43:20+09:00",
-      "latest_published_at": "2026-12-18T15:05:22+09:00",
+      "first_published_at": "2026-12-18T15:05:22+09:00",
+      "latest_published_at": "2026-12-18T20:50:42+09:00",
       "articles": [
+        {
+          "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5",
+          "published_at": "20:50"
+        },
         {
           "title": "DOJ tried to question Commerce official Jeffrey Kessler on role in Nvidia chip smuggling probe",
           "source_name": "Hindustan Times",
           "url": "https://www.hindustantimes.com/world-news/us-news/doj-tried-to-question-commerce-official-jeffrey-kessler-on-role-in-nvidia-chip-smuggling-probe-101797605890648.html",
           "published_at": "15:05"
-        },
-        {
-          "title": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5",
-          "published_at": "13:43"
         }
       ]
     },
     {
-      "id": "world-18",
-      "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
-      "title_en": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
+      "id": "world-37",
+      "title": "Stocks close higher for third day but Micron weighs on chip rally",
+      "title_en": "Stocks close higher for third day but Micron weighs on chip rally",
       "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/business/micron-slides-consumer-market-weakness-looming-data-center-regulations-cloud-outlook-6725541",
+      "title_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+      "category": "미국",
+      "primary_source": "Reuters",
+      "excerpt": "Stocks close higher for third day but Micron weighs on chip rally Reuters",
+      "excerpt_en": "Stocks close higher for third day but Micron weighs on chip rally Reuters",
+      "excerpt_source": "Reuters",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+      "translation_status": "failed",
+      "score": 55,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 41
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Channel News Asia",
+        "Reuters"
+      ],
+      "first_published_at": "2026-12-18T21:44:11+09:00",
+      "latest_published_at": "2026-12-18T23:11:50+09:00",
+      "articles": [
+        {
+          "title": "US stocks close higher for third day but Micron weighs on chip rally",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531",
+          "published_at": "23:11"
+        },
+        {
+          "title": "Stocks close higher for third day but Micron weighs on chip rally",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+          "published_at": "21:44"
+        }
+      ]
+    },
+    {
+      "id": "world-43",
+      "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+      "title_en": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351",
       "category": "기타",
       "primary_source": "Channel News Asia",
-      "excerpt": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook Reuters",
-      "excerpt_en": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook Reuters",
+      "excerpt": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices Reuters",
+      "excerpt_en": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices Reuters",
       "excerpt_source": "Reuters",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5",
       "translation_status": "failed",
       "score": 55,
       "score_breakdown": {
@@ -1659,35 +1493,35 @@
         "Channel News Asia",
         "Reuters"
       ],
-      "first_published_at": "2026-12-18T13:23:36+09:00",
-      "latest_published_at": "2026-12-18T14:55:35+09:00",
+      "first_published_at": "2026-12-18T21:13:38+09:00",
+      "latest_published_at": "2026-12-18T21:13:51+09:00",
       "articles": [
         {
-          "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
+          "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
           "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5",
-          "published_at": "14:55"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5",
+          "published_at": "21:13"
         },
         {
-          "title": "Micron slides as consumer market weakness, looming data-center regulations cloud outlook",
+          "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
           "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/business/micron-slides-consumer-market-weakness-looming-data-center-regulations-cloud-outlook-6725541",
-          "published_at": "13:23"
+          "url": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351",
+          "published_at": "21:13"
         }
       ]
     },
     {
-      "id": "world-27",
-      "title": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes",
-      "title_en": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes",
+      "id": "world-62",
+      "title": "AMP says third-party breach exposed data of nearly 4,950 individuals",
+      "title_en": "AMP says third-party breach exposed data of nearly 4,950 individuals",
       "title_source": "earliest_pick",
-      "title_url": "https://www.bangkokpost.com/world/3374699/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes",
-      "category": "아시아",
-      "primary_source": "Bangkok Post",
-      "excerpt": "MANILA - Ousted Philippine Vice ​President Sara Duterte said on Friday her conviction by an ​impeachment court was not surprising and ‌she had neither lobbied senators for support nor bent to the will",
-      "excerpt_en": "MANILA - Ousted Philippine Vice ​President Sara Duterte said on Friday her conviction by an ​impeachment court was not surprising and ‌she had neither lobbied senators for support nor bent to the will",
-      "excerpt_source": "Bangkok Post",
-      "excerpt_url": "https://www.bangkokpost.com/world/3374699/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes",
+      "title_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDBIdGpzeW9qNGdVZjhiS1E2UHgwMVlqQkpiQUdvNHBqX0tqWHJjd0FqcnN3Qk5KZ1czZHNCS3Z2cDRVaWlOSUhkUTcyd3ZEYzEtNkZtUERKQzZGYm1MRE1jSURQSktRajJOcVJwSl9jaEtuM3BBektnWTNWdUtaOVNtZzZwTzZnNjEzMHJtYl9KV1lHOHZqN0FSRy1HSDlLYkt6S3FnckstUGVRSU1TbFRTc3kySkI4?oc=5",
+      "category": "기타",
+      "primary_source": "Reuters",
+      "excerpt": "The retail giant issues a notice to customers confirming their data has been accessed following a cybersecurity breach at third-party provider Yotpo.",
+      "excerpt_en": "The retail giant issues a notice to customers confirming their data has been accessed following a cybersecurity breach at third-party provider Yotpo.",
+      "excerpt_source": "ABC News Australia",
+      "excerpt_url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
       "translation_status": "failed",
       "score": 55,
       "score_breakdown": {
@@ -1703,38 +1537,38 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Bangkok Post",
+        "ABC News Australia",
         "Reuters"
       ],
-      "first_published_at": "2026-12-18T05:59:00+09:00",
-      "latest_published_at": "2026-12-18T13:54:10+09:00",
+      "first_published_at": "2026-12-18T04:13:33+09:00",
+      "latest_published_at": "2026-12-18T22:35:45+09:00",
       "articles": [
         {
-          "title": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes",
+          "title": "Kmart becomes latest to reveal customer data breach via third party",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
+          "published_at": "22:35"
+        },
+        {
+          "title": "AMP says third-party breach exposed data of nearly 4,950 individuals",
           "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMG5HZ0xGb01SamxDYW1aR3dpb2l4LVZaRmJoQXI2aHNwc3EyOGtXdHkzcXRjNHg0ME41UmJKUXZ1WW52YjJDeHJfQnJfREJDM09fWTE2akZSbWFYUGpRMWdpbi1UbG1hWExPZzJhWk44Rlpud0NIc09kRWdtYzRSaHl6dnFxbXdsVks2aGxHcm96eS1HSi1sSlg1dDBidm5SQlg1SmlQUW41WTJRLUc1MG5EX3ctVlpoSjdoXzd2T3Z5LUhRRlFBWlMyWUhQQ0pC?oc=5",
-          "published_at": "13:54"
-        },
-        {
-          "title": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3374699/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes",
-          "published_at": "05:59"
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDBIdGpzeW9qNGdVZjhiS1E2UHgwMVlqQkpiQUdvNHBqX0tqWHJjd0FqcnN3Qk5KZ1czZHNCS3Z2cDRVaWlOSUhkUTcyd3ZEYzEtNkZtUERKQzZGYm1MRE1jSURQSktRajJOcVJwSl9jaEtuM3BBektnWTNWdUtaOVNtZzZwTzZnNjEzMHJtYl9KV1lHOHZqN0FSRy1HSDlLYkt6S3FnckstUGVRSU1TbFRTc3kySkI4?oc=5",
+          "published_at": "04:13"
         }
       ]
     },
     {
-      "id": "world-222",
-      "title": "Burnham denies rift with King Charles over plan to replace House of Lords",
-      "title_en": "Burnham denies rift with King Charles over plan to replace House of Lords",
+      "id": "world-102",
+      "title": "Democrats lay out ambitious agenda for first 100 hours of the new Congress",
+      "title_en": "Democrats lay out ambitious agenda for first 100 hours of the new Congress",
       "title_source": "earliest_pick",
-      "title_url": "https://abcnews.com/International/wireStory/burnham-denies-rift-king-charles-iii-uk-leaders-139035192",
-      "category": "유럽",
-      "primary_source": "ABC News",
-      "excerpt": "British Prime Minister Andy Burnham denied he had opened up a rift with King Charles over his plans to abolish the House of Lords and insisted on Friday that he would take on board any concerns the mo",
-      "excerpt_en": "British Prime Minister Andy Burnham denied he had opened up a rift with King Charles over his plans to abolish the House of Lords and insisted on Friday that he would take on board any concerns the mo",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
+      "title_url": "https://www.independent.co.uk/news/world/americas/us-politics/congress-first-100-hours-trump-medicaid-iran-war-tariffs-b3105516.html",
+      "category": "미국",
+      "primary_source": "The Independent",
+      "excerpt": "It's an ambitious undertaking for the Democrats, who swept to power after the blowout midterm elections",
+      "excerpt_en": "It's an ambitious undertaking for the Democrats, who swept to power after the blowout midterm elections",
+      "excerpt_source": "The Independent",
+      "excerpt_url": "https://www.independent.co.uk/news/world/americas/us-politics/congress-first-100-hours-trump-medicaid-iran-war-tariffs-b3105516.html",
       "translation_status": "failed",
       "score": 55,
       "score_breakdown": {
@@ -1750,132 +1584,138 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "ABC News",
-        "SCMP"
+        "AP News",
+        "The Independent"
       ],
-      "first_published_at": "2026-12-18T14:00:44+09:00",
-      "latest_published_at": "2026-12-18T14:46:44+09:00",
+      "first_published_at": "2026-12-18T20:42:37+09:00",
+      "latest_published_at": "2026-12-18T21:08:00+09:00",
       "articles": [
         {
-          "title": "Burnham says no royal rift with King Charles over plan to abolish UK House of Lords",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
-          "published_at": "14:46"
+          "title": "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeXRJWUxsOFVVMktkUF9NdWQ4cGJBVjg4aVhLc2JELUpZRUlEVXFJSEplY3pjY0pTcTNycTZWdVRaVTd3YkJTTnNFb0tNaVZmbzB5dy1kRTgtXzJHZ3VscWJxdVpYYmxDclMxXzZxb05tSk43d1hMX0xmVmxlT19UWnVXcjE4d1hsS2k2SWZEQ3lyRkw2dlE?oc=5",
+          "published_at": "21:08"
         },
         {
-          "title": "Burnham denies rift with King Charles over plan to replace House of Lords",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/burnham-denies-rift-king-charles-iii-uk-leaders-139035192",
-          "published_at": "14:00"
+          "title": "Democrats lay out ambitious agenda for first 100 hours of the new Congress",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/congress-first-100-hours-trump-medicaid-iran-war-tariffs-b3105516.html",
+          "published_at": "20:42"
         }
       ]
     },
     {
-      "id": "world-333",
-      "title": "Thousands of Cuban pilgrims crawl to San Lázaro shrine",
-      "title_en": "Thousands of Cuban pilgrims crawl to San Lázaro shrine",
+      "id": "world-128",
+      "title": "US adds 47 entities, including Megaspeed Indonesia, to trade blacklist amid Nvidia chip scandal",
+      "title_en": "US adds 47 entities, including Megaspeed Indonesia, to trade blacklist amid Nvidia chip scandal",
       "title_source": "earliest_pick",
-      "title_url": "https://www.euronews.com/video/2026/12/18/thousands-of-cuban-pilgrims-crawl-to-san-lazaro-shrine",
-      "category": "기타",
-      "primary_source": "Euronews",
-      "excerpt": "NANAWA, Paraguay - Flooding powered by the El Nino weather phenomenon submerged almost an entire village in Paraguay, AFP journalists at the scene said on Friday, and displaced tens of thousands of pe",
-      "excerpt_en": "NANAWA, Paraguay - Flooding powered by the El Nino weather phenomenon submerged almost an entire village in Paraguay, AFP journalists at the scene said on Friday, and displaced tens of thousands of pe",
-      "excerpt_source": "Bangkok Post",
-      "excerpt_url": "https://www.bangkokpost.com/world/3374795/el-nino-flooding-displaces-thousands-in-paraguay",
-      "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Bangkok Post",
-        "Euronews"
-      ],
-      "first_published_at": "2026-12-18T09:30:53+09:00",
-      "latest_published_at": "2026-12-18T14:45:00+09:00",
-      "articles": [
-        {
-          "title": "El Nino flooding displaces thousands in Paraguay",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3374795/el-nino-flooding-displaces-thousands-in-paraguay",
-          "published_at": "14:45"
-        },
-        {
-          "title": "Thousands of Cuban pilgrims crawl to San Lázaro shrine",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/18/thousands-of-cuban-pilgrims-crawl-to-san-lazaro-shrine",
-          "published_at": "09:30"
-        }
-      ]
-    },
-    {
-      "id": "world-17",
-      "title": "China confirms first MERS cases since 2015, with one death",
-      "title_en": "China confirms first MERS cases since 2015, with one death",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
+      "title_url": "https://www.hindustantimes.com/world-news/us-adds-47-entities-including-megaspeed-indonesia-to-trade-blacklist-101797617042416.html",
       "category": "아시아",
-      "primary_source": "Reuters",
-      "excerpt": "“To date, there have been no additional cases, and no abnormalities have been found during health monitoring of any close contacts,” read a statement issued by Urumqi’s disease prevention centre on Fr",
-      "excerpt_en": "“To date, there have been no additional cases, and no abnormalities have been found during health monitoring of any close contacts,” read a statement issued by Urumqi’s disease prevention centre on Fr",
-      "excerpt_source": "Channel News Asia",
-      "excerpt_url": "https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646",
+      "primary_source": "Hindustan Times",
+      "excerpt": "The US Commerce Department added 47 entities in China & other countries, including Megaspeed Indonesia, to its trade blacklist over national security concerns.",
+      "excerpt_en": "The US Commerce Department added 47 entities in China & other countries, including Megaspeed Indonesia, to its trade blacklist over national security concerns.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-adds-47-entities-including-megaspeed-indonesia-to-trade-blacklist-101797617042416.html",
       "translation_status": "failed",
-      "score": 53,
+      "score": 55,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 41
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2026-12-18T18:08:17+09:00",
+      "latest_published_at": "2026-12-18T20:53:31+09:00",
+      "articles": [
+        {
+          "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss",
+          "published_at": "20:53"
+        },
+        {
+          "title": "US adds 47 entities, including Megaspeed Indonesia, to trade blacklist amid Nvidia chip scandal",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-adds-47-entities-including-megaspeed-indonesia-to-trade-blacklist-101797617042416.html",
+          "published_at": "18:08"
+        }
+      ]
+    },
+    {
+      "id": "world-287",
+      "title": "Mother of Luigi Mangione’s victim refuses to call ‘creep’ killer by name as she reveals final message to son",
+      "title_en": "Mother of Luigi Mangione’s victim refuses to call ‘creep’ killer by name as she reveals final message to son",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-unitedhealthcare-brian-thompson-mom-b3105235.html",
+      "category": "미국",
+      "primary_source": "The Independent",
+      "excerpt": "Mangione and Thompson’s families attended sentencing in a calm courtroom, while healthcare system protesters and Mangione supporters gathered outside.",
+      "excerpt_en": "Mangione and Thompson’s families attended sentencing in a calm courtroom, while healthcare system protesters and Mangione supporters gathered outside.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/luigi-mangione-and-brian-thompsons-families-in-attendance-for-sentencing-protest-outside-courtroom-101797610041189.html",
+      "translation_status": "failed",
+      "score": 55,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 10,
+        "major_score": 10,
         "breaking_score": 1,
         "time_score": 2,
-        "raw75": 40
+        "raw75": 41
       },
-      "area_value": 2,
-      "article_count": 2,
+      "area_value": 3,
+      "article_count": 3,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Channel News Asia",
-        "Reuters"
+        "Hindustan Times",
+        "The Independent"
       ],
-      "first_published_at": "2026-12-18T11:56:32+09:00",
-      "latest_published_at": "2026-12-18T12:30:08+09:00",
+      "first_published_at": "2026-12-18T14:44:40+09:00",
+      "latest_published_at": "2026-12-18T19:42:42+09:00",
       "articles": [
         {
-          "title": "China reports first Mers cases since 2015, with one death",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/east-asia/china-mers-cases-fatality-xinjiang-6725646",
-          "published_at": "12:30"
+          "title": "Luigi Mangione sentencing: Brian Thompson’s mother breaks down recalling son’s final gift in emotional testimony",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/luigi-mangione-sentencing-unitedhealthcare-ceo-brian-thompson-s-mother-breaks-down-recalling-son-s-final-gift-in-emotional-testimony-101797619922243.html",
+          "published_at": "19:42"
         },
         {
-          "title": "China confirms first MERS cases since 2015, with one death",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRE04VXZScGtCckxiYVRuTjFWbXd3cHdJRWVITWJYb085TzZ4ZEhMQTB5WE5mWGM1U3NuT21tSG9SX2FnRFJicDhCY2FKYmg2UmpHN3pYRVg4eTE2NXI0Sm05NGFYdU8zQ2JoNmprcWlwWkFaOE5hVUoyNzU3VzJNRUJOb09xeVNkXzBkdFZKeGUtZnRxVlYxMWFYdjBMQnY1enUxMHlrdjlyQ2lkNlFaTUcxNW5tSlVrTnZqMXRsTHFVQkVrdGE0cHh6TXlxbnVqZEJUX3N3?oc=5",
-          "published_at": "11:56"
+          "title": "Luigi Mangione and Brian Thompson's families in attendance for sentencing; protest outside courtroom",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/luigi-mangione-and-brian-thompsons-families-in-attendance-for-sentencing-protest-outside-courtroom-101797610041189.html",
+          "published_at": "16:30"
+        },
+        {
+          "title": "Mother of Luigi Mangione’s victim refuses to call ‘creep’ killer by name as she reveals final message to son",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/crime/luigi-mangione-unitedhealthcare-brian-thompson-mom-b3105235.html",
+          "published_at": "14:44"
         }
       ]
     },
     {
-      "id": "world-79",
-      "title": "Fresh cyber scare at US State Department; agency takes systems offline amid security probe",
-      "title_en": "Fresh cyber scare at US State Department; agency takes systems offline amid security probe",
+      "id": "world-1",
+      "title": "Spanish judge drops Betancourt investigation for now over missing US testimony",
+      "title_en": "Spanish judge drops Betancourt investigation for now over missing US testimony",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/fresh-cyber-scare-at-us-state-department-agency-takes-systems-offline-amid-security-probe-101797534370727.html",
-      "category": "미국",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/spanish-judge-drops-betancourt-investigation-for-now-over-missing-us-testimony-101797620630282.html",
+      "category": "유럽",
       "primary_source": "Hindustan Times",
-      "excerpt": "US State Department takes some systems offline following 'potential security incident,' internal memo shows Reuters",
-      "excerpt_en": "US State Department takes some systems offline following 'potential security incident,' internal memo shows Reuters",
-      "excerpt_source": "Reuters",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNjRkaDZONUtVUEN1UDdPTHVBMngwRWpGZWtJbzdGcUFBQXJTM2NadnI3dWhpczBwTTUwZW5ScGJneHZPZ1NVYnQzN1o5N2FOVGtJZjBNdA?oc=5",
+      "excerpt": "SPAIN-VENEZUELA/MONEY LAUNDERING (PIX):Spanish judge drops Betancourt investigation for now over missing US testimony",
+      "excerpt_en": "SPAIN-VENEZUELA/MONEY LAUNDERING (PIX):Spanish judge drops Betancourt investigation for now over missing US testimony",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/spanish-judge-drops-betancourt-investigation-for-now-over-missing-us-testimony-101797620630282.html",
       "translation_status": "failed",
       "score": 53,
       "score_breakdown": {
@@ -1894,35 +1734,270 @@
         "Hindustan Times",
         "Reuters"
       ],
-      "first_published_at": "2026-12-17T20:48:00+09:00",
-      "latest_published_at": "2026-12-18T06:14:25+09:00",
+      "first_published_at": "2026-12-18T19:03:49+09:00",
+      "latest_published_at": "2026-12-18T19:04:34+09:00",
       "articles": [
         {
-          "title": "US State Department takes some systems offline following 'potential security incident,' internal memo shows",
+          "title": "Spanish judge drops Betancourt investigation for now over missing US testimony",
           "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORDhEVHlrbTVUOTdDOFlIQkJzOUViNXJiNXMtWURNTi1tbmZWR1dWVktMb1ItbGRlUzdod1lHSWlOY1NZNWdCSzFPUWJraTdzRjZmTGxpSlhCZ09aYXVEWFFudGRNd0lpTzY0MWNaNjRkaDZONUtVUEN1UDdPTHVBMngwRWpGZWtJbzdGcUFBQXJTM2NadnI3dWhpczBwTTUwZW5ScGJneHZPZ1NVYnQzN1o5N2FOVGtJZjBNdA?oc=5",
-          "published_at": "06:14"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGNFMUs1MF9abDZwSVZXaWxpd2FLVHJmOGczZDFnb2pESW9hMjBYQmRrOUcyckFXRFhuWW5OOWVlVld3V05Mdjhtak1lQThiUkx5akxwaTkyNWRCT0dOZmRzV3owVTdUQ25BY09GNWJKd1lFNm5hRTlfdWpIX0N5TGwzRlJjMUh5eXpLaEt1b0ljanF0WTc3Qi1wMEMzRGRZQWlLbWhuQll4SXROUzJPclE1d1U1amRpLTlYT2NNTWFKUFI0c0E?oc=5",
+          "published_at": "19:04"
         },
         {
-          "title": "Fresh cyber scare at US State Department; agency takes systems offline amid security probe",
+          "title": "Spanish judge drops Betancourt investigation for now over missing US testimony",
           "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/fresh-cyber-scare-at-us-state-department-agency-takes-systems-offline-amid-security-probe-101797534370727.html",
-          "published_at": "20:48"
+          "url": "https://www.hindustantimes.com/world-news/us-news/spanish-judge-drops-betancourt-investigation-for-now-over-missing-us-testimony-101797620630282.html",
+          "published_at": "19:03"
         }
       ]
     },
     {
-      "id": "world-106",
-      "title": "Israel approves new West Bank settler plans - but orders illegal homes evacuation",
-      "title_en": "Israel approves new West Bank settler plans - but orders illegal homes evacuation",
+      "id": "world-3",
+      "title": "Trump administration blacklists Megaspeed unit",
+      "title_en": "Trump administration blacklists Megaspeed unit",
       "title_source": "earliest_pick",
-      "title_url": "https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105",
-      "category": "중동",
-      "primary_source": "Sky News",
-      "excerpt": "Israel has approved plans for thousands of settler homes in the occupied West Bank while also ordering the evacuation of illegal outposts in parts of the occupied territory.",
-      "excerpt_en": "Israel has approved plans for thousands of settler homes in the occupied West Bank while also ordering the evacuation of illegal outposts in parts of the occupied territory.",
-      "excerpt_source": "Sky News",
-      "excerpt_url": "https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105",
+      "title_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnhrMDg0TjVlaGVDYWVmSk9qZExOamlaZGxwcHlDbFpCYlZqcEZXSFdRY1AtMy1LR2JOdUpHX0VDY3lBX1ZJdWdNa0JTUk9wN3o5NUdheFk4Z1E5MS1HTGVFaHlDT3dCV1hDWVdPQVA0OERIWEtuZUdnUDdVTU5QS1RDOVNoZXVmQjVLN1FNR3ZKYnFLWm1BdlUwUTdOc09IZlpGa2lfZUJ4SXM?oc=5",
+      "category": "아시아",
+      "primary_source": "Reuters",
+      "excerpt": "An ⁠Indonesian unit of Singaporean cloud firm ⁠Megaspeed was among dozens of companies added to a trade blacklist by the Trump administration on Friday, as it seeks to crack down on chip smuggling to ",
+      "excerpt_en": "An ⁠Indonesian unit of Singaporean cloud firm ⁠Megaspeed was among dozens of companies added to a trade blacklist by the Trump administration on Friday, as it seeks to crack down on chip smuggling to ",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Reuters",
+        "SCMP"
+      ],
+      "first_published_at": "2026-12-18T18:31:14+09:00",
+      "latest_published_at": "2026-12-18T18:52:37+09:00",
+      "articles": [
+        {
+          "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
+          "published_at": "18:52"
+        },
+        {
+          "title": "Trump administration blacklists Megaspeed unit",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnhrMDg0TjVlaGVDYWVmSk9qZExOamlaZGxwcHlDbFpCYlZqcEZXSFdRY1AtMy1LR2JOdUpHX0VDY3lBX1ZJdWdNa0JTUk9wN3o5NUdheFk4Z1E5MS1HTGVFaHlDT3dCV1hDWVdPQVA0OERIWEtuZUdnUDdVTU5QS1RDOVNoZXVmQjVLN1FNR3ZKYnFLWm1BdlUwUTdOc09IZlpGa2lfZUJ4SXM?oc=5",
+          "published_at": "18:31"
+        }
+      ]
+    },
+    {
+      "id": "world-14",
+      "title": "Skipper missing after drones hit merchant ships in Black Sea",
+      "title_en": "Skipper missing after drones hit merchant ships in Black Sea",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/skipper-missing-after-drones-hit-merchant-ships-in-black-sea-101797624828756.html",
+      "category": "기타",
+      "primary_source": "Hindustan Times",
+      "excerpt": "Three Black Sea ships struck by drones, Romania says Reuters",
+      "excerpt_en": "Three Black Sea ships struck by drones, Romania says Reuters",
+      "excerpt_source": "Reuters",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Hindustan Times",
+        "Reuters"
+      ],
+      "first_published_at": "2026-12-18T20:13:48+09:00",
+      "latest_published_at": "2026-12-18T20:28:26+09:00",
+      "articles": [
+        {
+          "title": "Three Black Sea ships struck by drones, Romania says",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5",
+          "published_at": "20:28"
+        },
+        {
+          "title": "Skipper missing after drones hit merchant ships in Black Sea",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/skipper-missing-after-drones-hit-merchant-ships-in-black-sea-101797624828756.html",
+          "published_at": "20:13"
+        }
+      ]
+    },
+    {
+      "id": "world-64",
+      "title": "Drowned infants wash ashore as 15 migrants die off Lampedusa",
+      "title_en": "Drowned infants wash ashore as 15 migrants die off Lampedusa",
+      "title_source": "earliest_pick",
+      "title_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXdQTjhZT3ZHelJLc1h0NVM5eFdMLUNOY19vZGxPbkREclhrU3RDYlZPenhYNDZYVGs4T1lISHNOQ0doZ1dnZ1hNd2VlUjBKMGdPMW5CQ0F3bDFJUVNZR3F6eXNFaTdCeWxGZHNBMURCN3cwaXhUdUFIUExqYWVXQkFGYl8yNjM3U2dWZFctRWlLYWpIcm9CMmdBbFc1NE1YVFNpV3BCcThXX1kwR1Z5VVdHWQ?oc=5",
+      "category": "유럽",
+      "primary_source": "Reuters",
+      "excerpt": "Italian Prime Minister Giorgia Meloni said \"this latest tragedy once again underscores the need to stop human traffickers, criminal organisations that profit from desperation and put innocent lives at",
+      "excerpt_en": "Italian Prime Minister Giorgia Meloni said \"this latest tragedy once again underscores the need to stop human traffickers, criminal organisations that profit from desperation and put innocent lives at",
+      "excerpt_source": "Channel News Asia",
+      "excerpt_url": "https://www.channelnewsasia.com/world/migrants-drowned-infants-lampedusa-italy-boats-6726186",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Channel News Asia",
+        "Reuters"
+      ],
+      "first_published_at": "2026-12-18T14:44:44+09:00",
+      "latest_published_at": "2026-12-18T19:05:00+09:00",
+      "articles": [
+        {
+          "title": "Drowned infants wash ashore as 15 migrants die off Lampedusa",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/migrants-drowned-infants-lampedusa-italy-boats-6726186",
+          "published_at": "19:05"
+        },
+        {
+          "title": "Drowned infants wash ashore as 15 migrants die off Lampedusa",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXdQTjhZT3ZHelJLc1h0NVM5eFdMLUNOY19vZGxPbkREclhrU3RDYlZPenhYNDZYVGs4T1lISHNOQ0doZ1dnZ1hNd2VlUjBKMGdPMW5CQ0F3bDFJUVNZR3F6eXNFaTdCeWxGZHNBMURCN3cwaXhUdUFIUExqYWVXQkFGYl8yNjM3U2dWZFctRWlLYWpIcm9CMmdBbFc1NE1YVFNpV3BCcThXX1kwR1Z5VVdHWQ?oc=5",
+          "published_at": "14:44"
+        }
+      ]
+    },
+    {
+      "id": "world-67",
+      "title": "Elon Musk says SpaceX and he will donate incremental shares monthly",
+      "title_en": "Elon Musk says SpaceX and he will donate incremental shares monthly",
+      "title_source": "earliest_pick",
+      "title_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW9XdEtDbVpMTFNwVHRRUFJSNFZURkRYbmx3dHpfZDJ3UXdiX2M4T0xMQ244cmM2S0lEMktuXzJ2RU44d1Z2XzdENEl1ZWM3b1dDRVZrNGhXR0hJUE5janBPQmFBUDdQbnkzVDAwTjAwbU1XTTI3UUxJT3lxWDNkdksteF9palAyaXR4aDVJaTlmZnhkTVgxa0EzR3BfTVZoNHA5MXJaMGFtQTFwM18wcTFJV3dOOGZXUzQ0TUdLYw?oc=5",
+      "category": "미국",
+      "primary_source": "Reuters",
+      "excerpt": "Maye Musk says criticism of her garage accommodation during visits to Elon Musk’s Boca Chica property is based on assumptions.",
+      "excerpt_en": "Maye Musk says criticism of her garage accommodation during visits to Elon Musk’s Boca Chica property is based on assumptions.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/maye-musk-defends-sleeping-in-garage-at-elon-musks-texas-home-you-are-welcome-to-apologise-101797587640494.html",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Hindustan Times",
+        "Reuters"
+      ],
+      "first_published_at": "2026-12-18T02:41:17+09:00",
+      "latest_published_at": "2026-12-18T10:11:03+09:00",
+      "articles": [
+        {
+          "title": "Maye Musk defends sleeping in garage at son Elon Musk's Texas home: ‘You are welcome to apologise’",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/maye-musk-defends-sleeping-in-garage-at-elon-musks-texas-home-you-are-welcome-to-apologise-101797587640494.html",
+          "published_at": "10:11"
+        },
+        {
+          "title": "Elon Musk says SpaceX and he will donate incremental shares monthly",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW9XdEtDbVpMTFNwVHRRUFJSNFZURkRYbmx3dHpfZDJ3UXdiX2M4T0xMQ244cmM2S0lEMktuXzJ2RU44d1Z2XzdENEl1ZWM3b1dDRVZrNGhXR0hJUE5janBPQmFBUDdQbnkzVDAwTjAwbU1XTTI3UUxJT3lxWDNkdksteF9palAyaXR4aDVJaTlmZnhkTVgxa0EzR3BfTVZoNHA5MXJaMGFtQTFwM18wcTFJV3dOOGZXUzQ0TUdLYw?oc=5",
+          "published_at": "02:41"
+        }
+      ]
+    },
+    {
+      "id": "world-73",
+      "title": "Mexico City records just 22 clean-air days as pollution problem worsens",
+      "title_en": "Mexico City records just 22 clean-air days as pollution problem worsens",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.independent.co.uk/news/world/mexico-city-pollution-clean-air-days-b3105182.html",
+      "category": "기타",
+      "primary_source": "The Independent",
+      "excerpt": "The Mexican capital has seen a sharp fall in days with clean air, as experts question whether government measures can tackle rising ozone levels and the effects of warmer temperatures",
+      "excerpt_en": "The Mexican capital has seen a sharp fall in days with clean air, as experts question whether government measures can tackle rising ozone levels and the effects of warmer temperatures",
+      "excerpt_source": "The Independent",
+      "excerpt_url": "https://www.independent.co.uk/news/world/mexico-city-pollution-clean-air-days-b3105182.html",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Reuters",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-18T12:07:58+09:00",
+      "latest_published_at": "2026-12-18T13:27:44+09:00",
+      "articles": [
+        {
+          "title": "Mexico City struggles to curb pollution as clean-air days plunge",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMTlOOVBTbkxKREVSaS1CYURscElCVnNubml3UGhvNmp6Y3ZGX2N6Q2kzSjJmUzdXYmNHR0ZDME5SVmhndWRLNldlTGtLNEQwd1NsMHUwdmRfaXNjNFZoaWhCb01rUW5LT2hpYlR3M1Q2Q0hBV0VTSEZUVmRuM291WkJ1ajg3TXBfZzNPX1Y3Y0kxMDVjUEp0eVF1SDJZUDZJbmZXZmJnUnhDU0JramRER1VxNGYyUQ?oc=5",
+          "published_at": "13:27"
+        },
+        {
+          "title": "Mexico City records just 22 clean-air days as pollution problem worsens",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/mexico-city-pollution-clean-air-days-b3105182.html",
+          "published_at": "12:07"
+        }
+      ]
+    },
+    {
+      "id": "world-92",
+      "title": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution",
+      "title_en": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution",
+      "title_source": "earliest_pick",
+      "title_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmlSUy1ReGphQWhpVVNCYUwyZTFZMmpsODlOd2lFRWZaSGpzbmloRXUteGloWk9oVUZWVVN4RVc3MHA3dTR3ZlR1ckx5cnVfRzN0eW1fZlktMy1wVFktZ3p5ZkRrQzFOdFZ6ZmFwSTY3WjhTNVpUaURzb2Q5ckc1cTlrVVdzcDRQYzBvWmg3NXhBQWNIQXRtay1SbHVYV2x5eXRTM1V3?oc=5",
+      "category": "기타",
+      "primary_source": "AP News",
+      "excerpt": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution AP News",
+      "excerpt_en": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution AP News",
+      "excerpt_source": "AP News",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmlSUy1ReGphQWhpVVNCYUwyZTFZMmpsODlOd2lFRWZaSGpzbmloRXUteGloWk9oVUZWVVN4RVc3MHA3dTR3ZlR1ckx5cnVfRzN0eW1fZlktMy1wVFktZ3p5ZkRrQzFOdFZ6ZmFwSTY3WjhTNVpUaURzb2Q5ckc1cTlrVVdzcDRQYzBvWmg3NXhBQWNIQXRtay1SbHVYV2x5eXRTM1V3?oc=5",
       "translation_status": "failed",
       "score": 53,
       "score_breakdown": {
@@ -1939,27 +2014,74 @@
       "source_count": 2,
       "sources": [
         "AP News",
-        "Sky News"
+        "Hindustan Times"
       ],
-      "first_published_at": "2026-12-17T21:20:00+09:00",
-      "latest_published_at": "2026-12-18T04:59:00+09:00",
+      "first_published_at": "2026-12-18T04:32:00+09:00",
+      "latest_published_at": "2026-12-18T19:37:05+09:00",
       "articles": [
         {
-          "title": "Israel advances approval for more settler homes in the West Bank, and other Mideast news",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNTJReG5WQ0tUNEFJdTNXYTRMcW9manh0LWdMZmJPbVVmbXJ5WVdZdEtjb2NlRHc0RWh3NHFUb25HdXdaU250LUJJVXFaNWpUS1E0bWQ2Mi1mbE5JN3FqYmNzMXBWSEwxLU1vclpfMDBQM1UxQkREQ0lsMGNYM1dtZlpscFcyOGZ1ZDE5cW1yUHRuWklHZ2NQcWlXRTVucG1vdmRSUFdvWTVtU2pQZnZjOU56Vm8?oc=5",
-          "published_at": "04:59"
+          "title": "Oklahoma’s Richard Glossip tells AP his case shows the risk of executing ‘somebody innocent’",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/oklahomas-richard-glossip-tells-ap-his-case-shows-the-risk-of-executing-somebody-innocent-101797622625524.html",
+          "published_at": "19:37"
         },
         {
-          "title": "Israel approves new West Bank settler plans - but orders illegal homes evacuation",
-          "source_name": "Sky News",
-          "url": "https://news.sky.com/story/israel-approves-new-west-bank-settler-plans-but-also-orders-illegal-homes-evacuation-13625105",
-          "published_at": "21:20"
+          "title": "Oklahoma’s Richard Glossip won’t return to prison over the killing that put him close to execution",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmlSUy1ReGphQWhpVVNCYUwyZTFZMmpsODlOd2lFRWZaSGpzbmloRXUteGloWk9oVUZWVVN4RVc3MHA3dTR3ZlR1ckx5cnVfRzN0eW1fZlktMy1wVFktZ3p5ZkRrQzFOdFZ6ZmFwSTY3WjhTNVpUaURzb2Q5ckc1cTlrVVdzcDRQYzBvWmg3NXhBQWNIQXRtay1SbHVYV2x5eXRTM1V3?oc=5",
+          "published_at": "04:32"
         }
       ]
     },
     {
-      "id": "world-112",
+      "id": "world-96",
+      "title": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
+      "title_en": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
+      "title_source": "earliest_pick",
+      "title_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUoyeTBySkJEY2ZDeHR3bENwUUhfOFdKU1EtVkJ2YlBZcWZ5UmVyekFaQTdzTFQ0RzRISFVRQ2VnTXV3VWhsQTZTcnBpTExsWXZKXzVFWGZvWklrQzNvUGx6S0ZvUXBYMzBBaExteEN6UmlJcWVoaC1TUjJrQXF5NFFaSExFd2twQm9RTWgwZllwRGxnd3UtUk0wQzc5SnhnMHRQVjhkbw?oc=5",
+      "category": "기타",
+      "primary_source": "AP News",
+      "excerpt": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal AP News",
+      "excerpt_en": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal AP News",
+      "excerpt_source": "AP News",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUoyeTBySkJEY2ZDeHR3bENwUUhfOFdKU1EtVkJ2YlBZcWZ5UmVyekFaQTdzTFQ0RzRISFVRQ2VnTXV3VWhsQTZTcnBpTExsWXZKXzVFWGZvWklrQzNvUGx6S0ZvUXBYMzBBaExteEN6UmlJcWVoaC1TUjJrQXF5NFFaSExFd2twQm9RTWgwZllwRGxnd3UtUk0wQzc5SnhnMHRQVjhkbw?oc=5",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "AP News",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2026-12-18T19:13:00+09:00",
+      "latest_published_at": "2026-12-18T19:15:17+09:00",
+      "articles": [
+        {
+          "title": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/arkansas-supreme-court-chief-justice-challenges-suspension-amid-bar-exam-scandal-101797621318051.html",
+          "published_at": "19:15"
+        },
+        {
+          "title": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUoyeTBySkJEY2ZDeHR3bENwUUhfOFdKU1EtVkJ2YlBZcWZ5UmVyekFaQTdzTFQ0RzRISFVRQ2VnTXV3VWhsQTZTcnBpTExsWXZKXzVFWGZvWklrQzNvUGx6S0ZvUXBYMzBBaExteEN6UmlJcWVoaC1TUjJrQXF5NFFaSExFd2twQm9RTWgwZllwRGxnd3UtUk0wQzc5SnhnMHRQVjhkbw?oc=5",
+          "published_at": "19:13"
+        }
+      ]
+    },
+    {
+      "id": "world-103",
       "title": "Taiwan receives 3 more delayed US fighter jets",
       "title_en": "Taiwan receives 3 more delayed US fighter jets",
       "title_source": "earliest_pick",
@@ -2006,17 +2128,17 @@
       ]
     },
     {
-      "id": "world-162",
+      "id": "world-172",
       "title": "Japan links defence overhaul to ‘strong sense of crisis’",
       "title_en": "Japan links defence overhaul to ‘strong sense of crisis’",
       "title_source": "earliest_pick",
       "title_url": "https://www.bangkokpost.com/world/3374771/japan-links-defence-overhaul-to-strong-sense-of-crisis",
       "category": "아시아",
       "primary_source": "Bangkok Post",
-      "excerpt": "Japan has revamped its security strategy and hiked its defense budget with the government citing \"a strong sense of crisis\" as prompting the move. The shift will allow Japan to fight in a prolonged re",
-      "excerpt_en": "Japan has revamped its security strategy and hiked its defense budget with the government citing \"a strong sense of crisis\" as prompting the move. The shift will allow Japan to fight in a prolonged re",
-      "excerpt_source": "DW",
-      "excerpt_url": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-xml-mrss",
+      "excerpt": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced. Prime Minister Sanae Takaichi,",
+      "excerpt_en": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced. Prime Minister Sanae Takaichi,",
+      "excerpt_source": "France24",
+      "excerpt_url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
       "translation_status": "failed",
       "score": 53,
       "score_breakdown": {
@@ -2033,16 +2155,16 @@
       "source_count": 2,
       "sources": [
         "Bangkok Post",
-        "DW"
+        "France24"
       ],
       "first_published_at": "2026-12-18T10:45:00+09:00",
-      "latest_published_at": "2026-12-18T12:31:00+09:00",
+      "latest_published_at": "2026-12-18T15:55:31+09:00",
       "articles": [
         {
-          "title": "Japan embarks on largest postwar military buildup",
-          "source_name": "DW",
-          "url": "https://www.dw.com/en/japan-embarks-on-largest-postwar-military-buildup/a-80261392?maca=en-rss-en-all-1573-xml-mrss",
-          "published_at": "12:31"
+          "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+          "published_at": "15:55"
         },
         {
           "title": "Japan links defence overhaul to ‘strong sense of crisis’",
@@ -2053,70 +2175,17 @@
       ]
     },
     {
-      "id": "world-210",
-      "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
-      "title_en": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+      "id": "world-175",
+      "title": "14 migrant women and children drown as boat hits rocks off Italy",
+      "title_en": "14 migrant women and children drown as boat hits rocks off Italy",
       "title_source": "earliest_pick",
-      "title_url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+      "title_url": "https://www.bangkokpost.com/world/3374781/14-migrant-women-and-children-drown-as-boat-hits-rocks-off-italy",
       "category": "유럽",
-      "primary_source": "New York Times",
-      "excerpt": "Prime Minister Andy Burnham unveiled a proposal to replace Parliament’s 700-year-old upper chamber by 2030 as part of his new 10-year vision for the country. NBC News' Raf Sanchez details the potentia",
-      "excerpt_en": "Prime Minister Andy Burnham unveiled a proposal to replace Parliament’s 700-year-old upper chamber by 2030 as part of his new 10-year vision for the country. NBC News' Raf Sanchez details the potentia",
-      "excerpt_source": "NBC News",
-      "excerpt_url": "https://www.nbcnews.com/now/video/why-burnham-s-plan-to-abolish-the-house-of-lords-would-be-a-major-change-275479621587",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 10,
-        "major_score": 10,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 40
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "NBC News",
-        "New York Times"
-      ],
-      "first_published_at": "2026-12-17T20:57:09+09:00",
-      "latest_published_at": "2026-12-17T22:44:53+09:00",
-      "articles": [
-        {
-          "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-          "source_name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-          "published_at": "22:44"
-        },
-        {
-          "title": "Why Burnham's plan to abolish the House of Lords would be 'a major change'",
-          "source_name": "NBC News",
-          "url": "https://www.nbcnews.com/now/video/why-burnham-s-plan-to-abolish-the-house-of-lords-would-be-a-major-change-275479621587",
-          "published_at": "21:33"
-        },
-        {
-          "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
-          "source_name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
-          "published_at": "20:57"
-        }
-      ]
-    },
-    {
-      "id": "world-358",
-      "title": "US military discusses possible Cuba operation as more troops head to Guantanamo Bay: Reports",
-      "title_en": "US military discusses possible Cuba operation as more troops head to Guantanamo Bay: Reports",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/us-military-discusses-possible-cuba-operation-as-more-troops-head-to-guantanamo-bay-reports-101797553916411.html",
-      "category": "미국",
-      "primary_source": "Hindustan Times",
-      "excerpt": "High-level planning for a potential U.S. military operation in Cuba is underway, per reports, as SOUTHCOM and special operations leaders join the effort.",
-      "excerpt_en": "High-level planning for a potential U.S. military operation in Cuba is underway, per reports, as SOUTHCOM and special operations leaders join the effort.",
-      "excerpt_source": "Fox News",
-      "excerpt_url": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report",
+      "primary_source": "Bangkok Post",
+      "excerpt": "At least 15 women and children drowned on Friday after their rubber dinghy hit rocks as they tried to reach Italy's Lampedusa island in the dark. The boat capsized \"just metres from safety\" as the wor",
+      "excerpt_en": "At least 15 women and children drowned on Friday after their rubber dinghy hit rocks as they tried to reach Italy's Lampedusa island in the dark. The boat capsized \"just metres from safety\" as the wor",
+      "excerpt_source": "France24",
+      "excerpt_url": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa",
       "translation_status": "failed",
       "score": 53,
       "score_breakdown": {
@@ -2132,94 +2201,94 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Fox News",
-        "Hindustan Times"
+        "Bangkok Post",
+        "France24"
       ],
-      "first_published_at": "2026-12-18T01:32:16+09:00",
-      "latest_published_at": "2026-12-18T02:34:54+09:00",
+      "first_published_at": "2026-12-18T11:45:00+09:00",
+      "latest_published_at": "2026-12-18T15:45:57+09:00",
       "articles": [
         {
-          "title": "Washington ramps up high-level planning for possible military operation in Cuba: report",
-          "source_name": "Fox News",
-          "url": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report",
-          "published_at": "02:34"
+          "title": "15 women and children drown as migrant boat hits rocks off Lampedusa",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa",
+          "published_at": "15:45"
         },
         {
-          "title": "US military discusses possible Cuba operation as more troops head to Guantanamo Bay: Reports",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-military-discusses-possible-cuba-operation-as-more-troops-head-to-guantanamo-bay-reports-101797553916411.html",
-          "published_at": "01:32"
+          "title": "14 migrant women and children drown as boat hits rocks off Italy",
+          "source_name": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/world/3374781/14-migrant-women-and-children-drown-as-boat-hits-rocks-off-italy",
+          "published_at": "11:45"
         }
       ]
     },
     {
-      "id": "world-76",
-      "title": "DOJ threatens to challenge Epstein files law, backing Trump",
-      "title_en": "DOJ threatens to challenge Epstein files law, backing Trump",
+      "id": "world-195",
+      "title": "German states back motion which could lead to ban of far-right AfD party",
+      "title_en": "German states back motion which could lead to ban of far-right AfD party",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMGpyWGRGbmo5cGNoeWZDdEhUcElUMUoydjVoWl9OWVA4MXhJM25UbUFqT2lNT2Z0RFF4WklIOFg1bERXRVg5eHB1d3BMNGZTUHYxUkltRHNKXzlfNllIZmZ5SUJuei0zelk1QkgzVGdVYU5iTFAxdFBEa2dJQ2VZeXI4TXVQem85UEJlOS1uaHBuem5rc0preDc1Y0RWbEdOcTMw?oc=5",
-      "category": "미국",
-      "primary_source": "Reuters",
-      "excerpt": "Attorney General Todd Blanche said the Justice Department will challenge parts of the Epstein Files Transparency Act II as unconstitutional.",
-      "excerpt_en": "Attorney General Todd Blanche said the Justice Department will challenge parts of the Epstein Files Transparency Act II as unconstitutional.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/doj-threatens-court-battle-over-epstein-files-law-after-trumps-veto-defeat-101797542794213.html",
+      "title_url": "https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362",
+      "category": "유럽",
+      "primary_source": "Sky News",
+      "excerpt": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.",
+      "excerpt_en": "It was not clear whether the move would lead to a ban against the Alternative for Germany party, which has jolted German politics with its electoral success.",
+      "excerpt_source": "New York Times",
+      "excerpt_url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
       "translation_status": "failed",
-      "score": 52,
+      "score": 53,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
+        "time_score": 2,
+        "raw75": 40
       },
       "area_value": 2,
       "article_count": 2,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Hindustan Times",
-        "Reuters"
+        "New York Times",
+        "Sky News"
       ],
-      "first_published_at": "2026-12-17T21:35:11+09:00",
-      "latest_published_at": "2026-12-17T23:09:38+09:00",
+      "first_published_at": "2026-12-18T15:46:00+09:00",
+      "latest_published_at": "2026-12-18T18:49:14+09:00",
       "articles": [
         {
-          "title": "DOJ threatens court battle over Epstein files law after Trump's veto defeat",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/doj-threatens-court-battle-over-epstein-files-law-after-trumps-veto-defeat-101797542794213.html",
-          "published_at": "23:09"
+          "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
+          "source_name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
+          "published_at": "18:49"
         },
         {
-          "title": "DOJ threatens to challenge Epstein files law, backing Trump",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMGpyWGRGbmo5cGNoeWZDdEhUcElUMUoydjVoWl9OWVA4MXhJM25UbUFqT2lNT2Z0RFF4WklIOFg1bERXRVg5eHB1d3BMNGZTUHYxUkltRHNKXzlfNllIZmZ5SUJuei0zelk1QkgzVGdVYU5iTFAxdFBEa2dJQ2VZeXI4TXVQem85UEJlOS1uaHBuem5rc0preDc1Y0RWbEdOcTMw?oc=5",
-          "published_at": "21:35"
+          "title": "German states back motion which could lead to ban of far-right AfD party",
+          "source_name": "Sky News",
+          "url": "https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362",
+          "published_at": "15:46"
         }
       ]
     },
     {
-      "id": "world-111",
-      "title": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
-      "title_en": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
+      "id": "world-215",
+      "title": "Burnham denies rift with King Charles over plan to replace House of Lords",
+      "title_en": "Burnham denies rift with King Charles over plan to replace House of Lords",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDZvUVdNX0Y1N3lRTGJ3YUpvNnFJeDdmeDhUSUpNbktCSUZReWNmWmIxOEVvbU1QTFVIQVR3NUR0cjFlT3g3aVgxYWZicndxVUxqU3h6dE1ub1NIbVJHOElPRkJtWWZqX1RZZkZMVkNGSnJFdHlKOElPdEpiZTFTY0FlOGxJMzJXckhuOVF2dHFhdTFHckE?oc=5",
-      "category": "미국",
-      "primary_source": "AP News",
-      "excerpt": "Texas Sen.-elect James Talarico says it was the “highest honor” to meet with Pope Leo XIV at the Vatican",
-      "excerpt_en": "Texas Sen.-elect James Talarico says it was the “highest honor” to meet with Pope Leo XIV at the Vatican",
-      "excerpt_source": "ABC News",
-      "excerpt_url": "https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564",
+      "title_url": "https://abcnews.com/International/wireStory/burnham-denies-rift-king-charles-iii-uk-leaders-139035192",
+      "category": "유럽",
+      "primary_source": "ABC News",
+      "excerpt": "British Prime Minister Andy Burnham denied he had opened up a rift with King Charles over his plans to abolish the House of Lords and insisted on Friday that he would take on board any concerns the mo",
+      "excerpt_en": "British Prime Minister Andy Burnham denied he had opened up a rift with King Charles over his plans to abolish the House of Lords and insisted on Friday that he would take on board any concerns the mo",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
       "translation_status": "failed",
-      "score": 52,
+      "score": 53,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
+        "time_score": 2,
+        "raw75": 40
       },
       "area_value": 2,
       "article_count": 2,
@@ -2227,27 +2296,121 @@
       "source_count": 2,
       "sources": [
         "ABC News",
-        "AP News"
+        "SCMP"
       ],
-      "first_published_at": "2026-12-17T20:02:00+09:00",
-      "latest_published_at": "2026-12-17T20:52:17+09:00",
+      "first_published_at": "2026-12-18T14:00:44+09:00",
+      "latest_published_at": "2026-12-18T14:46:44+09:00",
       "articles": [
         {
-          "title": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/talarico-meets-pope-leo-vatican-praises-leadership-migrants-139018564",
-          "published_at": "20:52"
+          "title": "Burnham says no royal rift with King Charles over plan to abolish UK House of Lords",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords",
+          "published_at": "14:46"
         },
         {
-          "title": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNDZvUVdNX0Y1N3lRTGJ3YUpvNnFJeDdmeDhUSUpNbktCSUZReWNmWmIxOEVvbU1QTFVIQVR3NUR0cjFlT3g3aVgxYWZicndxVUxqU3h6dE1ub1NIbVJHOElPRkJtWWZqX1RZZkZMVkNGSnJFdHlKOElPdEpiZTFTY0FlOGxJMzJXckhuOVF2dHFhdTFHckE?oc=5",
-          "published_at": "20:02"
+          "title": "Burnham denies rift with King Charles over plan to replace House of Lords",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/burnham-denies-rift-king-charles-iii-uk-leaders-139035192",
+          "published_at": "14:00"
         }
       ]
     },
     {
-      "id": "world-234",
+      "id": "world-329",
+      "title": "Man deported from US to Equatorial Guinea told he'll be sent home despite risks",
+      "title_en": "Man deported from US to Equatorial Guinea told he'll be sent home despite risks",
+      "title_source": "earliest_pick",
+      "title_url": "https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797",
+      "category": "미국",
+      "primary_source": "ABC News",
+      "excerpt": "U.N. experts say that an Eritrean man, Filimon Ghirmay, faces deportation from Equatorial Guinea back to Eritrea, despite a U.S. judge's ruling against it due to persecution risks",
+      "excerpt_en": "U.N. experts say that an Eritrean man, Filimon Ghirmay, faces deportation from Equatorial Guinea back to Eritrea, despite a U.S. judge's ruling against it due to persecution risks",
+      "excerpt_source": "ABC News",
+      "excerpt_url": "https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "ABC News",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2026-12-18T18:48:58+09:00",
+      "latest_published_at": "2026-12-18T19:19:23+09:00",
+      "articles": [
+        {
+          "title": "Eritrean man deported from the US to Equatorial Guinea is told he'll be sent home despite risks",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/eritrean-man-deported-from-the-us-to-equatorial-guinea-is-told-he-ll-be-sent-home-despite-risks-101797621563798.html",
+          "published_at": "19:19"
+        },
+        {
+          "title": "Man deported from US to Equatorial Guinea told he'll be sent home despite risks",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797",
+          "published_at": "18:48"
+        }
+      ]
+    },
+    {
+      "id": "world-120",
+      "title": "Mourners chant 'We are Jacky' at funeral of Chinese man beaten in NYC subway station",
+      "title_en": "Mourners chant 'We are Jacky' at funeral of Chinese man beaten in NYC subway station",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.cbc.ca/news/world/new-york-subway-attack-jacky-liang-9.7467144?cmp=rss",
+      "category": "아시아",
+      "primary_source": "CBC",
+      "excerpt": "On Friday, crowds of mourners gathered outside a Brooklyn funeral home to remember Liang Jie Cai, the 42-year-old chef who was beaten to death in a New York City subway station.",
+      "excerpt_en": "On Friday, crowds of mourners gathered outside a Brooklyn funeral home to remember Liang Jie Cai, the 42-year-old chef who was beaten to death in a New York City subway station.",
+      "excerpt_source": "CBC",
+      "excerpt_url": "https://www.cbc.ca/news/world/new-york-subway-attack-jacky-liang-9.7467144?cmp=rss",
+      "translation_status": "failed",
+      "score": 52,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 10,
+        "breaking_score": 4,
+        "time_score": 3,
+        "raw75": 39
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "CBC"
+      ],
+      "first_published_at": "2026-12-18T17:17:04+09:00",
+      "latest_published_at": "2026-12-18T22:59:22+09:00",
+      "articles": [
+        {
+          "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
+          "published_at": "22:59"
+        },
+        {
+          "title": "Mourners chant 'We are Jacky' at funeral of Chinese man beaten in NYC subway station",
+          "source_name": "CBC",
+          "url": "https://www.cbc.ca/news/world/new-york-subway-attack-jacky-liang-9.7467144?cmp=rss",
+          "published_at": "17:17"
+        }
+      ]
+    },
+    {
+      "id": "world-227",
       "title": "‘Male idol’: Chinese Foreign Minister Wang Yi’s G20 jog races up social media charts",
       "title_en": "‘Male idol’: Chinese Foreign Minister Wang Yi’s G20 jog races up social media charts",
       "title_source": "earliest_pick",
@@ -2259,14 +2422,14 @@
       "excerpt_source": "SCMP",
       "excerpt_url": "https://www.scmp.com/news/china/diplomacy/article/3378589/male-idol-chinese-foreign-minister-wang-yis-g20-jog-races-social-media-charts",
       "translation_status": "failed",
-      "score": 52,
+      "score": 51,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 10,
         "breaking_score": 4,
-        "time_score": 3,
-        "raw75": 39
+        "time_score": 2,
+        "raw75": 38
       },
       "area_value": 2,
       "article_count": 2,
