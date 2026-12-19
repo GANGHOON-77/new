@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "batch_time": "18:00",
+  "date": "2026-12-20",
+  "batch_time": "00:00",
   "timezone": "Asia/Seoul",
   "batch_slots": [
     "00:00",
@@ -8,17 +8,92 @@
     "12:00",
     "18:00"
   ],
-  "updated_at": "2026-12-19T23:41:53.234865+09:00",
+  "updated_at": "2026-12-20T03:52:38.106785+09:00",
   "score_version": "world-0.1",
   "clustering_method": "tfidf_word1-2gram_greedy_centroid(en)",
   "translation_engine": "deep-translator(google)",
   "view_mode": "world",
   "source_count_total": 26,
-  "article_count_total": 434,
-  "cluster_count_total": 349,
+  "article_count_total": 373,
+  "cluster_count_total": 301,
   "clusters": [
     {
-      "id": "world-21",
+      "id": "world-84",
+      "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+      "title_en": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+      "category": "유럽",
+      "primary_source": "France24",
+      "excerpt": "Romania’s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. “There is absolutely no doubt: this is Ru",
+      "excerpt_en": "Romania’s president on Saturday accused Russia of launching drone attacks a day earlier in the Black Sea that struck three merchant ships, leaving one ablaze. “There is absolutely no doubt: this is Ru",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+      "translation_status": "failed",
+      "score": 93,
+      "score_breakdown": {
+        "article_score": 25,
+        "diversity_score": 20,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 70
+      },
+      "area_value": 6,
+      "article_count": 6,
+      "syndicated_count": 0,
+      "source_count": 6,
+      "sources": [
+        "ABC News",
+        "Channel News Asia",
+        "Fox News",
+        "France24",
+        "SCMP",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-19T13:42:54+09:00",
+      "latest_published_at": "2026-12-19T18:02:27+09:00",
+      "articles": [
+        {
+          "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
+          "published_at": "18:02"
+        },
+        {
+          "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
+          "source_name": "Fox News",
+          "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe",
+          "published_at": "17:54"
+        },
+        {
+          "title": "Romanian president says Russia to blame for Black Sea drone attack after three ships struck",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/russia-black-sea-drone-strikes-romania-ships-ukraine-war-b3105727.html",
+          "published_at": "17:36"
+        },
+        {
+          "title": "Romania accuses Russia over Black Sea drone attacks on ships",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/romania-accuses-russia-black-sea-attack-6727316",
+          "published_at": "17:05"
+        },
+        {
+          "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+          "published_at": "15:39"
+        },
+        {
+          "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters",
+          "published_at": "13:42"
+        }
+      ]
+    },
+    {
+      "id": "world-74",
       "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicolás Maduro raid",
       "title_en": "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicolás Maduro raid",
       "title_source": "earliest_pick",
@@ -39,23 +114,28 @@
         "time_score": 3,
         "raw75": 64
       },
-      "area_value": 8,
-      "article_count": 8,
+      "area_value": 7,
+      "article_count": 7,
       "syndicated_count": 0,
-      "source_count": 8,
+      "source_count": 7,
       "sources": [
         "CBC",
         "DW",
-        "France24",
         "Hindustan Times",
-        "Reuters",
         "SCMP",
         "Sky News",
-        "The Independent"
+        "The Independent",
+        "Times of India"
       ],
       "first_published_at": "2026-12-18T23:48:26+09:00",
-      "latest_published_at": "2026-12-19T13:54:19+09:00",
+      "latest_published_at": "2026-12-19T17:36:42+09:00",
       "articles": [
+        {
+          "title": "Wager and war: US soldier convicted for betting on Maduro capture, winning $400k",
+          "source_name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/us/wager-and-war-us-soldier-convicted-for-betting-on-maduro-capture-winning-400k/articleshow/136882296.cms",
+          "published_at": "17:36"
+        },
         {
           "title": "US army soldier convicted of wire fraud over Maduro downfall betting",
           "source_name": "The Independent",
@@ -67,12 +147,6 @@
           "source_name": "SCMP",
           "url": "https://www.scmp.com/news/world/united-states-canada/article/3378724/us-soldier-convicted-wire-fraud-involving-bets-maduros-ousting",
           "published_at": "13:31"
-        },
-        {
-          "title": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster",
-          "published_at": "09:56"
         },
         {
           "title": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
@@ -93,12 +167,6 @@
           "published_at": "01:33"
         },
         {
-          "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
-          "published_at": "01:20"
-        },
-        {
           "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicolás Maduro raid",
           "source_name": "CBC",
           "url": "https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301?cmp=rss",
@@ -107,47 +175,123 @@
       ]
     },
     {
-      "id": "world-39",
-      "title": "Luigi Mangione sentencing: Brian Thompson’s mother breaks down recalling son’s final gift in emotional testimony",
-      "title_en": "Luigi Mangione sentencing: Brian Thompson’s mother breaks down recalling son’s final gift in emotional testimony",
+      "id": "world-2",
+      "title": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year",
+      "title_en": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/luigi-mangione-sentencing-unitedhealthcare-ceo-brian-thompson-s-mother-breaks-down-recalling-son-s-final-gift-in-emotional-testimony-101797619922243.html",
+      "title_url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
       "category": "아시아",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Luigi Mangione was sentenced to more than 35 years in federal ⁠prison on Friday for stalking and fatally shooting a health insurance executive on a Manhattan pavement, a killing that exposed deep publ",
-      "excerpt_en": "Luigi Mangione was sentenced to more than 35 years in federal ⁠prison on Friday for stalking and fatally shooting a health insurance executive on a Manhattan pavement, a killing that exposed deep publ",
+      "primary_source": "SCMP",
+      "excerpt": "⁠US President ⁠Donald Trump on Friday said a meeting between himself and North Korean leader Kim Jong-un would be scheduled sometime next ‌year. “I have a very good relationship with Kim Jong-un, and ",
+      "excerpt_en": "⁠US President ⁠Donald Trump on Friday said a meeting between himself and North Korean leader Kim Jong-un would be scheduled sometime next ‌year. “I have a very good relationship with Kim Jong-un, and ",
       "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
+      "excerpt_url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
       "translation_status": "failed",
-      "score": 85,
+      "score": 84,
       "score_breakdown": {
         "article_score": 25,
         "diversity_score": 20,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 64
+        "time_score": 2,
+        "raw75": 63
       },
-      "area_value": 16,
-      "article_count": 16,
+      "area_value": 6,
+      "article_count": 6,
       "syndicated_count": 0,
-      "source_count": 11,
+      "source_count": 6,
       "sources": [
         "AP News",
-        "BBC",
-        "CBC",
-        "CBS News",
+        "Bangkok Post",
         "DW",
+        "Hindustan Times",
+        "SCMP",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-18T22:22:20+09:00",
+      "latest_published_at": "2026-12-19T09:33:45+09:00",
+      "articles": [
+        {
+          "title": "Trump says he hopes to meet Kim Jong Un next year despite North Korean leader snubbing previous meeting",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-north-korea-kim-meeting-seoul-b3105619.html",
+          "published_at": "09:33"
+        },
+        {
+          "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+          "source_name": "DW",
+          "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "09:22"
+        },
+        {
+          "title": "Trump says he’ll meet North Korea’s Kim ‘sometime next year’",
+          "source_name": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/world/3375295/trump-says-hell-meet-north-koreas-kim-sometime-next-year",
+          "published_at": "07:45"
+        },
+        {
+          "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
+          "published_at": "00:05"
+        },
+        {
+          "title": "Trump anticipates meeting with Kim Jong Un next year, touts their ‘very good relationship’",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-anticipates-meeting-with-kim-jong-un-next-year-touts-their-very-good-relationship-101797631670675.html",
+          "published_at": "22:51"
+        },
+        {
+          "title": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
+          "published_at": "22:22"
+        }
+      ]
+    },
+    {
+      "id": "world-17",
+      "title": "12/18: The Takeout with Major Garrett",
+      "title_en": "12/18: The Takeout with Major Garrett",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/",
+      "category": "아시아",
+      "primary_source": "CBS News",
+      "excerpt": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s ",
+      "excerpt_en": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s ",
+      "excerpt_source": "France24",
+      "excerpt_url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
+      "translation_status": "failed",
+      "score": 84,
+      "score_breakdown": {
+        "article_score": 25,
+        "diversity_score": 20,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 63
+      },
+      "area_value": 11,
+      "article_count": 11,
+      "syndicated_count": 0,
+      "source_count": 6,
+      "sources": [
+        "BBC",
+        "CBS News",
         "France24",
         "Hindustan Times",
-        "Reuters",
-        "SCMP",
         "Sydney Morning Herald",
         "The Independent"
       ],
-      "first_published_at": "2026-12-18T19:42:42+09:00",
-      "latest_published_at": "2026-12-19T13:52:17+09:00",
+      "first_published_at": "2026-12-18T22:00:00+09:00",
+      "latest_published_at": "2026-12-19T14:00:00+09:00",
       "articles": [
+        {
+          "title": "12/19: CBS Saturday Morning",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/video/121926-cbs-saturday-morning/",
+          "published_at": "14:00"
+        },
         {
           "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
           "source_name": "France24",
@@ -155,22 +299,10 @@
           "published_at": "13:52"
         },
         {
-          "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
-          "published_at": "12:29"
-        },
-        {
           "title": "Luigi Mangione sentenced to 35 years for the killing of Brian Thompson",
           "source_name": "France24",
           "url": "https://www.france24.com/en/luigi-mangione-sentenced-to-35-years-for-the-killing-of-brian-thompson",
           "published_at": "10:48"
-        },
-        {
-          "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
-          "published_at": "03:46"
         },
         {
           "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
@@ -209,184 +341,31 @@
           "published_at": "22:37"
         },
         {
+          "title": "Luigi Mangione: 'Normal guy' turned killer over US health industry rage",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/luigi-mangione-normal-guy-turned-killer-over-us-health-industry-rage-101797631526977.html",
+          "published_at": "22:05"
+        },
+        {
           "title": "12/18: The Takeout with Major Garrett",
           "source_name": "CBS News",
           "url": "https://www.cbsnews.com/video/121826-the-takeout-with-major-garrett/",
           "published_at": "22:00"
-        },
-        {
-          "title": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
-          "published_at": "21:45"
-        },
-        {
-          "title": "Luigi Mangione sentenced to over 35 years in prison for fatally shooting UnitedHealthcare CEO",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/luigi-mangione-sentenced-to-over-35-years-in-prison-for-fatally-shooting-unitedhealthcare-ceo-101797614204136.html",
-          "published_at": "21:37"
-        },
-        {
-          "title": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
-          "source_name": "DW",
-          "url": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-xml-mrss",
-          "published_at": "21:30"
-        },
-        {
-          "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
-          "source_name": "CBC",
-          "url": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993?cmp=rss",
-          "published_at": "21:25"
         }
       ]
     },
     {
-      "id": "world-55",
-      "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-      "title_en": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+      "id": "world-20",
+      "title": "Marco Rubio clears path for deportation of Somali refugees without US permanent residency",
+      "title_en": "Marco Rubio clears path for deportation of Somali refugees without US permanent residency",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
-      "category": "아시아",
-      "primary_source": "AP News",
-      "excerpt": "⁠US President ⁠Donald Trump on Friday said a meeting between himself and North Korean leader Kim Jong-un would be scheduled sometime next ‌year. “I have a very good relationship with Kim Jong-un, and ",
-      "excerpt_en": "⁠US President ⁠Donald Trump on Friday said a meeting between himself and North Korean leader Kim Jong-un would be scheduled sometime next ‌year. “I have a very good relationship with Kim Jong-un, and ",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
-      "translation_status": "failed",
-      "score": 84,
-      "score_breakdown": {
-        "article_score": 25,
-        "diversity_score": 20,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 63
-      },
-      "area_value": 6,
-      "article_count": 6,
-      "syndicated_count": 0,
-      "source_count": 6,
-      "sources": [
-        "AP News",
-        "Bangkok Post",
-        "DW",
-        "Hindustan Times",
-        "SCMP",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-18T21:48:05+09:00",
-      "latest_published_at": "2026-12-19T09:33:45+09:00",
-      "articles": [
-        {
-          "title": "Trump says he hopes to meet Kim Jong Un next year despite North Korean leader snubbing previous meeting",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-north-korea-kim-meeting-seoul-b3105619.html",
-          "published_at": "09:33"
-        },
-        {
-          "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
-          "source_name": "DW",
-          "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-xml-mrss",
-          "published_at": "09:22"
-        },
-        {
-          "title": "Trump says he’ll meet North Korea’s Kim ‘sometime next year’",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3375295/trump-says-hell-meet-north-koreas-kim-sometime-next-year",
-          "published_at": "07:45"
-        },
-        {
-          "title": "Trump anticipates meeting with Kim Jong Un next year, touts their ‘very good relationship’",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-anticipates-meeting-with-kim-jong-un-next-year-touts-their-very-good-relationship-101797631670675.html",
-          "published_at": "22:51"
-        },
-        {
-          "title": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year",
-          "published_at": "22:22"
-        },
-        {
-          "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
-          "published_at": "21:48"
-        }
-      ]
-    },
-    {
-      "id": "world-118",
-      "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-      "title_en": "What will happen to Epstein files after Congress overrides Trump veto?",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-xml-mrss",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/marco-rubio-clears-path-for-deportation-of-somali-refugees-without-us-permanent-residency-101797643352322.html",
       "category": "미국",
-      "primary_source": "DW",
-      "excerpt": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?",
-      "excerpt_en": "In a historic vote, the US Congress has overturned the president's veto of the Epstein Files Transparency Act II, which has now gone into effect. What's next?",
-      "excerpt_source": "DW",
-      "excerpt_url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-xml-mrss",
-      "translation_status": "failed",
-      "score": 83,
-      "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 62
-      },
-      "area_value": 4,
-      "article_count": 4,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "DW",
-        "Hindustan Times",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-18T19:17:00+09:00",
-      "latest_published_at": "2026-12-19T14:23:53+09:00",
-      "articles": [
-        {
-          "title": "Marjorie Taylor Greene calls Trump ‘mob boss’ after veto of Epstein transparency bill: ‘He hates the victims’",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/marjorie-taylor-greene-calls-trump-mob-boss-after-veto-of-epstein-transparency-bill-he-hates-the-victims-101797688768714.html",
-          "published_at": "14:23"
-        },
-        {
-          "title": "Rep. Thomas Massie claims Trump vetoed Epstein files bill to protect Melania: ‘There’s something really embarrassing'",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/rep-thomas-massie-claims-donald-trump-vetoed-jeffrey-epstein-files-bill-to-protect-melania-there-s-something-really-embarrassing-watch-video-101797660843793.html",
-          "published_at": "06:58"
-        },
-        {
-          "title": "Trump oddly claims Republicans called to apologize for overriding his Epstein files veto",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-veto-republicans-b3105553.html",
-          "published_at": "22:20"
-        },
-        {
-          "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-          "source_name": "DW",
-          "url": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-xml-mrss",
-          "published_at": "19:17"
-        }
-      ]
-    },
-    {
-      "id": "world-2",
-      "title": "China cancels premiere, early screenings of 'Dune: Part Three' over reported Dalai Lama link",
-      "title_en": "China cancels premiere, early screenings of 'Dune: Part Three' over reported Dalai Lama link",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/china-cancels-premiere-early-screenings-of-dune-part-three-over-reported-dalai-lama-link-101797675440555.html",
-      "category": "아시아",
       "primary_source": "Hindustan Times",
-      "excerpt": "The sci-fi blockbuster's costume designer told a fashion magazine that a monk-like robe worn by actor Timothée Chalamet's character was inspired by the Dalai Lama.",
-      "excerpt_en": "The sci-fi blockbuster's costume designer told a fashion magazine that a monk-like robe worn by actor Timothée Chalamet's character was inspired by the Dalai Lama.",
-      "excerpt_source": "ABC News Australia",
-      "excerpt_url": "https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502",
+      "excerpt": "The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse foreign policy consequen",
+      "excerpt_en": "The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse foreign policy consequen",
+      "excerpt_source": "France24",
+      "excerpt_url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
       "translation_status": "failed",
       "score": 81,
       "score_breakdown": {
@@ -400,13 +379,139 @@
       "area_value": 5,
       "article_count": 5,
       "syndicated_count": 0,
-      "source_count": 5,
+      "source_count": 4,
+      "sources": [
+        "BBC",
+        "France24",
+        "Hindustan Times",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-19T01:27:18+09:00",
+      "latest_published_at": "2026-12-19T17:27:47+09:00",
+      "articles": [
+        {
+          "title": "Trump administration says thousands of Somali refugees in US could face deportation",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-administration-says-thousands-of-somali-refugees-in-us-could-face-deportation-101797698998030.html",
+          "published_at": "17:27"
+        },
+        {
+          "title": "US says Somali refugees without permanent residence can be deported",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
+          "published_at": "16:22"
+        },
+        {
+          "title": "Trump and Marco Rubio kickstart deportations for thousands of Somali refugees: ‘Cruel and indefensible’",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-somalia-refugees-marco-rubio-deport-b3105700.html",
+          "published_at": "15:04"
+        },
+        {
+          "title": "US says thousands of Somali refugees could be deported",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "published_at": "07:27"
+        },
+        {
+          "title": "Marco Rubio clears path for deportation of Somali refugees without US permanent residency",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/marco-rubio-clears-path-for-deportation-of-somali-refugees-without-us-permanent-residency-101797643352322.html",
+          "published_at": "01:27"
+        }
+      ]
+    },
+    {
+      "id": "world-80",
+      "title": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
+      "title_en": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.channelnewsasia.com/world/hamas-eisenkot-gaza-israel-ceasefire-blatant-disregard-6727071",
+      "category": "중동",
+      "primary_source": "Channel News Asia",
+      "excerpt": "A senior Hamas official said Saturday that Israel had violated its ceasefire commitments, after Prime Minister Gadi Eisenkot said Friday that Israeli troops would be deployed in the Gaza Strip for \"a ",
+      "excerpt_en": "A senior Hamas official said Saturday that Israel had violated its ceasefire commitments, after Prime Minister Gadi Eisenkot said Friday that Israeli troops would be deployed in the Gaza Strip for \"a ",
+      "excerpt_source": "France24",
+      "excerpt_url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+      "translation_status": "failed",
+      "score": 81,
+      "score_breakdown": {
+        "article_score": 22,
+        "diversity_score": 15,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 61
+      },
+      "area_value": 4,
+      "article_count": 4,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "Bangkok Post",
+        "Channel News Asia",
+        "France24"
+      ],
+      "first_published_at": "2026-12-19T12:16:00+09:00",
+      "latest_published_at": "2026-12-19T14:15:42+09:00",
+      "articles": [
+        {
+          "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
+          "published_at": "14:15"
+        },
+        {
+          "title": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
+          "source_name": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/world/3375329/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+          "published_at": "13:45"
+        },
+        {
+          "title": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+          "published_at": "13:03"
+        },
+        {
+          "title": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/hamas-eisenkot-gaza-israel-ceasefire-blatant-disregard-6727071",
+          "published_at": "12:16"
+        }
+      ]
+    },
+    {
+      "id": "world-180",
+      "title": "China cancels premiere, early screenings of 'Dune: Part Three' over reported Dalai Lama link",
+      "title_en": "China cancels premiere, early screenings of 'Dune: Part Three' over reported Dalai Lama link",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/china-cancels-premiere-early-screenings-of-dune-part-three-over-reported-dalai-lama-link-101797675440555.html",
+      "category": "아시아",
+      "primary_source": "Hindustan Times",
+      "excerpt": "The sci-fi blockbuster's costume designer told a fashion magazine that a monk-like robe worn by actor Timothée Chalamet's character was inspired by the Dalai Lama.",
+      "excerpt_en": "The sci-fi blockbuster's costume designer told a fashion magazine that a monk-like robe worn by actor Timothée Chalamet's character was inspired by the Dalai Lama.",
+      "excerpt_source": "ABC News Australia",
+      "excerpt_url": "https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502",
+      "translation_status": "failed",
+      "score": 80,
+      "score_breakdown": {
+        "article_score": 22,
+        "diversity_score": 20,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 60
+      },
+      "area_value": 4,
+      "article_count": 4,
+      "syndicated_count": 0,
+      "source_count": 4,
       "sources": [
         "ABC News",
         "ABC News Australia",
         "CBS News",
-        "Hindustan Times",
-        "Reuters"
+        "Hindustan Times"
       ],
       "first_published_at": "2026-12-19T10:24:05+09:00",
       "latest_published_at": "2026-12-19T12:24:57+09:00",
@@ -416,12 +521,6 @@
           "source_name": "CBS News",
           "url": "https://www.cbsnews.com/news/dune-part-three-china-cancelled-dalai-lama/",
           "published_at": "12:24"
-        },
-        {
-          "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
-          "published_at": "12:10"
         },
         {
           "title": "China cancels Dune screenings after Dalai Lama cited as costume inspiration",
@@ -444,87 +543,26 @@
       ]
     },
     {
-      "id": "world-104",
-      "title": "Trump warns he could withdraw US troops from South Korea if no trade, defense deal is reached",
-      "title_en": "Trump warns he could withdraw US troops from South Korea if no trade, defense deal is reached",
+      "id": "world-108",
+      "title": "5 die in Bangladesh clashes between ex-PM Hasina supporters, security forces",
+      "title_en": "5 die in Bangladesh clashes between ex-PM Hasina supporters, security forces",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/trump-warns-he-could-withdraw-us-troops-from-south-korea-if-no-trade-defense-deal-is-reached-101797633052951.html",
+      "title_url": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police",
       "category": "아시아",
-      "primary_source": "Hindustan Times",
-      "excerpt": "US President Donald Trump pressed South Korean President Lee Jae Myung on Friday over the countries’ trade imbalance and the cost of stationing US troops in South Korea, ‌with Seoul saying the two lea",
-      "excerpt_en": "US President Donald Trump pressed South Korean President Lee Jae Myung on Friday over the countries’ trade imbalance and the cost of stationing US troops in South Korea, ‌with Seoul saying the two lea",
+      "primary_source": "SCMP",
+      "excerpt": "Security forces clashed with supporters of ousted Bangladeshi leader Sheikh Hasina on Saturday, leaving at least five people dead and more than 60 injured, many reportedly with gunshot wounds, as tens",
+      "excerpt_en": "Security forces clashed with supporters of ousted Bangladeshi leader Sheikh Hasina on Saturday, leaving at least five people dead and more than 60 injured, many reportedly with gunshot wounds, as tens",
       "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+      "excerpt_url": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police",
       "translation_status": "failed",
-      "score": 80,
-      "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 20,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 60
-      },
-      "area_value": 4,
-      "article_count": 4,
-      "syndicated_count": 0,
-      "source_count": 4,
-      "sources": [
-        "Al Jazeera",
-        "Fox News",
-        "Hindustan Times",
-        "SCMP"
-      ],
-      "first_published_at": "2026-12-18T22:41:04+09:00",
-      "latest_published_at": "2026-12-19T08:55:02+09:00",
-      "articles": [
-        {
-          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-          "published_at": "08:55"
-        },
-        {
-          "title": "Trump ties future of US troops in South Korea to trade deficit",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
-          "published_at": "05:18"
-        },
-        {
-          "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
-          "source_name": "Fox News",
-          "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
-          "published_at": "04:56"
-        },
-        {
-          "title": "Trump warns he could withdraw US troops from South Korea if no trade, defense deal is reached",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-warns-he-could-withdraw-us-troops-from-south-korea-if-no-trade-defense-deal-is-reached-101797633052951.html",
-          "published_at": "22:41"
-        }
-      ]
-    },
-    {
-      "id": "world-121",
-      "title": "Shops boarded up in Paris as France prepares for fresh protests, 70k police deployed",
-      "title_en": "Shops boarded up in Paris as France prepares for fresh protests, 70k police deployed",
-      "title_source": "earliest_pick",
-      "title_url": "https://timesofindia.indiatimes.com/world/europe/watch-shops-boarded-up-in-paris-as-france-prepares-for-fresh-protests-possible-looting-70000-police-deployed/articleshow/136874525.cms",
-      "category": "유럽",
-      "primary_source": "Times of India",
-      "excerpt": "France has deployed 70,000 police officers ahead of Saturday protests, seeking to prevent renewed violence and looting. Authorities banned demonstrations in parts of Paris and Marseille, while courts ",
-      "excerpt_en": "France has deployed 70,000 police officers ahead of Saturday protests, seeking to prevent renewed violence and looting. Authorities banned demonstrations in parts of Paris and Marseille, while courts ",
-      "excerpt_source": "Times of India",
-      "excerpt_url": "https://timesofindia.indiatimes.com/world/europe/watch-shops-boarded-up-in-paris-as-france-prepares-for-fresh-protests-possible-looting-70000-police-deployed/articleshow/136874525.cms",
-      "translation_status": "failed",
-      "score": 77,
+      "score": 73,
       "score_breakdown": {
         "article_score": 18,
         "diversity_score": 15,
         "major_score": 15,
-        "breaking_score": 7,
+        "breaking_score": 4,
         "time_score": 3,
-        "raw75": 58
+        "raw75": 55
       },
       "area_value": 3,
       "article_count": 3,
@@ -532,88 +570,34 @@
       "source_count": 3,
       "sources": [
         "ABC News",
-        "France24",
-        "Times of India"
+        "Channel News Asia",
+        "SCMP"
       ],
-      "first_published_at": "2026-12-19T10:59:58+09:00",
-      "latest_published_at": "2026-12-19T14:08:11+09:00",
+      "first_published_at": "2026-12-19T15:06:01+09:00",
+      "latest_published_at": "2026-12-19T17:27:48+09:00",
       "articles": [
         {
-          "title": "France deploys police and imposes restrictions ahead of cost of living protests",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests",
-          "published_at": "14:08"
+          "title": "Six killed in Bangladesh as supporters of former PM Hasina clash with security forces",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/six-killed-bangladesh-protest-sheikh-hasina-6727341",
+          "published_at": "17:27"
         },
         {
-          "title": "France deploys 70,000 police, imposes restrictions ahead of cost of living protests",
+          "title": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina",
           "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
-          "published_at": "12:50"
+          "url": "https://abcnews.com/International/wireStory/5-killed-scores-hurt-after-bangladesh-security-forces-139060309",
+          "published_at": "16:10"
         },
         {
-          "title": "Shops boarded up in Paris as France prepares for fresh protests, 70k police deployed",
-          "source_name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/world/europe/watch-shops-boarded-up-in-paris-as-france-prepares-for-fresh-protests-possible-looting-70000-police-deployed/articleshow/136874525.cms",
-          "published_at": "10:59"
+          "title": "5 die in Bangladesh clashes between ex-PM Hasina supporters, security forces",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3378727/4-die-bangladesh-clashes-between-ex-pm-hasina-supporters-and-police",
+          "published_at": "15:06"
         }
       ]
     },
     {
-      "id": "world-68",
-      "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
-      "title_en": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
-      "category": "유럽",
-      "primary_source": "CBS News",
-      "excerpt": "Ukraine strikes 12-mile bridge linking Russia to Crimea, Moscow says. The bridge, a symbol of Russia's occupation, has been a key target for Kyiv.",
-      "excerpt_en": "Ukraine strikes 12-mile bridge linking Russia to Crimea, Moscow says. The bridge, a symbol of Russia's occupation, has been a key target for Kyiv.",
-      "excerpt_source": "CBS News",
-      "excerpt_url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
-      "translation_status": "failed",
-      "score": 76,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 57
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "BBC",
-        "CBS News",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-18T18:12:00+09:00",
-      "latest_published_at": "2026-12-19T05:13:33+09:00",
-      "articles": [
-        {
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "source_name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "published_at": "05:13"
-        },
-        {
-          "title": "Putin humiliated again after Ukraine strikes key bridge to Crimea",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/putin-ukraine-crimea-bridge-strike-b3105500.html",
-          "published_at": "21:15"
-        },
-        {
-          "title": "Ukraine strikes bridge linking Russia to Crimea, Moscow says",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/ukraine-russia-crimea-kerch-bridge-moscow-strike/",
-          "published_at": "18:12"
-        }
-      ]
-    },
-    {
-      "id": "world-70",
+      "id": "world-19",
       "title": "‘Delighted’: Prince William announces 2027 Australia visit, his first in 13 years",
       "title_en": "‘Delighted’: Prince William announces 2027 Australia visit, his first in 13 years",
       "title_source": "earliest_pick",
@@ -625,14 +609,14 @@
       "excerpt_source": "Sydney Morning Herald",
       "excerpt_url": "https://www.smh.com.au/world/europe/delighted-prince-william-announces-2027-australia-visit-his-first-in-13-years-20261220-p61no6.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "translation_status": "failed",
-      "score": 73,
+      "score": 72,
       "score_breakdown": {
         "article_score": 18,
         "diversity_score": 15,
         "major_score": 15,
         "breaking_score": 4,
-        "time_score": 3,
-        "raw75": 55
+        "time_score": 2,
+        "raw75": 54
       },
       "area_value": 3,
       "article_count": 3,
@@ -667,241 +651,80 @@
       ]
     },
     {
-      "id": "world-120",
-      "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
-      "title_en": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+      "id": "world-177",
+      "title": "US begins high-level military planning for possible operation in Cuba, report claims",
+      "title_en": "US begins high-level military planning for possible operation in Cuba, report claims",
       "title_source": "earliest_pick",
-      "title_url": "https://www.bangkokpost.com/world/3375186/eisenkot-says-israel-wont-leave-gaza-for-foreseeable-future",
-      "category": "중동",
-      "primary_source": "Bangkok Post",
-      "excerpt": "GAZA CITY (PALESTINIAN TERRITORIES) - A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces would rema",
-      "excerpt_en": "GAZA CITY (PALESTINIAN TERRITORIES) - A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces would rema",
-      "excerpt_source": "Bangkok Post",
-      "excerpt_url": "https://www.bangkokpost.com/world/3375329/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+      "title_url": "https://www.independent.co.uk/news/world/americas/cuba-us-military-trump-operation-planning-b3105491.html",
+      "category": "미국",
+      "primary_source": "The Independent",
+      "excerpt": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
+      "excerpt_en": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
+      "excerpt_source": "CBS News",
+      "excerpt_url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
       "translation_status": "failed",
       "score": 71,
       "score_breakdown": {
         "article_score": 18,
-        "diversity_score": 10,
+        "diversity_score": 15,
         "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
+        "breaking_score": 4,
+        "time_score": 1,
         "raw75": 53
       },
       "area_value": 3,
       "article_count": 3,
       "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Bangkok Post",
-        "France24"
-      ],
-      "first_published_at": "2026-12-18T21:45:00+09:00",
-      "latest_published_at": "2026-12-19T14:15:42+09:00",
-      "articles": [
-        {
-          "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future",
-          "published_at": "14:15"
-        },
-        {
-          "title": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3375329/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
-          "published_at": "13:45"
-        },
-        {
-          "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3375186/eisenkot-says-israel-wont-leave-gaza-for-foreseeable-future",
-          "published_at": "21:45"
-        }
-      ]
-    },
-    {
-      "id": "world-8",
-      "title": "India watchdog proposes social media curbs, not ban, for children",
-      "title_en": "India watchdog proposes social media curbs, not ban, for children",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/business/india-watchdog-social-media-curbs-children-6726906",
-      "category": "아시아",
-      "primary_source": "Channel News Asia",
-      "excerpt": "The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.",
-      "excerpt_en": "The proposed guidelines could force social media platforms to redesign how children access their products in India. DW has more.",
-      "excerpt_source": "DW",
-      "excerpt_url": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-xml-mrss",
-      "translation_status": "failed",
-      "score": 68,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 51
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
       "source_count": 3,
       "sources": [
-        "Channel News Asia",
-        "DW",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-19T07:17:00+09:00",
-      "latest_published_at": "2026-12-19T08:44:00+09:00",
-      "articles": [
-        {
-          "title": "India news: Watchdog proposes social media curbs for children",
-          "source_name": "DW",
-          "url": "https://www.dw.com/en/india-news-watchdog-proposes-social-media-curbs-for-children/live-80265506?maca=en-rss-en-all-1573-xml-mrss",
-          "published_at": "08:44"
-        },
-        {
-          "title": "India watchdog proposes social media curbs, not ban, for children",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
-          "published_at": "08:27"
-        },
-        {
-          "title": "India watchdog proposes social media curbs, not ban, for children",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/business/india-watchdog-social-media-curbs-children-6726906",
-          "published_at": "07:17"
-        }
-      ]
-    },
-    {
-      "id": "world-51",
-      "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
-      "title_en": "UN Security Council backs phased UNIFIL exit from Lebanon",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/un-security-council-backs-phased-unifil-exit-from-lebanon-101797620200741.html",
-      "category": "중동",
-      "primary_source": "Hindustan Times",
-      "excerpt": "The UN Security Council adopted a resolution setting out how UNIFIL peacekeepers will withdraw from Lebanon during 2027 after nearly five decades, with the 15-member body voting on ​Friday in ‌favor o",
-      "excerpt_en": "The UN Security Council adopted a resolution setting out how UNIFIL peacekeepers will withdraw from Lebanon during 2027 after nearly five decades, with the 15-member body voting on ​Friday in ‌favor o",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon",
-      "translation_status": "failed",
-      "score": 68,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 51
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "France24",
+        "CBS News",
         "Hindustan Times",
-        "Reuters"
+        "The Independent"
       ],
-      "first_published_at": "2026-12-18T18:56:40+09:00",
-      "latest_published_at": "2026-12-19T10:54:23+09:00",
+      "first_published_at": "2026-12-18T21:54:15+09:00",
+      "latest_published_at": "2026-12-19T03:32:00+09:00",
       "articles": [
         {
-          "title": "United Nations Security Council backs phased UNIFIL exit from Lebanon",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon",
-          "published_at": "10:54"
+          "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
+          "published_at": "03:32"
         },
         {
-          "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOGhDZnQ5SnRfSEVWRVA4ekhtXy1RWmNpMGxSbGt1aWp5dzZ6NFBsSWJUX05pWTNMZEY3NjFKQXlWTkVSVVMtXzhMcUlsY2pBMFp2SGt3WE9NRzRCc0dQQTZzOEE5M2c1VzZVMzJQMTBfQU12al9pYV81eHVXRTlvZUFEaWt2Qm91c3hQamlIa0hWX1MyZjYzdkpTNXVGU282NDc0NGlCcU5xdw?oc=5",
-          "published_at": "19:37"
-        },
-        {
-          "title": "UN Security Council backs phased UNIFIL exit from Lebanon",
+          "title": "Trump predicts ‘very dramatic’ events in Cuba as US sends Marines to Guantanamo Bay",
           "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/un-security-council-backs-phased-unifil-exit-from-lebanon-101797620200741.html",
-          "published_at": "18:56"
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-predicts-very-dramatic-events-in-cuba-amid-reports-of-a-possible-us-operation-101797644478826.html",
+          "published_at": "01:59"
+        },
+        {
+          "title": "US begins high-level military planning for possible operation in Cuba, report claims",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/cuba-us-military-trump-operation-planning-b3105491.html",
+          "published_at": "21:54"
         }
       ]
     },
     {
-      "id": "world-69",
-      "title": "Marco Rubio clears path for deportation of Somali refugees without US permanent residency",
-      "title_en": "Marco Rubio clears path for deportation of Somali refugees without US permanent residency",
+      "id": "world-7",
+      "title": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
+      "title_en": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/marco-rubio-clears-path-for-deportation-of-somali-refugees-without-us-permanent-residency-101797643352322.html",
-      "category": "미국",
-      "primary_source": "Hindustan Times",
-      "excerpt": "A new State Department decision could expose about 4,400 Somali refugees without green cards to removal proceedings.",
-      "excerpt_en": "A new State Department decision could expose about 4,400 Somali refugees without green cards to removal proceedings.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/marco-rubio-clears-path-for-deportation-of-somali-refugees-without-us-permanent-residency-101797643352322.html",
+      "title_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObG9NMmVPN3llTkg2NWNGWVFmWkRRYnR0M2U1UHpkcHpSbkJnZGlBdldNNlNYRXR2ZkhQdllCS1pxb254NG9HMFZWdTNsM245UXdsd3Q2XzRxRVdqZmVoVWRWUWJXUlVWelNHU2pVdHJ0TktRQ0tQazhmUDVWRDRUMEZLOWZrMFByd3llTzVqblh5Q3FKYUM1UDlsUmtjTWZwYzF2bEJRbjY?oc=5",
+      "category": "유럽",
+      "primary_source": "AP News",
+      "excerpt": "The death toll from a migrant shipwreck off Italy’s Lampedusa island has risen to 19, including nine children, after rescuers recovered four more bodies Saturday, the Italian coast guard said",
+      "excerpt_en": "The death toll from a migrant shipwreck off Italy’s Lampedusa island has risen to 19, including nine children, after rescuers recovered four more bodies Saturday, the Italian coast guard said",
+      "excerpt_source": "ABC News",
+      "excerpt_url": "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522",
       "translation_status": "failed",
-      "score": 68,
+      "score": 69,
       "score_breakdown": {
         "article_score": 18,
         "diversity_score": 15,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 51
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "BBC",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2026-12-19T01:27:18+09:00",
-      "latest_published_at": "2026-12-19T08:27:11+09:00",
-      "articles": [
-        {
-          "title": "Somali refugees in the US face deportation under new plans",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-          "published_at": "08:27"
-        },
-        {
-          "title": "US says thousands of Somali refugees could be deported",
-          "source_name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-          "published_at": "07:27"
-        },
-        {
-          "title": "Marco Rubio clears path for deportation of Somali refugees without US permanent residency",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/marco-rubio-clears-path-for-deportation-of-somali-refugees-without-us-permanent-residency-101797643352322.html",
-          "published_at": "01:27"
-        }
-      ]
-    },
-    {
-      "id": "world-182",
-      "title": "Magnitude 7.2 quake shakes Japan",
-      "title_en": "Magnitude 7.2 quake shakes Japan",
-      "title_source": "earliest_pick",
-      "title_url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
-      "category": "아시아",
-      "primary_source": "ABC News",
-      "excerpt": "A powerful offshore quake registering a magnitude of 7.4 struck near Japan’s northern main island of Hokkaido on Friday, but there was no danger of a tsunami, the country’s meteorological agency said.",
-      "excerpt_en": "A powerful offshore quake registering a magnitude of 7.4 struck near Japan’s northern main island of Hokkaido on Friday, but there was no danger of a tsunami, the country’s meteorological agency said.",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido",
-      "translation_status": "failed",
-      "score": 68,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 51
+        "time_score": 3,
+        "raw75": 52
       },
       "area_value": 3,
       "article_count": 3,
@@ -909,53 +732,255 @@
       "source_count": 3,
       "sources": [
         "ABC News",
-        "Hindustan Times",
-        "SCMP"
+        "AP News",
+        "Channel News Asia"
       ],
-      "first_published_at": "2026-12-18T19:19:12+09:00",
-      "latest_published_at": "2026-12-19T05:05:59+09:00",
+      "first_published_at": "2026-12-19T13:25:00+09:00",
+      "latest_published_at": "2026-12-19T16:20:36+09:00",
       "articles": [
         {
-          "title": "Japan issues 'megaquake' advisory in several parts of country after 7.4 earthquake off Hokkaido",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/japan-issues-megaquake-advisory-in-several-parts-of-country-after-7-4-earthquake-off-hokkaido-101797655376690.html",
-          "published_at": "05:05"
-        },
-        {
-          "title": "Japan issues week-long ‘megaquake’ advisory after earthquake off Hokkaido",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/asia/east-asia/article/3378690/japan-issues-week-long-megaquake-advisory-after-earthquake-hokkaido",
-          "published_at": "03:20"
-        },
-        {
-          "title": "Magnitude 7.2 quake shakes Japan",
+          "title": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
           "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
-          "published_at": "19:19"
+          "url": "https://abcnews.com/International/wireStory/death-toll-migrant-shipwreck-off-italy-rises-19-139058522",
+          "published_at": "16:20"
+        },
+        {
+          "title": "Death toll in Lampedusa shipwreck rises to 19",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/italy-lampedusa-shipwreck-migrants-death-toll-19-6727236",
+          "published_at": "14:59"
+        },
+        {
+          "title": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObG9NMmVPN3llTkg2NWNGWVFmWkRRYnR0M2U1UHpkcHpSbkJnZGlBdldNNlNYRXR2ZkhQdllCS1pxb254NG9HMFZWdTNsM245UXdsd3Q2XzRxRVdqZmVoVWRWUWJXUlVWelNHU2pVdHJ0TktRQ0tQazhmUDVWRDRUMEZLOWZrMFByd3llTzVqblh5Q3FKYUM1UDlsUmtjTWZwYzF2bEJRbjY?oc=5",
+          "published_at": "13:25"
         }
       ]
     },
     {
-      "id": "world-103",
-      "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-      "title_en": "Powerful floods leave 11 dead and more missing in Ecuador",
+      "id": "world-78",
+      "title": "France deploys 70,000 police and imposes restrictions on cost of living",
+      "title_en": "France deploys 70,000 police and imposes restrictions on cost of living",
       "title_source": "earliest_pick",
-      "title_url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-      "category": "기타",
-      "primary_source": "Al Jazeera",
-      "excerpt": "At least 11 people died and 12 more were missing on Friday after intense flooding hit the western Ecuadorian towns of San Vicente and Manta, according to emergency services. Ecuador has been under a s",
-      "excerpt_en": "At least 11 people died and 12 more were missing on Friday after intense flooding hit the western Ecuadorian towns of San Vicente and Manta, according to emergency services. Ecuador has been under a s",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/americas/article/3378714/ecuador-floods-kill-11-12-missing-amid-el-nino-storms",
+      "title_url": "https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living",
+      "category": "유럽",
+      "primary_source": "France24",
+      "excerpt": "In the French capital, police dispersed small groups of protesters who gathered in several neighborhoods, including the tourist district of Montmartre.",
+      "excerpt_en": "In the French capital, police dispersed small groups of protesters who gathered in several neighborhoods, including the tourist district of Montmartre.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living-protests-101797699406352.html",
       "translation_status": "failed",
-      "score": 64,
+      "score": 69,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 52
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "ABC News",
+        "France24",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2026-12-19T16:37:54+09:00",
+      "latest_published_at": "2026-12-19T18:10:14+09:00",
+      "articles": [
+        {
+          "title": "France deploys 70,000 police, imposes restrictions ahead of cost of living protests",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120",
+          "published_at": "18:10"
+        },
+        {
+          "title": "France deploys 70,000 police and imposes restrictions on cost of living protests",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living-protests-101797699406352.html",
+          "published_at": "16:59"
+        },
+        {
+          "title": "France deploys 70,000 police and imposes restrictions on cost of living",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living",
+          "published_at": "16:37"
+        }
+      ]
+    },
+    {
+      "id": "world-133",
+      "title": "Trump warns he could withdraw US troops from South Korea if no trade, defense deal is reached",
+      "title_en": "Trump warns he could withdraw US troops from South Korea if no trade, defense deal is reached",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/trump-warns-he-could-withdraw-us-troops-from-south-korea-if-no-trade-defense-deal-is-reached-101797633052951.html",
+      "category": "아시아",
+      "primary_source": "Hindustan Times",
+      "excerpt": "US President Donald Trump pressed South Korean President Lee Jae Myung on Friday over the countries’ trade imbalance and the cost of stationing US troops in South Korea, ‌with Seoul saying the two lea",
+      "excerpt_en": "US President Donald Trump pressed South Korean President Lee Jae Myung on Friday over the countries’ trade imbalance and the cost of stationing US troops in South Korea, ‌with Seoul saying the two lea",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+      "translation_status": "failed",
+      "score": 68,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 51
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "Fox News",
+        "Hindustan Times",
+        "SCMP"
+      ],
+      "first_published_at": "2026-12-18T22:41:04+09:00",
+      "latest_published_at": "2026-12-19T05:18:42+09:00",
+      "articles": [
+        {
+          "title": "Trump ties future of US troops in South Korea to trade deficit",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/asia/east-asia/article/3378696/trump-ties-future-us-troops-south-korea-trade-deficit",
+          "published_at": "05:18"
+        },
+        {
+          "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+          "source_name": "Fox News",
+          "url": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+          "published_at": "04:56"
+        },
+        {
+          "title": "Trump warns he could withdraw US troops from South Korea if no trade, defense deal is reached",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-warns-he-could-withdraw-us-troops-from-south-korea-if-no-trade-defense-deal-is-reached-101797633052951.html",
+          "published_at": "22:41"
+        }
+      ]
+    },
+    {
+      "id": "world-13",
+      "title": "'Going too fast': Google engineer resigns publicly amid AI concerns",
+      "title_en": "'Going too fast': Google engineer resigns publicly amid AI concerns",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/researcher-neel-nanda-quits-role-at-google-deepmind-with-a-warning-against-ai-chernobyl-101797639188894.html",
+      "category": "미국",
+      "primary_source": "Hindustan Times",
+      "excerpt": "Neel Nanda resigns from Google DeepMind, urging the AI industry to slow development before advanced systems outgrow existing safeguards.",
+      "excerpt_en": "Neel Nanda resigns from Google DeepMind, urging the AI industry to slow development before advanced systems outgrow existing safeguards.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/researcher-neel-nanda-quits-role-at-google-deepmind-with-a-warning-against-ai-chernobyl-101797639188894.html",
+      "translation_status": "failed",
+      "score": 57,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
-        "breaking_score": 9,
+        "breaking_score": 4,
         "time_score": 2,
-        "raw75": 48
+        "raw75": 43
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "AP News",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2026-12-19T00:26:20+09:00",
+      "latest_published_at": "2026-12-19T07:02:00+09:00",
+      "articles": [
+        {
+          "title": "Second Google engineer resigns publicly amid AI concerns",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEV6S1R2Z2RSN2lOME56c3pYVUtNZ1o3VE5JRHYyV0JickZiYlN2a1kyOGV0ZFVNVDVnT0VRc21OY3ZieXlTd1d3dW1WUXNXLXJxazNXMXZJbkZOLXd5ajljS24yOVlyTmZKc1c5NW5WR3kzVmdnQkthTktIQVZzeHZYVHhRY1FBd3dBMHdldVNqQzhhcTRuVHowRjJvbWh6ak54cE9oY0ktOENy?oc=5",
+          "published_at": "07:02"
+        },
+        {
+          "title": "'Going too fast': Google engineer resigns publicly amid AI concerns",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/researcher-neel-nanda-quits-role-at-google-deepmind-with-a-warning-against-ai-chernobyl-101797639188894.html",
+          "published_at": "00:26"
+        }
+      ]
+    },
+    {
+      "id": "world-160",
+      "title": "19 migrants, including 9 children, dead in shipwreck off Italian island",
+      "title_en": "19 migrants, including 9 children, dead in shipwreck off Italian island",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
+      "category": "유럽",
+      "primary_source": "CBS News",
+      "excerpt": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
+      "excerpt_en": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
+      "excerpt_source": "CBS News",
+      "excerpt_url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
+      "translation_status": "failed",
+      "score": 57,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 4,
+        "time_score": 2,
+        "raw75": 43
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "CBS News",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-19T14:06:46+09:00",
+      "latest_published_at": "2026-12-19T14:44:58+09:00",
+      "articles": [
+        {
+          "title": "Nine children among 19 dead in migrant shipwreck off Italian coast as rescue mission continues",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/lampedusa-migrant-shipwreck-deaths-italy-b3105692.html",
+          "published_at": "14:44"
+        },
+        {
+          "title": "19 migrants, including 9 children, dead in shipwreck off Italian island",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
+          "published_at": "14:06"
+        }
+      ]
+    },
+    {
+      "id": "world-44",
+      "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+      "title_en": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+      "category": "중동",
+      "primary_source": "Al Jazeera",
+      "excerpt": "\"To the international community, to the United Nations, to Israel, we demand full accountability,\" Shisir Khanal said, days after the deadly strike that killed four peacekeepers.",
+      "excerpt_en": "\"To the international community, to the United Nations, to Israel, we demand full accountability,\" Shisir Khanal said, days after the deadly strike that killed four peacekeepers.",
+      "excerpt_source": "Channel News Asia",
+      "excerpt_url": "https://www.channelnewsasia.com/world/nepal-demand-accountability-peacekeeper-killing-syria-6727356",
+      "translation_status": "failed",
+      "score": 56,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 10,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 42
       },
       "area_value": 2,
       "article_count": 2,
@@ -963,403 +988,143 @@
       "source_count": 2,
       "sources": [
         "Al Jazeera",
-        "SCMP"
+        "Channel News Asia"
       ],
-      "first_published_at": "2026-12-19T10:17:20+09:00",
-      "latest_published_at": "2026-12-19T10:24:05+09:00",
+      "first_published_at": "2026-12-19T13:41:45+09:00",
+      "latest_published_at": "2026-12-19T18:15:31+09:00",
       "articles": [
         {
-          "title": "Ecuador floods kill 11, 12 missing amid El Nino storms",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3378714/ecuador-floods-kill-11-12-missing-amid-el-nino-storms",
-          "published_at": "10:24"
+          "title": "Nepal FM demands 'full accountability' for peacekeepers' killing",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/nepal-demand-accountability-peacekeeper-killing-syria-6727356",
+          "published_at": "18:15"
         },
         {
-          "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+          "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
           "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-          "published_at": "10:17"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+          "published_at": "13:41"
         }
       ]
     },
     {
-      "id": "world-219",
-      "title": "Mamdani says chef Jacky Liang ‘deserved so much better’ at funeral after fatal subway beating",
-      "title_en": "Mamdani says chef Jacky Liang ‘deserved so much better’ at funeral after fatal subway beating",
+      "id": "world-216",
+      "title": "Ground stop at Los Angeles airport declared by FAA over radar outage",
+      "title_en": "Ground stop at Los Angeles airport declared by FAA over radar outage",
       "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/jacky-liang-funeral-mamdani-family-b3105456.html",
-      "category": "아시아",
-      "primary_source": "The Independent",
-      "excerpt": "BTS condemned the \"senseless violence\" behind Jie Cai \"Jacky\" Liang's death as the GoFundMe soars past $12.8 million after his Brooklyn funeral.",
-      "excerpt_en": "BTS condemned the \"senseless violence\" behind Jie Cai \"Jacky\" Liang's death as the GoFundMe soars past $12.8 million after his Brooklyn funeral.",
-      "excerpt_source": "Fox News",
-      "excerpt_url": "https://www.foxnews.com/world/k-pop-superstars-bts-mourn-slain-nyc-chef-outrage-subway-beating-goes-global",
-      "translation_status": "failed",
-      "score": 63,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 47
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Fox News",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-18T20:30:50+09:00",
-      "latest_published_at": "2026-12-19T13:20:40+09:00",
-      "articles": [
-        {
-          "title": "K-pop superstars BTS mourn slain NYC chef as outrage over subway beating goes global",
-          "source_name": "Fox News",
-          "url": "https://www.foxnews.com/world/k-pop-superstars-bts-mourn-slain-nyc-chef-outrage-subway-beating-goes-global",
-          "published_at": "13:20"
-        },
-        {
-          "title": "Mamdani says chef Jacky Liang ‘deserved so much better’ at funeral after fatal subway beating",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/jacky-liang-funeral-mamdani-family-b3105456.html",
-          "published_at": "20:30"
-        }
-      ]
-    },
-    {
-      "id": "world-50",
-      "title": "US lawmakers demand answers from Fifa over Netflix’s $3.75 billion World Cup deal",
-      "title_en": "US lawmakers demand answers from Fifa over Netflix’s $3.75 billion World Cup deal",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/sport/football/netflix-world-cup-rights-deal-fifa-us-congress-b3105509.html",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/ground-stop-at-los-angeles-airport-declared-by-faa-over-radar-outage-101797650286138.html",
       "category": "미국",
-      "primary_source": "The Independent",
-      "excerpt": "US lawmakers press FIFA for details on Netflix World Cup deal Reuters",
-      "excerpt_en": "US lawmakers press FIFA for details on Netflix World Cup deal Reuters",
-      "excerpt_source": "Reuters",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczZ1YkRvRFR2R2pvRHFNWTZmQTU3Y1hXWmJiVmJsZ2JYS0ZISE5sWTc0VzVnakRxTi0yaXVNTkt6c1J6ajVqX24tSzhxOWhwWThZOVRJRy1Ka3Y3cEhqS2FoSGtLQWF0S1hXZlpyVGdBVGs2LW5SM3NfNG5mUVRXUERHck9zMXNWZ01uYy12T2JlcEdjVVpMcDd3Y3V6dHhCbi04cWl3SWdpT21peUlwTHFOZw?oc=5",
-      "translation_status": "failed",
-      "score": 56,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 4,
-        "time_score": 1,
-        "raw75": 42
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Reuters",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-18T20:15:37+09:00",
-      "latest_published_at": "2026-12-18T22:15:33+09:00",
-      "articles": [
-        {
-          "title": "US lawmakers press FIFA for details on Netflix World Cup deal",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczZ1YkRvRFR2R2pvRHFNWTZmQTU3Y1hXWmJiVmJsZ2JYS0ZISE5sWTc0VzVnakRxTi0yaXVNTkt6c1J6ajVqX24tSzhxOWhwWThZOVRJRy1Ka3Y3cEhqS2FoSGtLQWF0S1hXZlpyVGdBVGs2LW5SM3NfNG5mUVRXUERHck9zMXNWZ01uYy12T2JlcEdjVVpMcDd3Y3V6dHhCbi04cWl3SWdpT21peUlwTHFOZw?oc=5",
-          "published_at": "22:15"
-        },
-        {
-          "title": "US lawmakers demand answers from Fifa over Netflix’s $3.75 billion World Cup deal",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/sport/football/netflix-world-cup-rights-deal-fifa-us-congress-b3105509.html",
-          "published_at": "20:15"
-        }
-      ]
-    },
-    {
-      "id": "world-125",
-      "title": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
-      "title_en": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/world/hamas-eisenkot-gaza-israel-ceasefire-blatant-disregard-6727071",
-      "category": "중동",
-      "primary_source": "Channel News Asia",
-      "excerpt": "A senior Hamas official said Saturday that Israel had violated its commitments under the ceasefire, after Prime Minister Gadi Eisenkot ruled out a withdrawal from the Gaza Strip \"in the foreseeable fu",
-      "excerpt_en": "A senior Hamas official said Saturday that Israel had violated its commitments under the ceasefire, after Prime Minister Gadi Eisenkot ruled out a withdrawal from the Gaza Strip \"in the foreseeable fu",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
-      "translation_status": "failed",
-      "score": 56,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 10,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 42
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Channel News Asia",
-        "France24"
-      ],
-      "first_published_at": "2026-12-19T12:16:00+09:00",
-      "latest_published_at": "2026-12-19T13:03:35+09:00",
-      "articles": [
-        {
-          "title": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
-          "published_at": "13:03"
-        },
-        {
-          "title": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/hamas-eisenkot-gaza-israel-ceasefire-blatant-disregard-6727071",
-          "published_at": "12:16"
-        }
-      ]
-    },
-    {
-      "id": "world-0",
-      "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-      "title_en": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-      "category": "중동",
-      "primary_source": "Reuters",
-      "excerpt": "Incoming Senate Foreign Relations Committee chair Chris Coons plans a hearing on the origins of the Iran war, including why allies were not consulted.",
-      "excerpt_en": "Incoming Senate Foreign Relations Committee chair Chris Coons plans a hearing on the origins of the Iran war, including why allies were not consulted.",
+      "primary_source": "Hindustan Times",
+      "excerpt": "A preliminary magnitude-3.6 earthquake struck near Simi Valley around 2:30 a.m. Saturday, with shaking reported across several communities in Los Angeles.",
+      "excerpt_en": "A preliminary magnitude-3.6 earthquake struck near Simi Valley around 2:30 a.m. Saturday, with shaking reported across several communities in Los Angeles.",
       "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/us-senate-will-probe-into-trumps-decision-to-enter-iran-war-says-senior-lawmaker-101797685373318.html",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/36-magnitude-earthquake-strikes-near-simi-valley-in-southern-california-tremors-felt-across-parts-of-los-angeles-101797677746178.html",
       "translation_status": "failed",
       "score": 55,
       "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
+        "article_score": 22,
+        "diversity_score": 4,
+        "major_score": 5,
+        "breaking_score": 7,
         "time_score": 3,
         "raw75": 41
       },
-      "area_value": 2,
-      "article_count": 2,
+      "area_value": 4,
+      "article_count": 4,
       "syndicated_count": 0,
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        "Hindustan Times",
-        "Reuters"
+        "Hindustan Times"
       ],
-      "first_published_at": "2026-12-19T11:57:14+09:00",
-      "latest_published_at": "2026-12-19T13:07:08+09:00",
+      "first_published_at": "2026-12-19T03:25:40+09:00",
+      "latest_published_at": "2026-12-19T16:33:37+09:00",
       "articles": [
         {
-          "title": "US Senate will probe into Trump's decision to enter Iran war, says senior lawmaker",
+          "title": "Uber driver, 66, allegedly beaten with metal flashlight by passengers in Los Angeles; suspect held and GoFundMe launched",
           "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-senate-will-probe-into-trumps-decision-to-enter-iran-war-says-senior-lawmaker-101797685373318.html",
-          "published_at": "13:07"
+          "url": "https://www.hindustantimes.com/world-news/us-news/uber-driver-66-allegedly-beaten-with-metal-flashlight-by-passengers-in-los-angeles-suspect-held-and-gofundme-launched-101797696895251.html",
+          "published_at": "16:33"
         },
         {
-          "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
-          "published_at": "11:57"
-        }
-      ]
-    },
-    {
-      "id": "world-4",
-      "title": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations",
-      "title_en": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5",
-      "category": "기타",
-      "primary_source": "Reuters",
-      "excerpt": "Cambridge chancellor Chris Smith has stepped back from some official duties following allegations of serious misconduct, which he denies.",
-      "excerpt_en": "Cambridge chancellor Chris Smith has stepped back from some official duties following allegations of serious misconduct, which he denies.",
-      "excerpt_source": "ABC News Australia",
-      "excerpt_url": "https://www.abc.net.au/news/2026-12-19/cambridge-chancellor-contests-allegations/107520492",
-      "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "ABC News Australia",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-19T08:52:44+09:00",
-      "latest_published_at": "2026-12-19T11:55:17+09:00",
-      "articles": [
-        {
-          "title": "Cambridge chancellor denies misconduct allegations over kiss with student",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-19/cambridge-chancellor-contests-allegations/107520492",
-          "published_at": "11:55"
+          "title": "US Homeland Security condemns noose image targeting ICE agents in Los Angeles, vows to 'hunt down those responsible'",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/us-homeland-security-condemns-noose-image-targeting-ice-agents-in-los-angeles-vows-to-hunt-down-those-responsible-101797687216849.html",
+          "published_at": "13:47"
         },
         {
-          "title": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5",
-          "published_at": "08:52"
-        }
-      ]
-    },
-    {
-      "id": "world-172",
-      "title": "Hopes fade for survivors of India coal mine blast with 42 dead",
-      "title_en": "Hopes fade for survivors of India coal mine blast with 42 dead",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/asia/india-west-bengal-coal-mine-blast-6726721",
-      "category": "아시아",
-      "primary_source": "Channel News Asia",
-      "excerpt": "Hopes of finding survivors at a coal mine in eastern India were fading on Saturday, as waterlogging, toxic gases and damaged infrastructure hampered rescue efforts nearly a week after an explosion tha",
-      "excerpt_en": "Hopes of finding survivors at a coal mine in eastern India were fading on Saturday, as waterlogging, toxic gases and damaged infrastructure hampered rescue efforts nearly a week after an explosion tha",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/asia/south-asia/article/3378700/hopes-fade-missing-indian-miners-after-blast-kills-42",
-      "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 10,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 41
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Channel News Asia",
-        "SCMP"
-      ],
-      "first_published_at": "2026-12-19T04:40:35+09:00",
-      "latest_published_at": "2026-12-19T07:27:06+09:00",
-      "articles": [
-        {
-          "title": "Hopes fade for missing Indian miners after blast kills 42",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3378700/hopes-fade-missing-indian-miners-after-blast-kills-42",
-          "published_at": "07:27"
+          "title": "3.6 magnitude earthquake strikes near Simi Valley in Southern California, tremors felt across parts of Los Angeles",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/36-magnitude-earthquake-strikes-near-simi-valley-in-southern-california-tremors-felt-across-parts-of-los-angeles-101797677746178.html",
+          "published_at": "11:03"
         },
-        {
-          "title": "Hopes fade for survivors of India coal mine blast with 42 dead",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/asia/india-west-bengal-coal-mine-blast-6726721",
-          "published_at": "04:40"
-        }
-      ]
-    },
-    {
-      "id": "world-11",
-      "title": "FAA imposes ground stop at Los Angeles airport over radar outage",
-      "title_en": "FAA imposes ground stop at Los Angeles airport over radar outage",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
-      "category": "미국",
-      "primary_source": "Reuters",
-      "excerpt": "The US Federal Aviation Administration issued a ground stop for Los Angeles airport due to a partial radar outage.",
-      "excerpt_en": "The US Federal Aviation Administration issued a ground stop for Los Angeles airport due to a partial radar outage.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/ground-stop-at-los-angeles-airport-declared-by-faa-over-radar-outage-101797650286138.html",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-19T02:34:43+09:00",
-      "latest_published_at": "2026-12-19T03:25:40+09:00",
-      "articles": [
         {
           "title": "Ground stop at Los Angeles airport declared by FAA over radar outage",
           "source_name": "Hindustan Times",
           "url": "https://www.hindustantimes.com/world-news/us-news/ground-stop-at-los-angeles-airport-declared-by-faa-over-radar-outage-101797650286138.html",
           "published_at": "03:25"
-        },
-        {
-          "title": "FAA imposes ground stop at Los Angeles airport over radar outage",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
-          "published_at": "02:34"
         }
       ]
     },
     {
-      "id": "world-23",
-      "title": "Trump presses South Korea on trade gap, troop costs at summit",
-      "title_en": "Trump presses South Korea on trade gap, troop costs at summit",
+      "id": "world-217",
+      "title": "Rep. Thomas Massie claims Trump vetoed Epstein files bill to protect Melania: ‘There’s something really embarrassing'",
+      "title_en": "Rep. Thomas Massie claims Trump vetoed Epstein files bill to protect Melania: ‘There’s something really embarrassing'",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
-      "category": "아시아",
-      "primary_source": "Reuters",
-      "excerpt": "Seoul said that US President Donald Trump and South Korean President Lee Jae-myung have agreed to continue consultations.",
-      "excerpt_en": "Seoul said that US President Donald Trump and South Korean President Lee Jae-myung have agreed to continue consultations.",
-      "excerpt_source": "Channel News Asia",
-      "excerpt_url": "https://www.channelnewsasia.com/world/donald-trump-lee-jae-myung-south-korea-trade-surpls-defence-spending-6726846",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/rep-thomas-massie-claims-donald-trump-vetoed-jeffrey-epstein-files-bill-to-protect-melania-there-s-something-really-embarrassing-watch-video-101797660843793.html",
+      "category": "미국",
+      "primary_source": "Hindustan Times",
+      "excerpt": "Oklahoma has become the first state to sue the federal government under new transparency legislation, seeking thousands of withheld Epstein-related records.",
+      "excerpt_en": "Oklahoma has become the first state to sue the federal government under new transparency legislation, seeking thousands of withheld Epstein-related records.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/oklahoma-becomes-first-state-to-sue-trumps-doj-over-withheld-epstein-files-101797675790636.html",
       "translation_status": "failed",
-      "score": 53,
+      "score": 55,
       "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
+        "article_score": 22,
+        "diversity_score": 4,
+        "major_score": 5,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 41
       },
-      "area_value": 2,
-      "article_count": 2,
+      "area_value": 4,
+      "article_count": 4,
       "syndicated_count": 0,
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        "Channel News Asia",
-        "Reuters"
+        "Hindustan Times"
       ],
-      "first_published_at": "2026-12-19T05:28:19+09:00",
-      "latest_published_at": "2026-12-19T05:33:55+09:00",
+      "first_published_at": "2026-12-19T06:58:43+09:00",
+      "latest_published_at": "2026-12-19T16:24:59+09:00",
       "articles": [
         {
-          "title": "Trump presses South Korea on trade gap, troop costs at summit",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/donald-trump-lee-jae-myung-south-korea-trade-surpls-defence-spending-6726846",
-          "published_at": "05:33"
+          "title": "Trump aide Natalie Harp made last-ditch effort to uphold his Epstein bill veto. But it failed",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/trump-aide-natalie-harp-made-last-ditch-effort-to-uphold-his-epstein-bill-veto-but-it-failed-101797692682170.html",
+          "published_at": "16:24"
         },
         {
-          "title": "Trump presses South Korea on trade gap, troop costs at summit",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
-          "published_at": "05:28"
+          "title": "Marjorie Taylor Greene calls Trump ‘mob boss’ after veto of Epstein transparency bill: ‘He hates the victims’",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/marjorie-taylor-greene-calls-trump-mob-boss-after-veto-of-epstein-transparency-bill-he-hates-the-victims-101797688768714.html",
+          "published_at": "14:23"
+        },
+        {
+          "title": "Oklahoma becomes first state to sue Trump administration over withheld Epstein files",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/oklahoma-becomes-first-state-to-sue-trumps-doj-over-withheld-epstein-files-101797675790636.html",
+          "published_at": "10:45"
+        },
+        {
+          "title": "Rep. Thomas Massie claims Trump vetoed Epstein files bill to protect Melania: ‘There’s something really embarrassing'",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/rep-thomas-massie-claims-donald-trump-vetoed-jeffrey-epstein-files-bill-to-protect-melania-there-s-something-really-embarrassing-watch-video-101797660843793.html",
+          "published_at": "06:58"
         }
       ]
     },
     {
-      "id": "world-58",
+      "id": "world-9",
       "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
       "title_en": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
       "title_source": "earliest_pick",
@@ -1388,7 +1153,7 @@
         "ABC News",
         "AP News"
       ],
-      "first_published_at": "2026-12-19T07:23:50+09:00",
+      "first_published_at": "2026-12-19T09:50:00+09:00",
       "latest_published_at": "2026-12-19T09:50:15+09:00",
       "articles": [
         {
@@ -1401,22 +1166,22 @@
           "title": "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
           "source_name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON25IaU9GYjJWVFV4WmtJZGs0TDUySW1yZ2lvMVpQWkNVNWg3Q2JXTnNnOFRyQU53S3hfU2JSR2VDeGpldFI1TWFSbXVFYVZnQTJGREx1NWRFdjRPbXg1OGVlemNUUFUwcFRHQ3EzRWxzSU1iQ0tsdlRYWU53RGJ2T21vaUlzalJZbDlDRFYzYVZMZ3NxcWw1MU5SVHJCMUE3c1Z5NU9lUlNadlBzUVJQSzFB?oc=5",
-          "published_at": "07:23"
+          "published_at": "09:50"
         }
       ]
     },
     {
-      "id": "world-59",
-      "title": "Whitecaps defeat Revolution to capture first MLS Cup title",
-      "title_en": "Whitecaps defeat Revolution to capture first MLS Cup title",
+      "id": "world-75",
+      "title": "Trump calls Taiwan-made chips 'made in China'",
+      "title_en": "Trump calls Taiwan-made chips 'made in China'",
       "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/sport/whitecaps-defeat-revolution-capture-first-mls-cup-title-6726796",
-      "category": "기타",
-      "primary_source": "Channel News Asia",
-      "excerpt": "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup AP News",
-      "excerpt_en": "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup AP News",
-      "excerpt_source": "AP News",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0ZKYThWaVl4WEQyQWJWRDNjZmh5eEc1dkhmTWFiLUpTNXJmOWdOc2k5RW84cEFJTUgxaHJMLWRpZi1RY21BSWV1TlFsMUdjbVVYZ0lBSTF2NHVMQ0R6UUVUa3ZqbUVnTWJpZV9oMi1kZ01EMlV2QTlZX2k1WXBJUUlaZHB1TU9mLS01Y2kyMA?oc=5",
+      "title_url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-xml-mrss",
+      "category": "아시아",
+      "primary_source": "DW",
+      "excerpt": "In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as \"made in China.\"",
+      "excerpt_en": "In a surprising departure from the long-standing US position of supporting Taiwan, President Donald Trump referred to Taiwan-made chips as \"made in China.\"",
+      "excerpt_source": "DW",
+      "excerpt_url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-xml-mrss",
       "translation_status": "failed",
       "score": 53,
       "score_breakdown": {
@@ -1432,28 +1197,28 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "AP News",
-        "Channel News Asia"
+        "DW",
+        "Hindustan Times"
       ],
-      "first_published_at": "2026-12-19T04:41:22+09:00",
-      "latest_published_at": "2026-12-19T05:54:00+09:00",
+      "first_published_at": "2026-12-19T00:08:00+09:00",
+      "latest_published_at": "2026-12-19T14:49:22+09:00",
       "articles": [
         {
-          "title": "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0ZKYThWaVl4WEQyQWJWRDNjZmh5eEc1dkhmTWFiLUpTNXJmOWdOc2k5RW84cEFJTUgxaHJMLWRpZi1RY21BSWV1TlFsMUdjbVVYZ0lBSTF2NHVMQ0R6UUVUa3ZqbUVnTWJpZV9oMi1kZ01EMlV2QTlZX2k1WXBJUUlaZHB1TU9mLS01Y2kyMA?oc=5",
-          "published_at": "05:54"
+          "title": "'Taiwan is Taiwan': Taipei hits back at Trump over ‘chips are made in China’ remark",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/taiwan-is-taiwan-taipei-hits-back-at-trump-over-chips-are-made-in-china-remark-101797691414033.html",
+          "published_at": "14:49"
         },
         {
-          "title": "Whitecaps defeat Revolution to capture first MLS Cup title",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/sport/whitecaps-defeat-revolution-capture-first-mls-cup-title-6726796",
-          "published_at": "04:41"
+          "title": "Trump calls Taiwan-made chips 'made in China'",
+          "source_name": "DW",
+          "url": "https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "00:08"
         }
       ]
     },
     {
-      "id": "world-133",
+      "id": "world-93",
       "title": "France deploys 70,000 police to prevent repeat of October riots",
       "title_en": "France deploys 70,000 police to prevent repeat of October riots",
       "title_source": "earliest_pick",
@@ -1500,213 +1265,25 @@
       ]
     },
     {
-      "id": "world-212",
-      "title": "US begins high-level military planning for possible operation in Cuba, report claims",
-      "title_en": "US begins high-level military planning for possible operation in Cuba, report claims",
+      "id": "world-179",
+      "title": "Ukrainian authorities charge man over car bombing that killed four people",
+      "title_en": "Ukrainian authorities charge man over car bombing that killed four people",
       "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/cuba-us-military-trump-operation-planning-b3105491.html",
-      "category": "미국",
-      "primary_source": "The Independent",
-      "excerpt": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
-      "excerpt_en": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
-      "excerpt_source": "CBS News",
-      "excerpt_url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "CBS News",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-18T21:54:15+09:00",
-      "latest_published_at": "2026-12-19T03:32:00+09:00",
-      "articles": [
-        {
-          "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
-          "published_at": "03:32"
-        },
-        {
-          "title": "US begins high-level military planning for possible operation in Cuba, report claims",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/cuba-us-military-trump-operation-planning-b3105491.html",
-          "published_at": "21:54"
-        }
-      ]
-    },
-    {
-      "id": "world-34",
-      "title": "Spanish judge drops Betancourt investigation for now over missing US testimony",
-      "title_en": "Spanish judge drops Betancourt investigation for now over missing US testimony",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/spanish-judge-drops-betancourt-investigation-for-now-over-missing-us-testimony-101797620630282.html",
+      "title_url": "https://www.abc.net.au/news/2026-12-20/ukraine-strike-russian-oil-refinery/107520618",
       "category": "유럽",
-      "primary_source": "Hindustan Times",
-      "excerpt": "SPAIN-VENEZUELA/MONEY LAUNDERING (PIX):Spanish judge drops Betancourt investigation for now over missing US testimony",
-      "excerpt_en": "SPAIN-VENEZUELA/MONEY LAUNDERING (PIX):Spanish judge drops Betancourt investigation for now over missing US testimony",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/spanish-judge-drops-betancourt-investigation-for-now-over-missing-us-testimony-101797620630282.html",
+      "primary_source": "ABC News Australia",
+      "excerpt": "Ukrainian authorities have charged a 66-year-old man suspected of planting a car bomb that killed four people, including a decorated Ukrainian commander.",
+      "excerpt_en": "Ukrainian authorities have charged a 66-year-old man suspected of planting a car bomb that killed four people, including a decorated Ukrainian commander.",
+      "excerpt_source": "ABC News Australia",
+      "excerpt_url": "https://www.abc.net.au/news/2026-12-20/ukraine-strike-russian-oil-refinery/107520618",
       "translation_status": "failed",
       "score": 52,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-18T19:03:49+09:00",
-      "latest_published_at": "2026-12-18T19:04:34+09:00",
-      "articles": [
-        {
-          "title": "Spanish judge drops Betancourt investigation for now over missing US testimony",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGNFMUs1MF9abDZwSVZXaWxpd2FLVHJmOGczZDFnb2pESW9hMjBYQmRrOUcyckFXRFhuWW5OOWVlVld3V05Mdjhtak1lQThiUkx5akxwaTkyNWRCT0dOZmRzV3owVTdUQ25BY09GNWJKd1lFNm5hRTlfdWpIX0N5TGwzRlJjMUh5eXpLaEt1b0ljanF0WTc3Qi1wMEMzRGRZQWlLbWhuQll4SXROUzJPclE1d1U1amRpLTlYT2NNTWFKUFI0c0E?oc=5",
-          "published_at": "19:04"
-        },
-        {
-          "title": "Spanish judge drops Betancourt investigation for now over missing US testimony",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/spanish-judge-drops-betancourt-investigation-for-now-over-missing-us-testimony-101797620630282.html",
-          "published_at": "19:03"
-        }
-      ]
-    },
-    {
-      "id": "world-37",
-      "title": "Skipper missing after drones hit merchant ships in Black Sea",
-      "title_en": "Skipper missing after drones hit merchant ships in Black Sea",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/skipper-missing-after-drones-hit-merchant-ships-in-black-sea-101797624828756.html",
-      "category": "기타",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Three Black Sea ships struck by drones, Romania says Reuters",
-      "excerpt_en": "Three Black Sea ships struck by drones, Romania says Reuters",
-      "excerpt_source": "Reuters",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-18T20:13:48+09:00",
-      "latest_published_at": "2026-12-18T20:28:26+09:00",
-      "articles": [
-        {
-          "title": "Three Black Sea ships struck by drones, Romania says",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5",
-          "published_at": "20:28"
-        },
-        {
-          "title": "Skipper missing after drones hit merchant ships in Black Sea",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/skipper-missing-after-drones-hit-merchant-ships-in-black-sea-101797624828756.html",
-          "published_at": "20:13"
-        }
-      ]
-    },
-    {
-      "id": "world-79",
-      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "title_en": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "category": "중동",
-      "primary_source": "BBC",
-      "excerpt": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "excerpt_en": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-      "excerpt_source": "BBC",
-      "excerpt_url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "BBC",
-        "Bangkok Post"
-      ],
-      "first_published_at": "2026-12-18T19:57:35+09:00",
-      "latest_published_at": "2026-12-18T20:45:00+09:00",
-      "articles": [
-        {
-          "title": "Lebanon peacekeepers to continue missions to end of 2027",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3375175/lebanon-peacekeepers-to-continue-missions-to-end-of-2027",
-          "published_at": "20:45"
-        },
-        {
-          "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-          "source_name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-          "published_at": "19:57"
-        }
-      ]
-    },
-    {
-      "id": "world-223",
-      "title": "Man deported from US to Equatorial Guinea told he'll be sent home despite risks",
-      "title_en": "Man deported from US to Equatorial Guinea told he'll be sent home despite risks",
-      "title_source": "earliest_pick",
-      "title_url": "https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797",
-      "category": "미국",
-      "primary_source": "ABC News",
-      "excerpt": "U.N. experts say that an Eritrean man, Filimon Ghirmay, faces deportation from Equatorial Guinea back to Eritrea, despite a U.S. judge's ruling against it due to persecution risks",
-      "excerpt_en": "U.N. experts say that an Eritrean man, Filimon Ghirmay, faces deportation from Equatorial Guinea back to Eritrea, despite a U.S. judge's ruling against it due to persecution risks",
-      "excerpt_source": "ABC News",
-      "excerpt_url": "https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
+        "major_score": 10,
+        "breaking_score": 4,
+        "time_score": 3,
         "raw75": 39
       },
       "area_value": 2,
@@ -1715,22 +1292,22 @@
       "source_count": 2,
       "sources": [
         "ABC News",
-        "Hindustan Times"
+        "ABC News Australia"
       ],
-      "first_published_at": "2026-12-18T18:48:58+09:00",
-      "latest_published_at": "2026-12-18T19:19:23+09:00",
+      "first_published_at": "2026-12-19T15:31:49+09:00",
+      "latest_published_at": "2026-12-19T18:41:19+09:00",
       "articles": [
         {
-          "title": "Eritrean man deported from the US to Equatorial Guinea is told he'll be sent home despite risks",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/eritrean-man-deported-from-the-us-to-equatorial-guinea-is-told-he-ll-be-sent-home-despite-risks-101797621563798.html",
-          "published_at": "19:19"
+          "title": "Suspect charged in Kyiv car bombing that killed a military commander",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/ukraine-charges-suspect-kyiv-car-bomb-killed-military-139057642",
+          "published_at": "18:41"
         },
         {
-          "title": "Man deported from US to Equatorial Guinea told he'll be sent home despite risks",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/eritrean-man-deported-us-equatorial-guinea-told-hell-139042797",
-          "published_at": "18:48"
+          "title": "Ukrainian authorities charge man over car bombing that killed four people",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-20/ukraine-strike-russian-oil-refinery/107520618",
+          "published_at": "15:31"
         }
       ]
     }
