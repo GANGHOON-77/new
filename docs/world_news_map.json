@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "batch_time": "18:00",
+  "date": "2026-12-31",
+  "batch_time": "00:00",
   "timezone": "Asia/Seoul",
   "batch_slots": [
     "00:00",
@@ -8,50 +8,58 @@
     "12:00",
     "18:00"
   ],
-  "updated_at": "2026-12-30T22:07:13.615796+09:00",
+  "updated_at": "2026-12-31T05:14:14.811187+09:00",
   "score_version": "world-0.1",
   "clustering_method": "tfidf_word1-2gram_greedy_centroid(en)",
   "translation_engine": "deep-translator(google)",
   "view_mode": "world",
   "source_count_total": 26,
-  "article_count_total": 578,
-  "cluster_count_total": 474,
+  "article_count_total": 478,
+  "cluster_count_total": 400,
   "clusters": [
     {
-      "id": "world-19",
+      "id": "world-125",
       "title": "North Korea's Kim Jong Un criticises US' attack on Cuba as ‘violation of sovereignty’ but says he has ‘positive feelings’ towards Trump",
       "title_en": "North Korea's Kim Jong Un criticises US' attack on Cuba as ‘violation of sovereignty’ but says he has ‘positive feelings’ towards Trump",
       "title_source": "earliest_pick",
       "title_url": "https://www.hindustantimes.com/world-news/us-news/north-koreas-kim-jong-un-criticises-us-attack-on-cuba-as-violation-of-sovereignty-but-says-he-has-positive-feelings-towards-trump-101798589726753.html",
       "category": "아시아",
       "primary_source": "Hindustan Times",
-      "excerpt": "SEOUL - North Korean leader Kim Jong Un condemned the US attack on Cuba, calling it the most severe violation of its sovereignty, even as he reported having \"excellent\" personal relations with Preside",
-      "excerpt_en": "SEOUL - North Korean leader Kim Jong Un condemned the US attack on Cuba, calling it the most severe violation of its sovereignty, even as he reported having \"excellent\" personal relations with Preside",
-      "excerpt_source": "Bangkok Post",
-      "excerpt_url": "https://www.bangkokpost.com/world/3379926/north-korea-condemns-us-violation-of-cuba-sovereignty",
+      "excerpt": "North Korean leader Kim Jong Un has vowed to further expand his nuclear forces and cement the country as a nuclear weapons state, citing what he described as an international order destabilized by the",
+      "excerpt_en": "North Korean leader Kim Jong Un has vowed to further expand his nuclear forces and cement the country as a nuclear weapons state, citing what he described as an international order destabilized by the",
+      "excerpt_source": "ABC News",
+      "excerpt_url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235",
       "translation_status": "failed",
-      "score": 91,
+      "score": 95,
       "score_breakdown": {
-        "article_score": 22,
+        "article_score": 25,
         "diversity_score": 20,
         "major_score": 15,
         "breaking_score": 9,
         "time_score": 2,
-        "raw75": 68
+        "raw75": 71
       },
-      "area_value": 4,
-      "article_count": 4,
+      "area_value": 7,
+      "article_count": 7,
       "syndicated_count": 0,
-      "source_count": 4,
+      "source_count": 6,
       "sources": [
+        "ABC News",
         "Bangkok Post",
+        "Fox News",
         "Hindustan Times",
-        "Reuters",
+        "New York Times",
         "The Independent"
       ],
       "first_published_at": "2026-12-30T00:31:04+09:00",
-      "latest_published_at": "2026-12-30T07:52:23+09:00",
+      "latest_published_at": "2026-12-30T16:04:25+09:00",
       "articles": [
+        {
+          "title": "Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal",
+          "source_name": "Fox News",
+          "url": "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
+          "published_at": "16:04"
+        },
         {
           "title": "Kim Jong Un blasts ‘barbaric’ US strike on Cuba as he puts nuclear missile units on combat alert for January",
           "source_name": "The Independent",
@@ -59,10 +67,22 @@
           "published_at": "07:52"
         },
         {
-          "title": "Key points from North Korean leader Kim Jong Un's year-end policy speech",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamFQQXh5dlRTNUtwR0F5ZUEwaGpWSU02VnpseGpvSzJyWUVNUmNFb3B3ci1iWmdENWRhU3dXc1pjQlZJVVVJSEg5dVdsQzM4bFczUlBaYnhjUWd4WmgzeVFXS0F0emRqbi1GcUdjbXRTdkxCTzQwZk56Z0ZOeXNGcFd4SlJyM3ZWMV9sR0lZY3MxcnNQREtmalg4WkVWNHk1YVJ6czNCNEVUbXZhaXlXMUNjeWk?oc=5",
-          "published_at": "02:47"
+          "title": "North Korean leader condemns US over Cuba, says nuclear weapons protects his country",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235",
+          "published_at": "06:43"
+        },
+        {
+          "title": "North Korea’s Kim Jong-Un condemns US over Cuba strikes, says nuclear weapons expansion protects his country",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/north-korea-kim-jong-un-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country-101798608762077.html",
+          "published_at": "05:55"
+        },
+        {
+          "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+          "source_name": "New York Times",
+          "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+          "published_at": "03:59"
         },
         {
           "title": "North Korea condemns US 'violation' of Cuba sovereignty",
@@ -79,17 +99,17 @@
       ]
     },
     {
-      "id": "world-56",
-      "title": "Google says hacker stole code of two Gemini AI models in data breach",
-      "title_en": "Google says hacker stole code of two Gemini AI models in data breach",
+      "id": "world-97",
+      "title": "Resident suspected of causing deliberate blast in fatal building collapse",
+      "title_en": "Resident suspected of causing deliberate blast in fatal building collapse",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-      "category": "미국",
-      "primary_source": "Reuters",
-      "excerpt": "Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based \"testing environment\". Conce",
-      "excerpt_en": "Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based \"testing environment\". Conce",
+      "title_url": "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576",
+      "category": "유럽",
+      "primary_source": "Sky News",
+      "excerpt": "German authorities are investigating a 56-year-old resident on suspicion of deliberately causing an explosion that flattened a four-storey apartment building in the western city of Leverkusen, killing",
+      "excerpt_en": "German authorities are investigating a 56-year-old resident on suspicion of deliberately causing an explosion that flattened a four-storey apartment building in the western city of Leverkusen, killing",
       "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
+      "excerpt_url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
       "translation_status": "failed",
       "score": 89,
       "score_breakdown": {
@@ -105,103 +125,371 @@
       "syndicated_count": 0,
       "source_count": 4,
       "sources": [
-        "AP News",
+        "ABC News",
         "France24",
-        "Hindustan Times",
-        "Reuters"
+        "Sky News",
+        "The Independent"
       ],
-      "first_published_at": "2026-12-29T22:13:28+09:00",
-      "latest_published_at": "2026-12-30T10:46:00+09:00",
+      "first_published_at": "2026-12-30T07:04:00+09:00",
+      "latest_published_at": "2026-12-30T17:56:06+09:00",
       "articles": [
         {
-          "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
-          "published_at": "10:46"
-        },
-        {
-          "title": "Hacker copied code for two Gemini AI models, Google says",
+          "title": "German police charge man with murder after fire triggers apartment collapse",
           "source_name": "France24",
-          "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
-          "published_at": "08:16"
+          "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
+          "published_at": "17:56"
         },
         {
-          "title": "FBI probing theft of Google's Gemini AI model code after cyberattack: Report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/fbi-probing-theft-of-googles-gemini-ai-model-code-after-cyberattack-report-101798595929383.html",
-          "published_at": "02:24"
+          "title": "Death toll from building collapse rises as German police seek to question suspect",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/germany-leverkusen-building-collapse-suspect-b3110188.html",
+          "published_at": "14:56"
         },
         {
-          "title": "Google says hacker stole code of two Gemini AI models in data breach",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-          "published_at": "22:13"
+          "title": "German police seek man over explosion at building collapse that killed 8",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/german-police-seek-question-hospitalized-man-explosion-building-139256419",
+          "published_at": "11:49"
+        },
+        {
+          "title": "Resident suspected of causing deliberate blast in fatal building collapse",
+          "source_name": "Sky News",
+          "url": "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576",
+          "published_at": "07:04"
         }
       ]
     },
     {
-      "id": "world-17",
-      "title": "Santos goalkeeper Diogenes missing after speedboat accident",
-      "title_en": "Santos goalkeeper Diogenes missing after speedboat accident",
+      "id": "world-108",
+      "title": "Russia, Ukraine start swap of prisoners after exchanging deadly strikes ahead of 48-hour truce",
+      "title_en": "Russia, Ukraine start swap of prisoners after exchanging deadly strikes ahead of 48-hour truce",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1ZqS3BHSHNtTy1LSFVZVVllTVRwdV9Mbm5oQ0VPOVF2QmhyZTB5SVpzbHlOOWlfTS1VdXVFeWpQMXdITXU0aExDOVVKYlR6eVp5dTNzdG5qSVNwZHV1Ykl3eS1IdjFvT1hWdzN5cXI3eVFjc3FVTnZ5VlpFU255U2IyLTNNbHhjVDhYdGEtYVpIR2M5SE5NcEs0UWd1ZXlNMldpUDZIYkpwZllMUUE?oc=5",
-      "category": "기타",
-      "primary_source": "Reuters",
-      "excerpt": "Santos goalkeeper Diogenes Vinicius da Silva is missing following a boating accident that killed three other people, with teammate Neymar making an emotional plea for him to be found.",
-      "excerpt_en": "Santos goalkeeper Diogenes Vinicius da Silva is missing following a boating accident that killed three other people, with teammate Neymar making an emotional plea for him to be found.",
-      "excerpt_source": "Sky News",
-      "excerpt_url": "https://news.sky.com/story/santos-goalkeeper-diogenes-vinicius-da-silva-missing-after-fatal-boating-accident-13628615",
+      "title_url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964?cmp=rss",
+      "category": "중동",
+      "primary_source": "CBC",
+      "excerpt": "Russia and Ukraine exchanged 350 prisoners of war from each side on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range bombardmen",
+      "excerpt_en": "Russia and Ukraine exchanged 350 prisoners of war from each side on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range bombardmen",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
       "translation_status": "failed",
-      "score": 85,
+      "score": 88,
       "score_breakdown": {
         "article_score": 22,
         "diversity_score": 20,
         "major_score": 15,
-        "breaking_score": 4,
-        "time_score": 3,
-        "raw75": 64
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 66
       },
       "area_value": 4,
       "article_count": 4,
       "syndicated_count": 0,
       "source_count": 4,
       "sources": [
-        "Al Jazeera",
-        "Channel News Asia",
-        "Reuters",
+        "CBC",
+        "France24",
+        "SCMP",
         "Sky News"
       ],
-      "first_published_at": "2026-12-30T02:59:35+09:00",
-      "latest_published_at": "2026-12-30T12:53:31+09:00",
+      "first_published_at": "2026-12-30T11:16:06+09:00",
+      "latest_published_at": "2026-12-30T15:53:31+09:00",
       "articles": [
         {
-          "title": "Santos goalkeeper Diogenes found dead after speedboat accident",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/sport/santos-goalkeeper-diogenes-found-dead-after-speedboat-accident-6743251",
-          "published_at": "12:53"
+          "title": "Russia and Ukraine swap 350 prisoners from each side despite mutual attacks",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3379859/russia-and-ukraine-swap-350-prisoners-each-side-despite-mutual-attacks",
+          "published_at": "15:53"
         },
         {
-          "title": "Santos goalkeeper Diogenes missing after speedboat accident in Brazil",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio?traffic_source=rss",
-          "published_at": "12:42"
+          "title": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+          "published_at": "14:12"
         },
         {
-          "title": "Goalkeeper missing after fatal boating accident",
+          "title": "Russia and Ukraine exchange prisoners ahead of New Year ceasefires",
           "source_name": "Sky News",
-          "url": "https://news.sky.com/story/santos-goalkeeper-diogenes-vinicius-da-silva-missing-after-fatal-boating-accident-13628615",
-          "published_at": "11:19"
+          "url": "https://news.sky.com/story/russia-and-ukraine-exchange-prisoners-ahead-of-new-year-ceasefires-13628635",
+          "published_at": "13:33"
         },
         {
-          "title": "Santos goalkeeper Diogenes missing after speedboat accident",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1ZqS3BHSHNtTy1LSFVZVVllTVRwdV9Mbm5oQ0VPOVF2QmhyZTB5SVpzbHlOOWlfTS1VdXVFeWpQMXdITXU0aExDOVVKYlR6eVp5dTNzdG5qSVNwZHV1Ykl3eS1IdjFvT1hWdzN5cXI3eVFjc3FVTnZ5VlpFU255U2IyLTNNbHhjVDhYdGEtYVpIR2M5SE5NcEs0UWd1ZXlNMldpUDZIYkpwZllMUUE?oc=5",
-          "published_at": "02:59"
+          "title": "Russia, Ukraine start swap of prisoners after exchanging deadly strikes ahead of 48-hour truce",
+          "source_name": "CBC",
+          "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964?cmp=rss",
+          "published_at": "11:16"
         }
       ]
     },
     {
-      "id": "world-2",
+      "id": "world-227",
+      "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+      "title_en": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+      "category": "미국",
+      "primary_source": "Fox News",
+      "excerpt": "Urgent talks between the United States and Cuba are needed following U.S. airstrikes on the island, ‌Pope Leo said during a weekly general audience at the Vatican in Rome on Wednesday, urging both sid",
+      "excerpt_en": "Urgent talks between the United States and Cuba are needed following U.S. airstrikes on the island, ‌Pope Leo said during a weekly general audience at the Vatican in Rome on Wednesday, urging both sid",
+      "excerpt_source": "CBC",
+      "excerpt_url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
+      "translation_status": "failed",
+      "score": 88,
+      "score_breakdown": {
+        "article_score": 22,
+        "diversity_score": 20,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 66
+      },
+      "area_value": 4,
+      "article_count": 4,
+      "syndicated_count": 0,
+      "source_count": 4,
+      "sources": [
+        "ABC News",
+        "CBC",
+        "Fox News",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-30T04:26:43+09:00",
+      "latest_published_at": "2026-12-30T13:30:29+09:00",
+      "articles": [
+        {
+          "title": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/pope-urges-urgent-talks-us-cuba-affirms-respect-139255588",
+          "published_at": "13:30"
+        },
+        {
+          "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
+          "source_name": "CBC",
+          "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
+          "published_at": "11:10"
+        },
+        {
+          "title": "Pope Leo XIV breaks silence on US strikes in Cuba with urgent plea",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/pope-leo-cuba-us-strikes-b3110029.html",
+          "published_at": "10:36"
+        },
+        {
+          "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+          "source_name": "Fox News",
+          "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+          "published_at": "04:26"
+        }
+      ]
+    },
+    {
+      "id": "world-41",
+      "title": "12/29: CBS Evening News",
+      "title_en": "12/29: CBS Evening News",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.cbsnews.com/video/122926-cbs-evening-news/",
+      "category": "미국",
+      "primary_source": "CBS News",
+      "excerpt": "Alina Fernández, the estranged daughter of Fidel Castro, the late Cuban revolutionary-turned-dictator, shared her message of hope with Cristian Benavides. She also warned not to underestimate the Cuba",
+      "excerpt_en": "Alina Fernández, the estranged daughter of Fidel Castro, the late Cuban revolutionary-turned-dictator, shared her message of hope with Cristian Benavides. She also warned not to underestimate the Cuba",
+      "excerpt_source": "CBS News",
+      "excerpt_url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
+      "translation_status": "failed",
+      "score": 85,
+      "score_breakdown": {
+        "article_score": 25,
+        "diversity_score": 15,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 64
+      },
+      "area_value": 6,
+      "article_count": 6,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "BBC",
+        "CBS News",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2026-12-29T23:30:00+09:00",
+      "latest_published_at": "2026-12-30T14:01:37+09:00",
+      "articles": [
+        {
+          "title": "Fidel Castro’s daughter says Cuba “needs help from the outside”",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/video/fidel-castros-daughter-says-cuba-needs-help-from-the-outside/",
+          "published_at": "14:01"
+        },
+        {
+          "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+          "published_at": "06:10"
+        },
+        {
+          "title": "Fidel Castro's exiled daughter says Cuban government needs to be ‘pushed out’",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/fidel-castros-exiled-daughter-alina-fernandez-says-cuban-government-needs-to-be-pushed-out-101798599254726.html",
+          "published_at": "03:18"
+        },
+        {
+          "title": "Fidel Castro's daughter says Cuba's government needs to be \"pushed out\"",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
+          "published_at": "00:20"
+        },
+        {
+          "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
+          "published_at": "00:17"
+        },
+        {
+          "title": "12/29: CBS Evening News",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/video/122926-cbs-evening-news/",
+          "published_at": "23:30"
+        }
+      ]
+    },
+    {
+      "id": "world-35",
+      "title": "Tributes paid after Irish adoption rights campaigner Philomena Lee dies aged 93",
+      "title_en": "Tributes paid after Irish adoption rights campaigner Philomena Lee dies aged 93",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.independent.co.uk/news/world/europe/philomena-lee-death-judi-dench-b3109946.html",
+      "category": "유럽",
+      "primary_source": "The Independent",
+      "excerpt": "Philomena Lee, an Irish mother whose search for the son she was forced to give up for adoption became the inspiration for an Oscar-nominated film, has died. She was 93. Lee died on Tuesday at her home",
+      "excerpt_en": "Philomena Lee, an Irish mother whose search for the son she was forced to give up for adoption became the inspiration for an Oscar-nominated film, has died. She was 93. Lee died on Tuesday at her home",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/world/europe/article/3379861/philomena-lee-irish-mother-whose-search-son-inspired-oscar-nominated-film-dies-93",
+      "translation_status": "failed",
+      "score": 81,
+      "score_breakdown": {
+        "article_score": 22,
+        "diversity_score": 20,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 61
+      },
+      "area_value": 5,
+      "article_count": 5,
+      "syndicated_count": 0,
+      "source_count": 4,
+      "sources": [
+        "BBC",
+        "SCMP",
+        "Sky News",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-30T08:29:35+09:00",
+      "latest_published_at": "2026-12-30T17:50:01+09:00",
+      "articles": [
+        {
+          "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+          "published_at": "17:50"
+        },
+        {
+          "title": "Philomena Lee, Irish mother whose search for son inspired Oscar-nominated film, dies at 93",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3379861/philomena-lee-irish-mother-whose-search-son-inspired-oscar-nominated-film-dies-93",
+          "published_at": "16:58"
+        },
+        {
+          "title": "Philomena Lee, Irish mother who inspired Oscar-nominated film about the search for her son, has died",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/irish-anthony-oscar-london-england-b3110201.html",
+          "published_at": "15:00"
+        },
+        {
+          "title": "Philomena Lee, whose search for son inspired Oscar-nominated film, dies",
+          "source_name": "Sky News",
+          "url": "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620",
+          "published_at": "11:45"
+        },
+        {
+          "title": "Tributes paid after Irish adoption rights campaigner Philomena Lee dies aged 93",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/philomena-lee-death-judi-dench-b3109946.html",
+          "published_at": "08:29"
+        }
+      ]
+    },
+    {
+      "id": "world-141",
+      "title": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy’s US murder retrial",
+      "title_en": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy’s US murder retrial",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.scmp.com/news/world/united-states-canada/article/3379863/judge-rejects-jury-sequestration-pink-clothing-ban-lindsay-clancys-us-murder-retrial",
+      "category": "미국",
+      "primary_source": "SCMP",
+      "excerpt": "A Massachusetts ⁠judge rejected prosecutors’ requests on Wednesday to sequester jurors in a hotel ⁠without access to the news or social media during Lindsay Clancy’s coming murder retrial and to bar s",
+      "excerpt_en": "A Massachusetts ⁠judge rejected prosecutors’ requests on Wednesday to sequester jurors in a hotel ⁠without access to the news or social media during Lindsay Clancy’s coming murder retrial and to bar s",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/world/united-states-canada/article/3379863/judge-rejects-jury-sequestration-pink-clothing-ban-lindsay-clancys-us-murder-retrial",
+      "translation_status": "failed",
+      "score": 81,
+      "score_breakdown": {
+        "article_score": 22,
+        "diversity_score": 20,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 61
+      },
+      "area_value": 5,
+      "article_count": 5,
+      "syndicated_count": 0,
+      "source_count": 5,
+      "sources": [
+        "ABC News Australia",
+        "CBC",
+        "Hindustan Times",
+        "SCMP",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-30T18:02:03+09:00",
+      "latest_published_at": "2026-12-30T19:35:00+09:00",
+      "articles": [
+        {
+          "title": "Lindsay Clancy will not have to undergo another psychiatric exam before murder retrial: judge",
+          "source_name": "CBC",
+          "url": "https://www.cbc.ca/news/world/psychiatric-exam-lindsay-clancy-murder-trial-9.7477397?cmp=rss",
+          "published_at": "19:35"
+        },
+        {
+          "title": "Judge blocks new psychiatric exam for Lindsay Clancy ahead of murder retrial",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/crime/lindsay-clancy-retrial-murder-b3110312.html",
+          "published_at": "18:59"
+        },
+        {
+          "title": "Judge rejects push to stop Lindsay Clancy jurors from watching TV",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-31/lindsey-clancy-jury-tv-pink-judge/107546666",
+          "published_at": "18:57"
+        },
+        {
+          "title": "No new psychiatric exam for Lindsay Clancy before murder retrial, judge says",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/no-new-psychiatric-exam-for-lindsay-clancy-before-murder-retrial-judge-says-101798655556103.html",
+          "published_at": "18:32"
+        },
+        {
+          "title": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy’s US murder retrial",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379863/judge-rejects-jury-sequestration-pink-clothing-ban-lindsay-clancys-us-murder-retrial",
+          "published_at": "18:02"
+        }
+      ]
+    },
+    {
+      "id": "world-228",
       "title": "UAE orders trial of Omani flydubai co-pilot on hijacking, attempted murder charges",
       "title_en": "UAE orders trial of Omani flydubai co-pilot on hijacking, attempted murder charges",
       "title_source": "earliest_pick",
@@ -213,39 +501,32 @@
       "excerpt_source": "Hindustan Times",
       "excerpt_url": "https://www.hindustantimes.com/world-news/flydubai-co-pilot-to-stand-trial-in-uae-over-alleged-plot-to-crash-plane-in-israel-101798622063865.html",
       "translation_status": "failed",
-      "score": 81,
+      "score": 77,
       "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 20,
+        "article_score": 18,
+        "diversity_score": 15,
         "major_score": 15,
-        "breaking_score": 1,
+        "breaking_score": 7,
         "time_score": 3,
-        "raw75": 61
+        "raw75": 58
       },
-      "area_value": 4,
-      "article_count": 4,
+      "area_value": 3,
+      "article_count": 3,
       "syndicated_count": 0,
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
-        "Al Jazeera",
+        "ABC News Australia",
         "Hindustan Times",
-        "Reuters",
         "The Independent"
       ],
       "first_published_at": "2026-12-30T09:25:39+09:00",
-      "latest_published_at": "2026-12-30T11:51:06+09:00",
+      "latest_published_at": "2026-12-30T17:46:29+09:00",
       "articles": [
         {
-          "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
-          "published_at": "11:51"
-        },
-        {
-          "title": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5",
-          "published_at": "10:13"
+          "title": "Flydubai co-pilot to stand trial over alleged plot to attack Israel",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-31/flydubai-pilot-uae-israel-to-go-on-trial/107546628",
+          "published_at": "17:46"
         },
         {
           "title": "UAE orders trial of flydubai co-pilot on hijacking and attempted murder charges",
@@ -262,777 +543,7 @@
       ]
     },
     {
-      "id": "world-3",
-      "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India",
-      "title_en": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-security-crackdown-6742826",
-      "category": "아시아",
-      "primary_source": "Channel News Asia",
-      "excerpt": "The operation will target those involved in the unrest, recover illegal arms and explosives, and restore order, Home Minister Salahuddin Ahmed said.",
-      "excerpt_en": "The operation will target those involved in the unrest, recover illegal arms and explosives, and restore order, Home Minister Salahuddin Ahmed said.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/bangladesh-launches-nationwide-security-operation-after-violence-over-sheikh-hasinas-return-bid-101798622325600.html",
-      "translation_status": "failed",
-      "score": 81,
-      "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 20,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 61
-      },
-      "area_value": 4,
-      "article_count": 4,
-      "syndicated_count": 0,
-      "source_count": 4,
-      "sources": [
-        "Al Jazeera",
-        "Channel News Asia",
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-30T09:05:00+09:00",
-      "latest_published_at": "2026-12-30T10:53:25+09:00",
-      "articles": [
-        {
-          "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
-          "published_at": "10:53"
-        },
-        {
-          "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ1RSSWpfbUxwVHh3dUs0blFlZlNzT3hWdWpDLU5acVBfYVp3bzk4RmEtaVJ3SVBZcGNTRXhFQlFvMU4wNzdoQTFmS0V3czBZX2hwX19MQnVhZnpUMEJmS1NVdy13VHEydmNVVTdJMEZpWDhnOXFKVTZJN1FIbkd1UTFrRTA1UlJ6aks5NE5NN0N1eXk0VTBqM2ZXN2prbVpQUGxQUmJjUkM1OXlucVhuY1N0clRpRVdiUmg0cElQdTRhWFBWeFFTM21CQkxCLVE?oc=5",
-          "published_at": "10:04"
-        },
-        {
-          "title": "Bangladesh launches nationwide security operation amid violence over Sheikh Hasina's failed return bid",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/bangladesh-launches-nationwide-security-operation-after-violence-over-sheikh-hasinas-return-bid-101798622325600.html",
-          "published_at": "09:38"
-        },
-        {
-          "title": "Bangladesh launches security crackdown after Sheikh Hasina's failed return from India",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-security-crackdown-6742826",
-          "published_at": "09:05"
-        }
-      ]
-    },
-    {
-      "id": "world-5",
-      "title": "Pakistan banks may suspend online services amid cybersecurity risks, says cenbank",
-      "title_en": "Pakistan banks may suspend online services amid cybersecurity risks, says cenbank",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/pakistan-banks-may-suspend-online-services-amid-cybersecurity-risks-says-cenbank-101798615013003.html",
-      "category": "아시아",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Pakistan’s central bank warned of possible disruptions to digital banking and online payments on Wednesday as financial institutions beefed up cybersecurity following reports of problems accessing som",
-      "excerpt_en": "Pakistan’s central bank warned of possible disruptions to digital banking and online payments on Wednesday as financial institutions beefed up cybersecurity following reports of problems accessing som",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/asia/south-asia/article/3379841/pakistan-central-bank-says-financial-firms-may-suspend-online-services-over-cyber-risks",
-      "translation_status": "failed",
-      "score": 81,
-      "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 20,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 61
-      },
-      "area_value": 4,
-      "article_count": 4,
-      "syndicated_count": 0,
-      "source_count": 4,
-      "sources": [
-        "Channel News Asia",
-        "Hindustan Times",
-        "Reuters",
-        "SCMP"
-      ],
-      "first_published_at": "2026-12-30T07:24:42+09:00",
-      "latest_published_at": "2026-12-30T11:57:04+09:00",
-      "articles": [
-        {
-          "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQME84dXg4Z0kweEhFSEFNUmpJbDJwY3I3Q1VYR2dSMjFWWDJNVHE4Sy1nNmJwSEhWSnFYbWxJeG9QWHNmc0FCSzZaVmZDUEt0cHY3Uzg1VGwwblBpMEF6ZEtocGJXMlJZOVR2NGZuZi00b1FQdVdVbEZWSXQ3bUpJWFNxT05PUXByX1llWWRxaXdKeC1CNDA0clY2VFhJeU45M0laNHBTSUl6QnUzdjltNjN5UVQtYUJaUklHZGdDMjVhNEhMV1JYUXNJdDZNM1dz?oc=5",
-          "published_at": "11:57"
-        },
-        {
-          "title": "Pakistan central bank says financial firms may suspend online services over cyber risks",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3379841/pakistan-central-bank-says-financial-firms-may-suspend-online-services-over-cyber-risks",
-          "published_at": "11:13"
-        },
-        {
-          "title": "Pakistan central bank says financial firms may suspend online services due to cyber risks",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/asia/pakistan-central-bank-financial-firms-may-suspend-online-services-cyber-risks-6742941",
-          "published_at": "09:30"
-        },
-        {
-          "title": "Pakistan banks may suspend online services amid cybersecurity risks, says cenbank",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/pakistan-banks-may-suspend-online-services-amid-cybersecurity-risks-says-cenbank-101798615013003.html",
-          "published_at": "07:24"
-        }
-      ]
-    },
-    {
-      "id": "world-81",
-      "title": "North Korea’s Kim Jong-Un condemns US over Cuba strikes, says nuclear weapons expansion protects his country",
-      "title_en": "North Korea’s Kim Jong-Un condemns US over Cuba strikes, says nuclear weapons expansion protects his country",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/north-korea-kim-jong-un-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country-101798608762077.html",
-      "category": "아시아",
-      "primary_source": "Hindustan Times",
-      "excerpt": "North Korean leader Kim Jong Un has vowed to further expand his nuclear forces and cement the country as a nuclear weapons state, citing what he described as an international order destabilized by the",
-      "excerpt_en": "North Korean leader Kim Jong Un has vowed to further expand his nuclear forces and cement the country as a nuclear weapons state, citing what he described as an international order destabilized by the",
-      "excerpt_source": "ABC News",
-      "excerpt_url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235",
-      "translation_status": "failed",
-      "score": 79,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 9,
-        "time_score": 2,
-        "raw75": 59
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "ABC News",
-        "AP News",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2026-12-30T05:55:03+09:00",
-      "latest_published_at": "2026-12-30T06:43:12+09:00",
-      "articles": [
-        {
-          "title": "North Korean leader condemns US over Cuba, says nuclear weapons protects his country",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/north-korean-leader-condemns-us-cuba-nuclear-weapons-139247235",
-          "published_at": "06:43"
-        },
-        {
-          "title": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE?oc=5",
-          "published_at": "06:34"
-        },
-        {
-          "title": "North Korea’s Kim Jong-Un condemns US over Cuba strikes, says nuclear weapons expansion protects his country",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/north-korea-kim-jong-un-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country-101798608762077.html",
-          "published_at": "05:55"
-        }
-      ]
-    },
-    {
-      "id": "world-264",
-      "title": "German police suspect deliberate blast after deadly building collapse",
-      "title_en": "German police suspect deliberate blast after deadly building collapse",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/europe/germany-leverkusen-building-collapse-police-b3109674.html",
-      "category": "유럽",
-      "primary_source": "The Independent",
-      "excerpt": "Authorities in western Germany have been unable to question a suspect who is in critical condition following an explosion that may have caused a deadly apartment building collapse",
-      "excerpt_en": "Authorities in western Germany have been unable to question a suspect who is in critical condition following an explosion that may have caused a deadly apartment building collapse",
-      "excerpt_source": "ABC News",
-      "excerpt_url": "https://abcnews.com/International/wireStory/german-police-seek-question-hospitalized-man-explosion-building-139256419",
-      "translation_status": "failed",
-      "score": 77,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 58
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "ABC News",
-        "Sky News",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-29T16:07:31+09:00",
-      "latest_published_at": "2026-12-30T11:49:47+09:00",
-      "articles": [
-        {
-          "title": "German police seek man over explosion at building collapse that killed 8",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/german-police-seek-question-hospitalized-man-explosion-building-139256419",
-          "published_at": "11:49"
-        },
-        {
-          "title": "Resident suspected of causing deliberate blast in fatal building collapse",
-          "source_name": "Sky News",
-          "url": "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576",
-          "published_at": "07:04"
-        },
-        {
-          "title": "German police suspect deliberate blast after deadly building collapse",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/germany-leverkusen-building-collapse-police-b3109674.html",
-          "published_at": "16:07"
-        }
-      ]
-    },
-    {
-      "id": "world-276",
-      "title": "Pope Leo XIV breaks silence on US strikes in Cuba with urgent plea",
-      "title_en": "Pope Leo XIV breaks silence on US strikes in Cuba with urgent plea",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/pope-leo-cuba-us-strikes-b3110029.html",
-      "category": "미국",
-      "primary_source": "The Independent",
-      "excerpt": "Urgent talks between the United States and Cuba are needed following U.S. airstrikes on the island, ‌Pope Leo said during a weekly general audience at the Vatican in Rome on Wednesday, urging both sid",
-      "excerpt_en": "Urgent talks between the United States and Cuba are needed following U.S. airstrikes on the island, ‌Pope Leo said during a weekly general audience at the Vatican in Rome on Wednesday, urging both sid",
-      "excerpt_source": "CBC",
-      "excerpt_url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
-      "translation_status": "failed",
-      "score": 77,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 58
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "ABC News",
-        "CBC",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-30T10:36:56+09:00",
-      "latest_published_at": "2026-12-30T11:38:21+09:00",
-      "articles": [
-        {
-          "title": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/pope-urges-urgent-talks-us-cuba-affirms-respect-139255588",
-          "published_at": "11:38"
-        },
-        {
-          "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
-          "source_name": "CBC",
-          "url": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss",
-          "published_at": "11:10"
-        },
-        {
-          "title": "Pope Leo XIV breaks silence on US strikes in Cuba with urgent plea",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/pope-leo-cuba-us-strikes-b3110029.html",
-          "published_at": "10:36"
-        }
-      ]
-    },
-    {
-      "id": "world-326",
-      "title": "North Korea stole virtual assets worth $6.9 billion from overseas companies in 2026, Seoul says",
-      "title_en": "North Korea stole virtual assets worth $6.9 billion from overseas companies in 2026, Seoul says",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/north-korea-stole-virtual-assets-worth-6-9-billion-from-overseas-companies-in-2026-seoul-says-101798580534810.html",
-      "category": "아시아",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Seoul’s estimate is more than four times last year’s figure. Pyongyang denies responsibility for the biggest theft, an October attack on cryptocurrency exchange Binance.",
-      "excerpt_en": "Seoul’s estimate is more than four times last year’s figure. Pyongyang denies responsibility for the biggest theft, an October attack on cryptocurrency exchange Binance.",
-      "excerpt_source": "Euronews",
-      "excerpt_url": "https://www.euronews.com/2026/12/30/north-korea-stole-a-record-65-billion-in-cryptocurrency-in-2026-seoul-claims",
-      "translation_status": "failed",
-      "score": 76,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 57
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "Bangkok Post",
-        "Euronews",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2026-12-29T21:59:50+09:00",
-      "latest_published_at": "2026-12-30T08:50:19+09:00",
-      "articles": [
-        {
-          "title": "North Korea stole a record €6.5 billion in cryptocurrency in 2026, Seoul claims",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/30/north-korea-stole-a-record-65-billion-in-cryptocurrency-in-2026-seoul-claims",
-          "published_at": "08:50"
-        },
-        {
-          "title": "North Korea stole record US$7 billion in cryptocurrency in 2026: Seoul",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3379947/north-korea-stole-record-us7-billion-in-cryptocurrency-in-2026-seoul",
-          "published_at": "05:45"
-        },
-        {
-          "title": "North Korea stole virtual assets worth $6.9 billion from overseas companies in 2026, Seoul says",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/north-korea-stole-virtual-assets-worth-6-9-billion-from-overseas-companies-in-2026-seoul-says-101798580534810.html",
-          "published_at": "21:59"
-        }
-      ]
-    },
-    {
-      "id": "world-188",
-      "title": "Cuba warns UN Security Council that US strikes threaten regional security",
-      "title_en": "Cuba warns UN Security Council that US strikes threaten regional security",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
-      "category": "아시아",
-      "primary_source": "France24",
-      "excerpt": "Cuba warned the UN Security Council on Tuesday that US military action against the island threatens regional and international security, as Washington defended its strikes and accused Havana of buildi",
-      "excerpt_en": "Cuba warned the UN Security Council on Tuesday that US military action against the island threatens regional and international security, as Washington defended its strikes and accused Havana of buildi",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
-      "translation_status": "failed",
-      "score": 75,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 1,
-        "raw75": 56
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "Bangkok Post",
-        "France24",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-29T18:50:03+09:00",
-      "latest_published_at": "2026-12-29T20:22:04+09:00",
-      "articles": [
-        {
-          "title": "US allies break with Trump over Cuba strikes at heated UN meeting",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-cuba-attack-france-britain-un-meeting-mike-waltz-b3109776.html",
-          "published_at": "20:22"
-        },
-        {
-          "title": "US takes heat over Cuba at UN Security Council",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3379899/us-takes-heat-over-cuba-at-un-security-council",
-          "published_at": "19:45"
-        },
-        {
-          "title": "Cuba warns UN Security Council that US strikes threaten regional security",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
-          "published_at": "18:50"
-        }
-      ]
-    },
-    {
-      "id": "world-94",
-      "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
-      "title_en": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmJzZkZjM3JUemQ4YndwOXp1ZE5nanNScFdhcEVFdEcwMGFrWFktcEZwWXhWQUNoUzZFNjVIdUtTcXZGYmNvWktNTTBtbmxYbmt6YzdqR2ZTcnQtRzJFdDFtejFRdmQyeDFES01tcFBMcGZKMmp5Zk1fVW1EUVdfUGsyMHhZMWY3N2NvbkNfazJUdWtUeXNYOA?oc=5",
-      "category": "기타",
-      "primary_source": "AP News",
-      "excerpt": "The Vatican confirmed that Pope Leo XIV has welcomed a puppy to the household after Italian media created a stir by posting photos of a cream-colored chow chow.",
-      "excerpt_en": "The Vatican confirmed that Pope Leo XIV has welcomed a puppy to the household after Italian media created a stir by posting photos of a cream-colored chow chow.",
-      "excerpt_source": "NBC News",
-      "excerpt_url": "https://www.nbcnews.com/world/pope-leo-xiv/chowlelujah-pope-leo-welcomes-chow-chow-puppy-max-vatican-household-rcna616879",
-      "translation_status": "failed",
-      "score": 72,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 4,
-        "time_score": 2,
-        "raw75": 54
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "AP News",
-        "Fox News",
-        "NBC News"
-      ],
-      "first_published_at": "2026-12-29T16:13:00+09:00",
-      "latest_published_at": "2026-12-30T04:26:43+09:00",
-      "articles": [
-        {
-          "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
-          "source_name": "Fox News",
-          "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
-          "published_at": "04:26"
-        },
-        {
-          "title": "Chowlelujah! Pope Leo welcomes a Chow Chow puppy, Max, to the Vatican",
-          "source_name": "NBC News",
-          "url": "https://www.nbcnews.com/world/pope-leo-xiv/chowlelujah-pope-leo-welcomes-chow-chow-puppy-max-vatican-household-rcna616879",
-          "published_at": "18:29"
-        },
-        {
-          "title": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmJzZkZjM3JUemQ4YndwOXp1ZE5nanNScFdhcEVFdEcwMGFrWFktcEZwWXhWQUNoUzZFNjVIdUtTcXZGYmNvWktNTTBtbmxYbmt6YzdqR2ZTcnQtRzJFdDFtejFRdmQyeDFES01tcFBMcGZKMmp5Zk1fVW1EUVdfUGsyMHhZMWY3N2NvbkNfazJUdWtUeXNYOA?oc=5",
-          "published_at": "16:13"
-        }
-      ]
-    },
-    {
-      "id": "world-1",
-      "title": "Turkiye says Russian-made S-400 missile systems have left the country",
-      "title_en": "Turkiye says Russian-made S-400 missile systems have left the country",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-      "category": "유럽",
-      "primary_source": "Al Jazeera",
-      "excerpt": "Turkey’s Russian S-400 air defence systems had left the country, the Turkish Defence Ministry said on Wednesday, adding that Turkish Defence Minister Yasar Guler had sent ‌a letter on the matter to hi",
-      "excerpt_en": "Turkey’s Russian S-400 air defence systems had left the country, the Turkish Defence Ministry said on Wednesday, adding that Turkish Defence Minister Yasar Guler had sent ‌a letter on the matter to hi",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s",
-      "translation_status": "failed",
-      "score": 69,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 52
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "Reuters",
-        "SCMP"
-      ],
-      "first_published_at": "2026-12-30T08:06:36+09:00",
-      "latest_published_at": "2026-12-30T11:19:29+09:00",
-      "articles": [
-        {
-          "title": "Turkey says its Russian S-400 defence systems have left the country",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
-          "published_at": "11:19"
-        },
-        {
-          "title": "Turkey’s Russian S-400 defence systems have left the country, removing hurdle for F-35s",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3379831/turkeys-russian-s-400-defence-systems-have-left-country-removing-hurdle-f-35s",
-          "published_at": "09:54"
-        },
-        {
-          "title": "Turkiye says Russian-made S-400 missile systems have left the country",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-          "published_at": "08:06"
-        }
-      ]
-    },
-    {
-      "id": "world-75",
-      "title": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-      "title_en": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/judge-president-trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-101798578230146.html",
-      "category": "미국",
-      "primary_source": "Hindustan Times",
-      "excerpt": "The president, Dan Scavino and Natalie Harp are likely infringing on First Amendment by denying equal access to government information, judge says",
-      "excerpt_en": "The president, Dan Scavino and Natalie Harp are likely infringing on First Amendment by denying equal access to government information, judge says",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-truth-social-constitution-judge-b3109787.html",
-      "translation_status": "failed",
-      "score": 69,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 52
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "AP News",
-        "Hindustan Times",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-29T21:03:49+09:00",
-      "latest_published_at": "2026-12-30T12:59:30+09:00",
-      "articles": [
-        {
-          "title": "Trump ‘likely’ violating Constitution by selling early access to his Truth posts: judge",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-truth-social-constitution-judge-b3109787.html",
-          "published_at": "12:59"
-        },
-        {
-          "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5",
-          "published_at": "02:09"
-        },
-        {
-          "title": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/judge-president-trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-101798578230146.html",
-          "published_at": "21:03"
-        }
-      ]
-    },
-    {
-      "id": "world-110",
-      "title": "Tributes paid after Irish adoption rights campaigner Philomena Lee dies aged 93",
-      "title_en": "Tributes paid after Irish adoption rights campaigner Philomena Lee dies aged 93",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/europe/philomena-lee-death-judi-dench-b3109946.html",
-      "category": "유럽",
-      "primary_source": "The Independent",
-      "excerpt": "Lee died just month's after Philomena's Law was passed in UK parliament to protect redress payment recipients and survivors of Irish mother-and-baby homes.",
-      "excerpt_en": "Lee died just month's after Philomena's Law was passed in UK parliament to protect redress payment recipients and survivors of Irish mother-and-baby homes.",
-      "excerpt_source": "ABC News Australia",
-      "excerpt_url": "https://www.abc.net.au/news/2026-12-30/adoption-rights-campaigner-philomena-lee-dies/107546198",
-      "translation_status": "failed",
-      "score": 69,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 52
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "ABC News Australia",
-        "BBC",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-30T08:29:35+09:00",
-      "latest_published_at": "2026-12-30T13:00:37+09:00",
-      "articles": [
-        {
-          "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-          "source_name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-          "published_at": "13:00"
-        },
-        {
-          "title": "Adoption rights campaigner portrayed by Judi Dench Philomena Lee dies",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-30/adoption-rights-campaigner-philomena-lee-dies/107546198",
-          "published_at": "09:48"
-        },
-        {
-          "title": "Tributes paid after Irish adoption rights campaigner Philomena Lee dies aged 93",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/philomena-lee-death-judi-dench-b3109946.html",
-          "published_at": "08:29"
-        }
-      ]
-    },
-    {
-      "id": "world-55",
-      "title": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
-      "title_en": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.bangkokpost.com/world/3379684/musk-zuckerberg-altman-to-face-us-congress-ai-hearing",
-      "category": "미국",
-      "primary_source": "Bangkok Post",
-      "excerpt": "WASHINGTON (UNITED STATES) - Five of the world's most prominent technology executives, including Elon Musk, Mark Zuckerberg and Sam Altman, will testify before US lawmakers in February as Democrats pr",
-      "excerpt_en": "WASHINGTON (UNITED STATES) - Five of the world's most prominent technology executives, including Elon Musk, Mark Zuckerberg and Sam Altman, will testify before US lawmakers in February as Democrats pr",
-      "excerpt_source": "Bangkok Post",
-      "excerpt_url": "https://www.bangkokpost.com/world/3379684/musk-zuckerberg-altman-to-face-us-congress-ai-hearing",
-      "translation_status": "failed",
-      "score": 68,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 51
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "Bangkok Post",
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-29T18:38:00+09:00",
-      "latest_published_at": "2026-12-30T04:00:51+09:00",
-      "articles": [
-        {
-          "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
-          "published_at": "04:00"
-        },
-        {
-          "title": "US Congress to question Musk, Altman and other tech CEOs as Democrats seek tougher AI rules",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-congress-to-question-elon-musk-sam-altman-dario-amodei-sundar-pichai-and-mark-zuckerberg-as-democrats-seek-tougher-ai-rules-101798581527906.html",
-          "published_at": "22:50"
-        },
-        {
-          "title": "Musk, Zuckerberg, Altman to face US Congress AI hearing",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3379684/musk-zuckerberg-altman-to-face-us-congress-ai-hearing",
-          "published_at": "18:38"
-        }
-      ]
-    },
-    {
-      "id": "world-76",
-      "title": "Two F-16 fighter jets collide and catch fire on runway at Arizona airport, pilots eject safely",
-      "title_en": "Two F-16 fighter jets collide and catch fire on runway at Arizona airport, pilots eject safely",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/two-f-16-fighter-jets-collide-and-catch-fire-on-runway-at-arizona-airport-pilots-eject-safely-101798580105322.html",
-      "category": "아시아",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Fire crews responded to the scene and put out the flames following the incident at Tucson International Airport.",
-      "excerpt_en": "Fire crews responded to the scene and put out the flames following the incident at Tucson International Airport.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/two-f-16-fighter-jets-collide-and-catch-fire-on-runway-at-arizona-airport-pilots-eject-safely-101798580105322.html",
-      "translation_status": "failed",
-      "score": 68,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 51
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "AP News",
-        "Hindustan Times",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-29T21:47:21+09:00",
-      "latest_published_at": "2026-12-30T08:47:54+09:00",
-      "articles": [
-        {
-          "title": "Two Taiwanese F-16 jets catch fire after collision at Arizona airport",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/taiwanese-f16-jets-fire-crash-tucson-airport-arizona-b3109947.html",
-          "published_at": "08:47"
-        },
-        {
-          "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXNXNnExSTVLejA2NFNpaHFiTF84ZkZOdVY5b2Z3UktaRll1WHYxampHaGI2UVRhLUw4czFUTDlzRXZFUGFBa0RYYXV0OWRYZTdYblFzVmFtdkwyQ1lhRUpvWTlRQWExZ09fTXdTakVLS0NBcTJ6emthaFZPZ3A4UTlVZmlYdGJwTVRUU2xOcVl1TEFYZE5lOTl4Rlo?oc=5",
-          "published_at": "04:09"
-        },
-        {
-          "title": "Two F-16 fighter jets collide and catch fire on runway at Arizona airport, pilots eject safely",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/two-f-16-fighter-jets-collide-and-catch-fire-on-runway-at-arizona-airport-pilots-eject-safely-101798580105322.html",
-          "published_at": "21:47"
-        }
-      ]
-    },
-    {
-      "id": "world-133",
-      "title": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
-      "title_en": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579",
-      "category": "아시아",
-      "primary_source": "Sky News",
-      "excerpt": "An Idaho woman, 27, is charged with felony sexual battery after allegedly having sex with a 16-year-old boy.",
-      "excerpt_en": "An Idaho woman, 27, is charged with felony sexual battery after allegedly having sex with a 16-year-old boy.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/idaho-amazon-driver-accused-of-sexually-abusing-16-year-old-boy-threatening-to-report-his-mother-to-ice-101798618349813.html",
-      "translation_status": "failed",
-      "score": 68,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 51
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "Al Jazeera",
-        "Hindustan Times",
-        "Sky News"
-      ],
-      "first_published_at": "2026-12-30T07:13:00+09:00",
-      "latest_published_at": "2026-12-30T09:00:49+09:00",
-      "articles": [
-        {
-          "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
-          "published_at": "09:00"
-        },
-        {
-          "title": "Idaho Amazon driver accused of sexually abusing 16-year-old boy, threatening to report his mother to ICE",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/idaho-amazon-driver-accused-of-sexually-abusing-16-year-old-boy-threatening-to-report-his-mother-to-ice-101798618349813.html",
-          "published_at": "08:53"
-        },
-        {
-          "title": "11-year-old boy becomes Buddhist leader in Mongolia - as China issues warning",
-          "source_name": "Sky News",
-          "url": "https://news.sky.com/story/boy-11-becomes-mongolias-top-buddhist-leader-13628579",
-          "published_at": "07:13"
-        }
-      ]
-    },
-    {
-      "id": "world-244",
+      "id": "world-178",
       "title": "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal",
       "title_en": "North Korea's Kim Jong Un condemns US strikes on Cuba, vows bigger nuclear arsenal",
       "title_source": "earliest_pick",
@@ -1044,17 +555,17 @@
       "excerpt_source": "SCMP",
       "excerpt_url": "https://www.scmp.com/week-asia/politics/article/3379784/after-cuba-north-koreas-nuclear-renewal-raises-us-deterrence-doubts",
       "translation_status": "failed",
-      "score": 64,
+      "score": 72,
       "score_breakdown": {
-        "article_score": 12,
+        "article_score": 18,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 9,
         "time_score": 2,
-        "raw75": 48
+        "raw75": 54
       },
-      "area_value": 2,
-      "article_count": 2,
+      "area_value": 3,
+      "article_count": 3,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
@@ -1062,8 +573,14 @@
         "SCMP"
       ],
       "first_published_at": "2026-12-30T04:58:20+09:00",
-      "latest_published_at": "2026-12-30T06:22:37+09:00",
+      "latest_published_at": "2026-12-30T11:46:27+09:00",
       "articles": [
+        {
+          "title": "China and North Korea criticise US attack on Cuba as US allies hold back condemnation",
+          "source_name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/30/china-and-north-korea-criticise-us-attack-on-cuba-as-us-allies-hold-back-condemnation",
+          "published_at": "11:46"
+        },
         {
           "title": "After Cuba, North Korea’s nuclear ‘renewal’ raises US deterrence doubts",
           "source_name": "SCMP",
@@ -1079,130 +596,37 @@
       ]
     },
     {
-      "id": "world-9",
-      "title": "German police suspect blast that killed eight was deliberate",
-      "title_en": "German police suspect blast that killed eight was deliberate",
+      "id": "world-182",
+      "title": "Cuba’s power players: who’s who on the communist-run island",
+      "title_en": "Cuba’s power players: who’s who on the communist-run island",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSGh4MExMVGpCZDJQdUY1QWJUek5JRzFEaHl5elJqbmotSm00V0lBejJTcHpXeXhfa1R3aXg0TWRUQmhoUmlWeC1saHdkelpCaEFvbGF0QWNqOXY1cWJFZ1RIdHlCM2FPMFJZMHQ1UDJyUzRwN19DcTdaYWFnVndtbW95ZzRfaVFmSjVESDdxVWg3TzdnYXVLS0Q3eGFhUQ?oc=5",
-      "category": "유럽",
-      "primary_source": "Reuters",
-      "excerpt": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
-      "excerpt_en": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
-      "excerpt_source": "Al Jazeera",
-      "excerpt_url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
-      "translation_status": "failed",
-      "score": 63,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 47
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-30T07:34:04+09:00",
-      "latest_published_at": "2026-12-30T12:49:36+09:00",
-      "articles": [
-        {
-          "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
-          "published_at": "12:49"
-        },
-        {
-          "title": "German police suspect blast that killed eight was deliberate",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSGh4MExMVGpCZDJQdUY1QWJUek5JRzFEaHl5elJqbmotSm00V0lBejJTcHpXeXhfa1R3aXg0TWRUQmhoUmlWeC1saHdkelpCaEFvbGF0QWNqOXY1cWJFZ1RIdHlCM2FPMFJZMHQ1UDJyUzRwN19DcTdaYWFnVndtbW95ZzRfaVFmSjVESDdxVWg3TzdnYXVLS0Q3eGFhUQ?oc=5",
-          "published_at": "07:34"
-        }
-      ]
-    },
-    {
-      "id": "world-10",
-      "title": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies",
-      "title_en": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+      "title_url": "https://www.scmp.com/news/world/americas/article/3379779/cubas-power-players-whos-who-communist-run-island",
       "category": "미국",
-      "primary_source": "Reuters",
-      "excerpt": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies Reuters",
-      "excerpt_en": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies Reuters",
-      "excerpt_source": "Reuters",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+      "primary_source": "SCMP",
+      "excerpt": "US strikes on Cuban military facilities on Monday marked a dramatic escalation of Washington’s campaign against the communist-run island, whose leaders have vowed to defend the ⁠country despite mounti",
+      "excerpt_en": "US strikes on Cuban military facilities on Monday marked a dramatic escalation of Washington’s campaign against the communist-run island, whose leaders have vowed to defend the ⁠country despite mounti",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/world/americas/article/3379779/cubas-power-players-whos-who-communist-run-island",
       "translation_status": "failed",
-      "score": 63,
+      "score": 69,
       "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 10,
         "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 47
+        "time_score": 2,
+        "raw75": 52
       },
-      "area_value": 2,
-      "article_count": 2,
+      "area_value": 3,
+      "article_count": 3,
       "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "NPR",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-30T11:22:52+09:00",
-      "latest_published_at": "2026-12-30T12:19:32+09:00",
-      "articles": [
-        {
-          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-          "source_name": "NPR",
-          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-          "published_at": "12:19"
-        },
-        {
-          "title": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
-          "published_at": "11:22"
-        }
-      ]
-    },
-    {
-      "id": "world-30",
-      "title": "Who's who among Cuba's most powerful figures",
-      "title_en": "Who's who among Cuba's most powerful figures",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdkctWmhiNWs0SVJvamI4SzlFRUV4cFlXc3dxN0NFVnlLY3pPdnp3RVNKM3lWVFZKckw5YmF1YU9NLUpEWEp3MDhfV3JhYzJpcDRManBybXdhY0M0Yzl2VHNEOHNSNHhsdGhFN3F2MG5PR0J2SkZUemh2cmRqUHJXYnBISG1JSl9rSDlBUldkNl8tNWJoUGNvXw?oc=5",
-      "category": "미국",
-      "primary_source": "Reuters",
-      "excerpt": "US strikes on Cuban military facilities mark a sharp escalation in Washington’s campaign for political change.",
-      "excerpt_en": "US strikes on Cuban military facilities mark a sharp escalation in Washington’s campaign for political change.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/whos-who-among-cubas-most-powerful-figures-101798623466002.html",
-      "translation_status": "failed",
-      "score": 63,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 47
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
         "Hindustan Times",
-        "Reuters"
+        "SCMP",
+        "The Independent"
       ],
-      "first_published_at": "2026-12-30T01:10:58+09:00",
+      "first_published_at": "2026-12-30T05:35:09+09:00",
       "latest_published_at": "2026-12-30T11:13:42+09:00",
       "articles": [
         {
@@ -1212,72 +636,132 @@
           "published_at": "11:13"
         },
         {
-          "title": "Who's who among Cuba's most powerful figures",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdkctWmhiNWs0SVJvamI4SzlFRUV4cFlXc3dxN0NFVnlLY3pPdnp3RVNKM3lWVFZKckw5YmF1YU9NLUpEWEp3MDhfV3JhYzJpcDRManBybXdhY0M0Yzl2VHNEOHNSNHhsdGhFN3F2MG5PR0J2SkZUemh2cmRqUHJXYnBISG1JSl9rSDlBUldkNl8tNWJoUGNvXw?oc=5",
-          "published_at": "01:10"
+          "title": "Who really runs Cuba as Trump pushes to topple its regime after US strikes? Meet the island’s key players",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/us-strikes-cuba-raul-castro-b3110007.html",
+          "published_at": "10:03"
+        },
+        {
+          "title": "Cuba’s power players: who’s who on the communist-run island",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3379779/cubas-power-players-whos-who-communist-run-island",
+          "published_at": "05:35"
         }
       ]
     },
     {
-      "id": "world-82",
-      "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
-      "title_en": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+      "id": "world-17",
+      "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets",
+      "title_en": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets",
       "title_source": "earliest_pick",
-      "title_url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
+      "title_url": "https://www.hindustantimes.com/world-news/russian-s-400-systems-no-longer-in-turkey-defence-ministry-101798621562429.html",
       "category": "유럽",
-      "primary_source": "ABC News",
-      "excerpt": "Officials in Ukraine say that Russian overnight barrages knocked out the water and power supply in parts of the Ukrainian capital Kyiv and in large parts of the southern city of Odesa",
-      "excerpt_en": "Officials in Ukraine say that Russian overnight barrages knocked out the water and power supply in parts of the Ukrainian capital Kyiv and in large parts of the southern city of Odesa",
-      "excerpt_source": "ABC News",
-      "excerpt_url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
+      "primary_source": "Hindustan Times",
+      "excerpt": "US President Donald Trump has repeatedly signalled his willingness to allow Turkey back into its fighter jet programme should it manage to offload the S-400s.",
+      "excerpt_en": "US President Donald Trump has repeatedly signalled his willingness to allow Turkey back into its fighter jet programme should it manage to offload the S-400s.",
+      "excerpt_source": "Euronews",
+      "excerpt_url": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets",
       "translation_status": "failed",
-      "score": 63,
+      "score": 68,
       "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
+        "article_score": 18,
+        "diversity_score": 15,
         "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 47
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 51
       },
-      "area_value": 2,
-      "article_count": 2,
+      "area_value": 3,
+      "article_count": 3,
       "syndicated_count": 0,
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
-        "ABC News",
-        "AP News"
+        "AP News",
+        "Euronews",
+        "Hindustan Times"
       ],
-      "first_published_at": "2026-12-30T11:30:20+09:00",
-      "latest_published_at": "2026-12-30T11:51:00+09:00",
+      "first_published_at": "2026-12-30T09:09:48+09:00",
+      "latest_published_at": "2026-12-30T12:20:00+09:00",
       "articles": [
         {
-          "title": "Russia knocks out power and water supply in parts of Ukraine ahead of POW swap and brief truce",
+          "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets",
           "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
-          "published_at": "11:51"
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGN3RGdldU1CZnV6NG92eWdUZ29kNkpIa2lBeEhIbXlvVk1Ra05VZ2xtejdWR3pDV1ZtZDA4QkZseUliUG92MGJQUG5CbURxenZPZTc3RWNDNloyc3p3SHNRSjlKRFI1bWZpb2d5S2t6Q05lX05TbFlpTHJwcTkwcG44T0xEdDhZRy1oUXZGNVhzWWVXMWNzU1Zrcjk1NGxybTNaelJ4WGs?oc=5",
+          "published_at": "12:20"
         },
         {
-          "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
-          "published_at": "11:30"
+          "title": "Turkey says all Russian S-400s have left the country, clearing key hurdle for F-35 jets",
+          "source_name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets",
+          "published_at": "09:57"
+        },
+        {
+          "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/russian-s-400-systems-no-longer-in-turkey-defence-ministry-101798621562429.html",
+          "published_at": "09:09"
         }
       ]
     },
     {
-      "id": "world-265",
-      "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
-      "title_en": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
+      "id": "world-84",
+      "title": "Trump has 'strong feeling' Putin wants to end war in Ukraine",
+      "title_en": "Trump has 'strong feeling' Putin wants to end war in Ukraine",
       "title_source": "earliest_pick",
-      "title_url": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
-      "category": "중동",
-      "primary_source": "Fox News",
-      "excerpt": "Cuba's ambassador to Iran says Havana may launch a \"military strike against the U.S.\" after U.S. airstrikes hit a Havana naval shipyard and cut ties.",
-      "excerpt_en": "Cuba's ambassador to Iran says Havana may launch a \"military strike against the U.S.\" after U.S. airstrikes hit a Havana naval shipyard and cut ties.",
-      "excerpt_source": "Fox News",
-      "excerpt_url": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
+      "title_url": "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-xml-mrss",
+      "category": "유럽",
+      "primary_source": "DW",
+      "excerpt": "Ahead of a planned two-day holiday truce, Ukraine and Russia have exchanged heavy strikes — and hundreds of prisoners. And US President Trump says he has spoken to his Russian counterpart about the wa",
+      "excerpt_en": "Ahead of a planned two-day holiday truce, Ukraine and Russia have exchanged heavy strikes — and hundreds of prisoners. And US President Trump says he has spoken to his Russian counterpart about the wa",
+      "excerpt_source": "DW",
+      "excerpt_url": "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-xml-mrss",
+      "translation_status": "failed",
+      "score": 64,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 9,
+        "time_score": 2,
+        "raw75": 48
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "DW",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2026-12-30T14:33:00+09:00",
+      "latest_published_at": "2026-12-30T15:06:46+09:00",
+      "articles": [
+        {
+          "title": "Trump says 'strong feeling' Putin wants to end Ukraine war",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/trump-says-strong-feeling-putin-wants-to-end-ukraine-war-101798642891096.html",
+          "published_at": "15:06"
+        },
+        {
+          "title": "Trump has 'strong feeling' Putin wants to end war in Ukraine",
+          "source_name": "DW",
+          "url": "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "14:33"
+        }
+      ]
+    },
+    {
+      "id": "world-225",
+      "title": "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
+      "title_en": "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.independent.co.uk/arts-entertainment/tv/news/celebrity-deaths-2026-dolly-parton-clint-eastwood-b3110053.html",
+      "category": "기타",
+      "primary_source": "The Independent",
+      "excerpt": "From rate hikes to data hack attacks, 2026 was an exhausting economic year for many people. But it wasn't all doom and gloom.",
+      "excerpt_en": "From rate hikes to data hack attacks, 2026 was an exhausting economic year for many people. But it wasn't all doom and gloom.",
+      "excerpt_source": "ABC News Australia",
+      "excerpt_url": "https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494",
       "translation_status": "failed",
       "score": 63,
       "score_breakdown": {
@@ -1293,263 +777,28 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Fox News",
+        "ABC News Australia",
         "The Independent"
       ],
-      "first_published_at": "2026-12-29T20:33:17+09:00",
-      "latest_published_at": "2026-12-30T12:43:50+09:00",
+      "first_published_at": "2026-12-30T11:04:10+09:00",
+      "latest_published_at": "2026-12-30T18:00:00+09:00",
       "articles": [
         {
-          "title": "US-Cuba strikes latest: Havana threatens direct attack after Trump says Washington ‘will never apologise’",
+          "title": "2026 was the year we realised how fragile the economy is",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494",
+          "published_at": "18:00"
+        },
+        {
+          "title": "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
           "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-live-updates-attack-havana-b3109899.html",
-          "published_at": "12:43"
-        },
-        {
-          "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
-          "source_name": "Fox News",
-          "url": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
-          "published_at": "20:33"
+          "url": "https://www.independent.co.uk/arts-entertainment/tv/news/celebrity-deaths-2026-dolly-parton-clint-eastwood-b3110053.html",
+          "published_at": "11:04"
         }
       ]
     },
     {
-      "id": "world-7",
-      "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
-      "title_en": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ?oc=5",
-      "category": "아시아",
-      "primary_source": "Reuters",
-      "excerpt": "The attacks exposed weaknesses in China's bank-enterprise direct connection model, which allows businesses to make payments automatically without human approval.",
-      "excerpt_en": "The attacks exposed weaknesses in China's bank-enterprise direct connection model, which allows businesses to make payments automatically without human approval.",
-      "excerpt_source": "Channel News Asia",
-      "excerpt_url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Channel News Asia",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-30T08:38:28+09:00",
-      "latest_published_at": "2026-12-30T08:51:44+09:00",
-      "articles": [
-        {
-          "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801",
-          "published_at": "08:51"
-        },
-        {
-          "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ?oc=5",
-          "published_at": "08:38"
-        }
-      ]
-    },
-    {
-      "id": "world-34",
-      "title": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha",
-      "title_en": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/yemens-houthis-say-saudi-airstrike-kills-37-in-mocha-101798570755764.html",
-      "category": "중동",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia Reuters",
-      "excerpt_en": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia Reuters",
-      "excerpt_source": "Reuters",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-29T18:59:15+09:00",
-      "latest_published_at": "2026-12-29T23:40:15+09:00",
-      "articles": [
-        {
-          "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5",
-          "published_at": "23:40"
-        },
-        {
-          "title": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/yemens-houthis-say-saudi-airstrike-kills-37-in-mocha-101798570755764.html",
-          "published_at": "18:59"
-        }
-      ]
-    },
-    {
-      "id": "world-35",
-      "title": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful'",
-      "title_en": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful'",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5",
-      "category": "미국",
-      "primary_source": "Reuters",
-      "excerpt": "WASHINGTON — More than 100 US-based international law scholars, including ​those from institutions such as ‌Harvard, Stanford and Yale, signed a letter on Tuesday saying Monday's US...",
-      "excerpt_en": "WASHINGTON — More than 100 US-based international law scholars, including ​those from institutions such as ‌Harvard, Stanford and Yale, signed a letter on Tuesday saying Monday's US...",
-      "excerpt_source": "Bangkok Post",
-      "excerpt_url": "https://www.bangkokpost.com/world/3379938/over-100-international-law-experts-say-us-attack-on-cuba-was-manifestly-unlawful",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Bangkok Post",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-30T03:17:39+09:00",
-      "latest_published_at": "2026-12-30T03:40:00+09:00",
-      "articles": [
-        {
-          "title": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful'",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3379938/over-100-international-law-experts-say-us-attack-on-cuba-was-manifestly-unlawful",
-          "published_at": "03:40"
-        },
-        {
-          "title": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful'",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5",
-          "published_at": "03:17"
-        }
-      ]
-    },
-    {
-      "id": "world-37",
-      "title": "Russian strikes hit Ukraine ahead of New Year truce, trap 223 miners underground",
-      "title_en": "Russian strikes hit Ukraine ahead of New Year truce, trap 223 miners underground",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/russian-strikes-hit-ukraine-ahead-of-new-year-truce-trap-223-miners-underground-101798623550200.html",
-      "category": "유럽",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Power outages hit Kyiv and nine other regions, while emergency crew worked to restore electricity and evacuate miners in Kryvyi Rih.",
-      "excerpt_en": "Power outages hit Kyiv and nine other regions, while emergency crew worked to restore electricity and evacuate miners in Kryvyi Rih.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/russian-strikes-hit-ukraine-ahead-of-new-year-truce-trap-223-miners-underground-101798623550200.html",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-30T10:00:19+09:00",
-      "latest_published_at": "2026-12-30T10:01:28+09:00",
-      "articles": [
-        {
-          "title": "Russian attacks trap 223 miners in Ukraine on eve of New Year's truce",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
-          "published_at": "10:01"
-        },
-        {
-          "title": "Russian strikes hit Ukraine ahead of New Year truce, trap 223 miners underground",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/russian-strikes-hit-ukraine-ahead-of-new-year-truce-trap-223-miners-underground-101798623550200.html",
-          "published_at": "10:00"
-        }
-      ]
-    },
-    {
-      "id": "world-48",
-      "title": "Day-to-day survival remains the priority for most Cubans after Trump’s strikes",
-      "title_en": "Day-to-day survival remains the priority for most Cubans after Trump’s strikes",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/us-politics/cubans-trump-strikes-opinions-divided-b3109784.html",
-      "category": "미국",
-      "primary_source": "The Independent",
-      "excerpt": "The attacks by President Donald Trump have divided opinion among Cubans",
-      "excerpt_en": "The attacks by President Donald Trump have divided opinion among Cubans",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/americas/us-politics/cubans-trump-strikes-opinions-divided-b3109784.html",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Reuters",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-29T20:45:01+09:00",
-      "latest_published_at": "2026-12-30T02:27:08+09:00",
-      "articles": [
-        {
-          "title": "For most Cubans, day-to-day survival remains the priority",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbW5ZTm1RZXplTEN2RFI5aVlaSlRpbWdRMmlETnNjQWVHRFVxUUJMUmJLY01QTW8td1AtQ3djYjVnbzV4UnFaYWtxWGc2emtCd3ZpbmxWUHhpY1c1czBMVGI0OVdTM2Y3SzlaLXdFZGRYZ2ZVOU1VTjd3THllNVFhRE84dzRaWHFUaGJ4bURJRFJDckNDdnZjNGtIYjgwR1FR?oc=5",
-          "published_at": "02:27"
-        },
-        {
-          "title": "Day-to-day survival remains the priority for most Cubans after Trump’s strikes",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/cubans-trump-strikes-opinions-divided-b3109784.html",
-          "published_at": "20:45"
-        }
-      ]
-    },
-    {
-      "id": "world-78",
+      "id": "world-6",
       "title": "US and Cuban diplomats spar at United Nations over airstrikes",
       "title_en": "US and Cuban diplomats spar at United Nations over airstrikes",
       "title_source": "earliest_pick",
@@ -1596,17 +845,17 @@
       ]
     },
     {
-      "id": "world-86",
-      "title": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
-      "title_en": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
+      "id": "world-73",
+      "title": "Trump suggests Iran may be source of ‘powerful’ Cuban weapons",
+      "title_en": "Trump suggests Iran may be source of ‘powerful’ Cuban weapons",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/in-havana-neighborhood-doors-pocked-by-shrapnel-and-a-sleepless-night-after-the-us-strike-101798578908461.html",
-      "category": "미국",
-      "primary_source": "Hindustan Times",
-      "excerpt": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike AP News",
-      "excerpt_en": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike AP News",
-      "excerpt_source": "AP News",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR29CZDBZaGRTZUtSV1V6SlQzblJxQkV4dmQ2bDVtYWJCc25mSjFsNC1wZVJLRF94Y3ozOHZtOVc3LTdYbjZQZ092QlhaaVY0STZzN3hhQUpQeTlDV0pMbHc3SnZ5RXk0MU5iTTZsa2J2LWZRZ2NMU01Wb2drRHNUS3pPMDJHbDlsUFJQVUlQaFc?oc=5",
+      "title_url": "https://www.smh.com.au/world/north-america/trump-suggests-iran-may-be-source-of-powerful-cuban-weapons-20261230-p61pdb.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "category": "중동",
+      "primary_source": "Sydney Morning Herald",
+      "excerpt": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+      "excerpt_en": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+      "excerpt_source": "NPR",
+      "excerpt_url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
       "translation_status": "failed",
       "score": 61,
       "score_breakdown": {
@@ -1622,28 +871,75 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "AP News",
-        "Hindustan Times"
+        "NPR",
+        "Sydney Morning Herald"
       ],
-      "first_published_at": "2026-12-29T21:15:08+09:00",
-      "latest_published_at": "2026-12-30T03:21:00+09:00",
+      "first_published_at": "2026-12-30T04:35:48+09:00",
+      "latest_published_at": "2026-12-30T12:19:32+09:00",
       "articles": [
         {
-          "title": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR29CZDBZaGRTZUtSV1V6SlQzblJxQkV4dmQ2bDVtYWJCc25mSjFsNC1wZVJLRF94Y3ozOHZtOVc3LTdYbjZQZ092QlhaaVY0STZzN3hhQUpQeTlDV0pMbHc3SnZ5RXk0MU5iTTZsa2J2LWZRZ2NMU01Wb2drRHNUS3pPMDJHbDlsUFJQVUlQaFc?oc=5",
-          "published_at": "03:21"
+          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+          "source_name": "NPR",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+          "published_at": "12:19"
         },
         {
-          "title": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/in-havana-neighborhood-doors-pocked-by-shrapnel-and-a-sleepless-night-after-the-us-strike-101798578908461.html",
-          "published_at": "21:15"
+          "title": "Trump suggests Iran may be source of ‘powerful’ Cuban weapons",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/north-america/trump-suggests-iran-may-be-source-of-powerful-cuban-weapons-20261230-p61pdb.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "04:35"
         }
       ]
     },
     {
-      "id": "world-282",
+      "id": "world-92",
+      "title": "FBI probing theft of Google's Gemini AI model code after cyberattack: Report",
+      "title_en": "FBI probing theft of Google's Gemini AI model code after cyberattack: Report",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/fbi-probing-theft-of-googles-gemini-ai-model-code-after-cyberattack-report-101798595929383.html",
+      "category": "미국",
+      "primary_source": "Hindustan Times",
+      "excerpt": "The US firm has said it is working with the FBI to find hackers who illegally accessed its Gemini AI models. Experts have warned that this could potentially lead to an unprecedented type of cyberattac",
+      "excerpt_en": "The US firm has said it is working with the FBI to find hackers who illegally accessed its Gemini AI models. Experts have warned that this could potentially lead to an unprecedented type of cyberattac",
+      "excerpt_source": "DW",
+      "excerpt_url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-xml-mrss",
+      "translation_status": "failed",
+      "score": 61,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 46
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "DW",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2026-12-30T02:24:46+09:00",
+      "latest_published_at": "2026-12-30T10:06:00+09:00",
+      "articles": [
+        {
+          "title": "Google's Gemini AI code stolen by unknown hacker",
+          "source_name": "DW",
+          "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "10:06"
+        },
+        {
+          "title": "FBI probing theft of Google's Gemini AI model code after cyberattack: Report",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/fbi-probing-theft-of-googles-gemini-ai-model-code-after-cyberattack-report-101798595929383.html",
+          "published_at": "02:24"
+        }
+      ]
+    },
+    {
+      "id": "world-232",
       "title": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
       "title_en": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
       "title_source": "earliest_pick",
@@ -1690,158 +986,64 @@
       ]
     },
     {
-      "id": "world-44",
-      "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
-      "title_en": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
+      "id": "world-247",
+      "title": "North Korea stole record US$7 billion in cryptocurrency in 2026: Seoul",
+      "title_en": "North Korea stole record US$7 billion in cryptocurrency in 2026: Seoul",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWEwa3kxOVdmQkllUmZaSkxaemZxeGNCOTlHMlFDZUhmQl81WWgzal93b1RySWNXZFNNZFNtd19EYzdHeUdJLU43UEdjZ211V2Z2TDNjZ0R4UGxWNW0ySXcxUUhzQmRUYkhoTVcza29hNEZEMjV0aFhnZHBzSUlLSUdoaGUtVWFqVFotd21nb1prUnNUVWFldFZyQTdoVkRvV2tDTDc5OVk1bmljT1pablRyMnRTdw?oc=5",
-      "category": "유럽",
-      "primary_source": "Reuters",
-      "excerpt": "The US envoy accused Havana of serious human rights violations and supporting militant groups across the region.",
-      "excerpt_en": "The US envoy accused Havana of serious human rights violations and supporting militant groups across the region.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/france-uk-refuse-to-back-trumps-cuba-strikes-in-rare-disagreement-with-nato-ally-at-un-meeting-101798576637108.html",
+      "title_url": "https://www.bangkokpost.com/world/3379947/north-korea-stole-record-us7-billion-in-cryptocurrency-in-2026-seoul",
+      "category": "아시아",
+      "primary_source": "Bangkok Post",
+      "excerpt": "Seoul’s estimate is more than four times last year’s figure. Pyongyang denies responsibility for the biggest theft, an October attack on cryptocurrency exchange Binance.",
+      "excerpt_en": "Seoul’s estimate is more than four times last year’s figure. Pyongyang denies responsibility for the biggest theft, an October attack on cryptocurrency exchange Binance.",
+      "excerpt_source": "Euronews",
+      "excerpt_url": "https://www.euronews.com/2026/12/30/north-korea-stole-a-record-65-billion-in-cryptocurrency-in-2026-seoul-claims",
       "translation_status": "failed",
-      "score": 60,
+      "score": 61,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 7,
-        "time_score": 1,
-        "raw75": 45
+        "time_score": 2,
+        "raw75": 46
       },
       "area_value": 2,
       "article_count": 2,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Hindustan Times",
-        "Reuters"
+        "Bangkok Post",
+        "Euronews"
       ],
-      "first_published_at": "2026-12-29T21:28:34+09:00",
-      "latest_published_at": "2026-12-29T21:31:42+09:00",
+      "first_published_at": "2026-12-30T05:45:00+09:00",
+      "latest_published_at": "2026-12-30T08:50:19+09:00",
       "articles": [
         {
-          "title": "France, UK refuse to back Trump's Cuba strikes in rare disagreement with NATO ally at UN meeting",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/france-uk-refuse-to-back-trumps-cuba-strikes-in-rare-disagreement-with-nato-ally-at-un-meeting-101798576637108.html",
-          "published_at": "21:31"
+          "title": "North Korea stole a record €6.5 billion in cryptocurrency in 2026, Seoul claims",
+          "source_name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/30/north-korea-stole-a-record-65-billion-in-cryptocurrency-in-2026-seoul-claims",
+          "published_at": "08:50"
         },
         {
-          "title": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWEwa3kxOVdmQkllUmZaSkxaemZxeGNCOTlHMlFDZUhmQl81WWgzal93b1RySWNXZFNNZFNtd19EYzdHeUdJLU43UEdjZ211V2Z2TDNjZ0R4UGxWNW0ySXcxUUhzQmRUYkhoTVcza29hNEZEMjV0aFhnZHBzSUlLSUdoaGUtVWFqVFotd21nb1prUnNUVWFldFZyQTdoVkRvV2tDTDc5OVk1bmljT1pablRyMnRTdw?oc=5",
-          "published_at": "21:28"
+          "title": "North Korea stole record US$7 billion in cryptocurrency in 2026: Seoul",
+          "source_name": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/world/3379947/north-korea-stole-record-us7-billion-in-cryptocurrency-in-2026-seoul",
+          "published_at": "05:45"
         }
       ]
     },
     {
-      "id": "world-118",
-      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-      "title_en": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "id": "world-21",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "title_en": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
       "title_source": "earliest_pick",
-      "title_url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-      "category": "유럽",
+      "title_url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "category": "미국",
       "primary_source": "BBC",
-      "excerpt": "Russian President Vladimir Putin blamed a malfunction after a Kh-101 cruise missile breached Finland's airspace, but Alexander Stubb blames Moscow.",
-      "excerpt_en": "Russian President Vladimir Putin blamed a malfunction after a Kh-101 cruise missile breached Finland's airspace, but Alexander Stubb blames Moscow.",
-      "excerpt_source": "Fox News",
-      "excerpt_url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
-      "translation_status": "failed",
-      "score": 57,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 10,
-        "breaking_score": 9,
-        "time_score": 2,
-        "raw75": 43
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "BBC",
-        "Fox News"
-      ],
-      "first_published_at": "2026-12-29T16:44:33+09:00",
-      "latest_published_at": "2026-12-30T01:22:47+09:00",
-      "articles": [
-        {
-          "title": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
-          "source_name": "Fox News",
-          "url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning",
-          "published_at": "01:22"
-        },
-        {
-          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-          "source_name": "BBC",
-          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-          "published_at": "16:44"
-        }
-      ]
-    },
-    {
-      "id": "world-284",
-      "title": "Wyoming declares state of emergency after AI-assisted cyberattacks expose personal information",
-      "title_en": "Wyoming declares state of emergency after AI-assisted cyberattacks expose personal information",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/wyoming-declares-state-of-emergency-after-ai-assisted-cyberattacks-expose-personal-information-101798574320364.html",
-      "category": "기타",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Wyoming joins Maryland, Missouri and Kansas in issuing an emergency declaration this month as officials link the incidents to a wider campaign targeting state web applications",
-      "excerpt_en": "Wyoming joins Maryland, Missouri and Kansas in issuing an emergency declaration this month as officials link the incidents to a wider campaign targeting state web applications",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/americas/wyoming-cyberattacks-state-of-emergency-national-guard-b3109851.html",
-      "translation_status": "failed",
-      "score": 57,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 10,
-        "breaking_score": 9,
-        "time_score": 2,
-        "raw75": 43
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-29T21:21:03+09:00",
-      "latest_published_at": "2026-12-30T01:40:11+09:00",
-      "articles": [
-        {
-          "title": "Cyberattacks force Wyoming to declare state of emergency and deploy National Guard",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/wyoming-cyberattacks-state-of-emergency-national-guard-b3109851.html",
-          "published_at": "01:40"
-        },
-        {
-          "title": "Wyoming declares state of emergency after AI-assisted cyberattacks expose personal information",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/wyoming-declares-state-of-emergency-after-ai-assisted-cyberattacks-expose-personal-information-101798574320364.html",
-          "published_at": "21:21"
-        }
-      ]
-    },
-    {
-      "id": "world-175",
-      "title": "Russia, Ukraine exchange deadly strikes ahead of 48-hour truce, expected prisoner swap",
-      "title_en": "Russia, Ukraine exchange deadly strikes ahead of 48-hour truce, expected prisoner swap",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964?cmp=rss",
-      "category": "유럽",
-      "primary_source": "CBC",
-      "excerpt": "A Russian barrage has knocked out electricity supplies across multiple regions of Ukraine this Wednesday, while strikes on the capital, Kyiv, have killed at least one person and injured several others",
-      "excerpt_en": "A Russian barrage has knocked out electricity supplies across multiple regions of Ukraine this Wednesday, while strikes on the capital, Kyiv, have killed at least one person and injured several others",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
+      "excerpt": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "excerpt_en": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "excerpt_source": "BBC",
+      "excerpt_url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
       "translation_status": "failed",
       "score": 56,
       "score_breakdown": {
@@ -1857,284 +1059,132 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "CBC",
-        "France24"
+        "ABC News Australia",
+        "BBC"
       ],
-      "first_published_at": "2026-12-30T11:16:06+09:00",
-      "latest_published_at": "2026-12-30T11:37:23+09:00",
+      "first_published_at": "2026-12-30T16:12:12+09:00",
+      "latest_published_at": "2026-12-30T18:27:28+09:00",
       "articles": [
         {
-          "title": "Russian barrage hits Ukraine hours before New Year truce",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce",
-          "published_at": "11:37"
+          "title": "Cuba vows not to 'kneel' before US as Trump touts 'good talks'",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626",
+          "published_at": "18:27"
         },
         {
-          "title": "Russia, Ukraine exchange deadly strikes ahead of 48-hour truce, expected prisoner swap",
-          "source_name": "CBC",
-          "url": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964?cmp=rss",
-          "published_at": "11:16"
+          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+          "published_at": "16:12"
         }
       ]
     },
     {
-      "id": "world-6",
-      "title": "Greece offers cash to lure city dwellers to rural areas, but locals say more is needed",
-      "title_en": "Greece offers cash to lure city dwellers to rural areas, but locals say more is needed",
+      "id": "world-194",
+      "title": "Cuban government seeks to intimidate opposition figures in wake of US strike",
+      "title_en": "Cuban government seeks to intimidate opposition figures in wake of US strike",
       "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/world/greece-offers-cash-lure-city-dwellers-move-rural-areas-6742871",
+      "title_url": "https://www.independent.co.uk/news/world/europe/cuban-donald-trump-havana-mexico-city-bay-of-pigs-b3110322.html",
       "category": "미국",
-      "primary_source": "Channel News Asia",
-      "excerpt": "Greece is offering families 10,000 euros (US$10,668) to move to the countryside, but scarce jobs, rising living costs and dwindling public services remain obstacles to reviving rural communities.",
-      "excerpt_en": "Greece is offering families 10,000 euros (US$10,668) to move to the countryside, but scarce jobs, rising living costs and dwindling public services remain obstacles to reviving rural communities.",
-      "excerpt_source": "Channel News Asia",
-      "excerpt_url": "https://www.channelnewsasia.com/world/greece-offers-cash-lure-city-dwellers-move-rural-areas-6742871",
+      "primary_source": "The Independent",
+      "excerpt": "In the aftermath of the U.S. strike against Havana, rights groups say the Cuban government has sought to intimidate activists, journalists and other dissenting voices, including detaining and surveill",
+      "excerpt_en": "In the aftermath of the U.S. strike against Havana, rights groups say the Cuban government has sought to intimidate activists, journalists and other dissenting voices, including detaining and surveill",
+      "excerpt_source": "The Independent",
+      "excerpt_url": "https://www.independent.co.uk/news/world/europe/cuban-donald-trump-havana-mexico-city-bay-of-pigs-b3110322.html",
       "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Channel News Asia",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-30T10:37:31+09:00",
-      "latest_published_at": "2026-12-30T10:39:45+09:00",
-      "articles": [
-        {
-          "title": "Greece offers cash to lure city dwellers to rural areas, but locals say more is needed",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOb0pJMGFOd1Nld0F1SXJBb01tQ2NkOE1ZMkM3WnFwZXBDU1BobW9QUmRfWGZwOGE2NkRqWXZka1NMS3lycDBZeE5JU1Z6SmVleU1XcUtXcXBoTWdWMEs4WXY1Y2U4VzJoOTdxNlVncU9JNXMtU2d6X0RvSHBSWmpVcDE2YVFwMmxvandXRmdzQU5FM2J4cGxUY2Zzd21pWVozZEF3NC1pM1MyV1dSaHhnYW1kRVJMc0No?oc=5",
-          "published_at": "10:39"
-        },
-        {
-          "title": "Greece offers cash to lure city dwellers to rural areas, but locals say more is needed",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/greece-offers-cash-lure-city-dwellers-move-rural-areas-6742871",
-          "published_at": "10:37"
-        }
-      ]
-    },
-    {
-      "id": "world-11",
-      "title": "Belgian and Dutch banks continue to limit services due to cyber threats",
-      "title_en": "Belgian and Dutch banks continue to limit services due to cyber threats",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/world/belgian-dutch-banks-limit-services-cyber-threats-6742936",
-      "category": "기타",
-      "primary_source": "Channel News Asia",
-      "excerpt": "The precautionary shutdowns come amid growing concerns that AI tools are making it easier for hackers to exploit vulnerabilities in banking systems.",
-      "excerpt_en": "The precautionary shutdowns come amid growing concerns that AI tools are making it easier for hackers to exploit vulnerabilities in banking systems.",
-      "excerpt_source": "Channel News Asia",
-      "excerpt_url": "https://www.channelnewsasia.com/world/belgian-dutch-banks-limit-services-cyber-threats-6742936",
-      "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Channel News Asia",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-30T09:33:00+09:00",
-      "latest_published_at": "2026-12-30T12:35:09+09:00",
-      "articles": [
-        {
-          "title": "Belgian and Dutch banks continue to limit services due to cyber threats",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGw4QVJaNjQxS00tVkQ1YnhOd1R6d3o2cWx5WC1zaVRXR0VacDhJNUttMXBRVmJ6SGphXzFJcUlzdXd5NGQtT3dvVWJIaXBGUVBCOWxmeEFnMjRQOUprdEVIWDY2T3pUdUtOMUhFNFJTX1dwWXZlYnpyWkNXVWhQN3JWLWVBdkxEMHVRZ09lM2ZCcDY4SXVoemU3OXZJeTZXalRRSENSbnAtZFpS?oc=5",
-          "published_at": "12:35"
-        },
-        {
-          "title": "Belgian and Dutch banks continue to limit services due to cyber threats",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/belgian-dutch-banks-limit-services-cyber-threats-6742936",
-          "published_at": "09:33"
-        }
-      ]
-    },
-    {
-      "id": "world-174",
-      "title": "Donald Trump defends Cuba strikes at Summit",
-      "title_en": "Donald Trump defends Cuba strikes at Summit",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
-      "category": "중동",
-      "primary_source": "France24",
-      "excerpt": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. The remarks come after Monday’s attack on a Cuban shipyard sparked wid",
-      "excerpt_en": "Donald Trump has defended the US strike on Cuba, saying he ordered the bombing partly to “drive communism out of our hemisphere”. The remarks come after Monday’s attack on a Cuban shipyard sparked wid",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
-      "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 4,
-        "major_score": 5,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 41
-      },
-      "area_value": 4,
-      "article_count": 4,
-      "syndicated_count": 0,
-      "source_count": 1,
-      "sources": [
-        "France24"
-      ],
-      "first_published_at": "2026-12-30T09:29:33+09:00",
-      "latest_published_at": "2026-12-30T11:38:11+09:00",
-      "articles": [
-        {
-          "title": "Trump’s Cuba strike: Growing doubts over weapons claims",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/trump-s-cuba-strike-growing-doubts-over-weapons-claims",
-          "published_at": "11:38"
-        },
-        {
-          "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/cuba-trump-defends-strikes-and-hails-extremely-good-talks",
-          "published_at": "11:35"
-        },
-        {
-          "title": "US president hails \"extremely good\" talks, vows \"free Cuba\"",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/us-president-hails-extremely-good-talks-vows-free-cuba",
-          "published_at": "11:34"
-        },
-        {
-          "title": "Donald Trump defends Cuba strikes at Summit",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/donald-trump-defends-cuba-strikes-at-summit",
-          "published_at": "09:29"
-        }
-      ]
-    },
-    {
-      "id": "world-184",
-      "title": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
-      "title_en": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
-      "category": "미국",
-      "primary_source": "France24",
-      "excerpt": "US President Donald Trump on Tuesday hailed \"extremely good talks\" with Cuba following US airstrikes on the island, and said that Secretary of State Marco Rubio was speaking on an “hourly basis” with ",
-      "excerpt_en": "US President Donald Trump on Tuesday hailed \"extremely good talks\" with Cuba following US airstrikes on the island, and said that Secretary of State Marco Rubio was speaking on an “hourly basis” with ",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
-      "translation_status": "failed",
-      "score": 55,
+      "score": 56,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 10,
         "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 41
+        "time_score": 3,
+        "raw75": 42
       },
       "area_value": 2,
       "article_count": 2,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "CBS News",
-        "France24"
-      ],
-      "first_published_at": "2026-12-30T03:20:20+09:00",
-      "latest_published_at": "2026-12-30T09:59:16+09:00",
-      "articles": [
-        {
-          "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-          "published_at": "09:59"
-        },
-        {
-          "title": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
-          "published_at": "03:20"
-        }
-      ]
-    },
-    {
-      "id": "world-248",
-      "title": "Cuba’s power players: who’s who on the communist-run island",
-      "title_en": "Cuba’s power players: who’s who on the communist-run island",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.scmp.com/news/world/americas/article/3379779/cubas-power-players-whos-who-communist-run-island",
-      "category": "미국",
-      "primary_source": "SCMP",
-      "excerpt": "US strikes on Cuban military facilities on Monday marked a dramatic escalation of Washington’s campaign against the communist-run island, whose leaders have vowed to defend the ⁠country despite mounti",
-      "excerpt_en": "US strikes on Cuban military facilities on Monday marked a dramatic escalation of Washington’s campaign against the communist-run island, whose leaders have vowed to defend the ⁠country despite mounti",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/americas/article/3379779/cubas-power-players-whos-who-communist-run-island",
-      "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 10,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 41
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "SCMP",
+        "Hindustan Times",
         "The Independent"
       ],
-      "first_published_at": "2026-12-30T05:35:09+09:00",
-      "latest_published_at": "2026-12-30T10:03:24+09:00",
+      "first_published_at": "2026-12-30T19:03:02+09:00",
+      "latest_published_at": "2026-12-30T19:04:27+09:00",
       "articles": [
         {
-          "title": "Who really runs Cuba as Trump pushes to topple its regime after US strikes? Meet the island’s key players",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/us-strikes-cuba-raul-castro-b3110007.html",
-          "published_at": "10:03"
+          "title": "Cuban government seeks to intimidate opposition figures in wake of US strike",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/cuban-government-seeks-to-intimidate-opposition-figures-in-wake-of-us-strike-101798657467993.html",
+          "published_at": "19:04"
         },
         {
-          "title": "Cuba’s power players: who’s who on the communist-run island",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3379779/cubas-power-players-whos-who-communist-run-island",
-          "published_at": "05:35"
+          "title": "Cuban government seeks to intimidate opposition figures in wake of US strike",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/europe/cuban-donald-trump-havana-mexico-city-bay-of-pigs-b3110322.html",
+          "published_at": "19:03"
         }
       ]
     },
     {
-      "id": "world-273",
-      "title": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
-      "title_en": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
+      "id": "world-359",
+      "title": "French PM blames AI for 'wave' of hacks after parliament site hit",
+      "title_en": "French PM blames AI for 'wave' of hacks after parliament site hit",
       "title_source": "earliest_pick",
-      "title_url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
-      "category": "아시아",
-      "primary_source": "ABC News",
-      "excerpt": "An annual Pentagon assessment says China’s military increased its pace of operations around Taiwan and enhanced its combat ability in 2025",
-      "excerpt_en": "An annual Pentagon assessment says China’s military increased its pace of operations around Taiwan and enhanced its combat ability in 2025",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/asia/china/china-military-taiwan-pentagon-report-b3110062.html",
+      "title_url": "https://www.bangkokpost.com/world/3379989/french-pm-blames-ai-for-wave-of-hacks-after-parliament-site-hit",
+      "category": "유럽",
+      "primary_source": "Bangkok Post",
+      "excerpt": "PARIS (FRANCE) - French Prime Minister Sebastien Lecornu warned Wednesday that the country faced an \"unprecedented wave\" of AI-powered cyberattacks after a hacker brought down the website of the natio",
+      "excerpt_en": "PARIS (FRANCE) - French Prime Minister Sebastien Lecornu warned Wednesday that the country faced an \"unprecedented wave\" of AI-powered cyberattacks after a hacker brought down the website of the natio",
+      "excerpt_source": "Bangkok Post",
+      "excerpt_url": "https://www.bangkokpost.com/world/3379989/french-pm-blames-ai-for-wave-of-hacks-after-parliament-site-hit",
+      "translation_status": "failed",
+      "score": 56,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 10,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 42
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Bangkok Post",
+        "Channel News Asia"
+      ],
+      "first_published_at": "2026-12-30T16:45:00+09:00",
+      "latest_published_at": "2026-12-30T19:23:09+09:00",
+      "articles": [
+        {
+          "title": "French PM blames AI for 'wave' of hacks after parliament site hit",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/french-pm-blames-ai-wave-hacks-after-parliament-site-hit-6743641",
+          "published_at": "19:23"
+        },
+        {
+          "title": "French PM blames AI for 'wave' of hacks after parliament site hit",
+          "source_name": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/world/3379989/french-pm-blames-ai-for-wave-of-hacks-after-parliament-site-hit",
+          "published_at": "16:45"
+        }
+      ]
+    },
+    {
+      "id": "world-49",
+      "title": "Snap agrees to pay up to $500 million to US states over Snapchat teen safety and addiction claims",
+      "title_en": "Snap agrees to pay up to $500 million to US states over Snapchat teen safety and addiction claims",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/snap-agrees-to-pay-up-to-500-million-to-us-states-over-snapchat-teen-safety-and-addiction-claims-101798643019244.html",
+      "category": "미국",
+      "primary_source": "Hindustan Times",
+      "excerpt": "Snap agrees to pay up to $500 million to US states over Snapchat teen safety claims and plans new time limits and parental controls for young users.",
+      "excerpt_en": "Snap agrees to pay up to $500 million to US states over Snapchat teen safety claims and plans new time limits and parental controls for young users.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/snap-agrees-to-pay-up-to-500-million-to-us-states-over-snapchat-teen-safety-and-addiction-claims-101798643019244.html",
       "translation_status": "failed",
       "score": 55,
       "score_breakdown": {
@@ -2143,6 +1193,53 @@
         "major_score": 15,
         "breaking_score": 1,
         "time_score": 3,
+        "raw75": 41
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2026-12-30T15:09:05+09:00",
+      "latest_published_at": "2026-12-30T19:21:53+09:00",
+      "articles": [
+        {
+          "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
+          "published_at": "19:21"
+        },
+        {
+          "title": "Snap agrees to pay up to $500 million to US states over Snapchat teen safety and addiction claims",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/snap-agrees-to-pay-up-to-500-million-to-us-states-over-snapchat-teen-safety-and-addiction-claims-101798643019244.html",
+          "published_at": "15:09"
+        }
+      ]
+    },
+    {
+      "id": "world-102",
+      "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+      "title_en": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
+      "title_source": "earliest_pick",
+      "title_url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
+      "category": "유럽",
+      "primary_source": "ABC News",
+      "excerpt": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap. 700 prisoners from each side are due to return home, for a total of 3,404 prisoners exchanged in December.",
+      "excerpt_en": "Russia and Ukraine have begun the final stage of their largest prisoner of war swap. 700 prisoners from each side are due to return home, for a total of 3,404 prisoners exchanged in December.",
+      "excerpt_source": "France24",
+      "excerpt_url": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage",
+      "translation_status": "failed",
+      "score": 55,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 10,
+        "breaking_score": 7,
+        "time_score": 2,
         "raw75": 41
       },
       "area_value": 2,
@@ -2151,33 +1248,33 @@
       "source_count": 2,
       "sources": [
         "ABC News",
-        "The Independent"
+        "France24"
       ],
-      "first_published_at": "2026-12-30T11:14:30+09:00",
-      "latest_published_at": "2026-12-30T11:21:42+09:00",
+      "first_published_at": "2026-12-30T13:30:27+09:00",
+      "latest_published_at": "2026-12-30T16:20:24+09:00",
       "articles": [
         {
-          "title": "Stark Pentagon warning reveals China is actively training to crush Taiwan and keep the US military out",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/asia/china/china-military-taiwan-pentagon-report-b3110062.html",
-          "published_at": "11:21"
+          "title": "Largest Russia-Ukraine POW swap since start of war enters final stage",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage",
+          "published_at": "16:20"
         },
         {
-          "title": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
+          "title": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
           "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
-          "published_at": "11:14"
+          "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
+          "published_at": "13:30"
         }
       ]
     },
     {
-      "id": "world-288",
-      "title": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago",
-      "title_en": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago",
+      "id": "world-208",
+      "title": "Israeli intelligence flagged alleged Cuban drone threat to Mar-a-Lago ahead of US strikes: Report",
+      "title_en": "Israeli intelligence flagged alleged Cuban drone threat to Mar-a-Lago ahead of US strikes: Report",
       "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/trump-israeli-intelligence-iran-drones-cuba-attack-b3109842.html",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/israeli-intelligence-flagged-alleged-cuban-drone-threat-to-mar-a-lago-ahead-of-us-strikes-report-101798590990019.html",
       "category": "중동",
-      "primary_source": "The Independent",
+      "primary_source": "Hindustan Times",
       "excerpt": "Donald Trump was reportedly briefed on Israeli intelligence suggesting Iran had supplied Cuba with drones that could be used to attack the US.",
       "excerpt_en": "Donald Trump was reportedly briefed on Israeli intelligence suggesting Iran had supplied Cuba with drones that could be used to attack the US.",
       "excerpt_source": "Hindustan Times",
@@ -2200,144 +1297,185 @@
         "Hindustan Times",
         "The Independent"
       ],
-      "first_published_at": "2026-12-29T23:08:28+09:00",
-      "latest_published_at": "2026-12-30T01:05:27+09:00",
+      "first_published_at": "2026-12-30T01:05:27+09:00",
+      "latest_published_at": "2026-12-30T15:23:07+09:00",
       "articles": [
+        {
+          "title": "Netanyahu says reports he gave Trump intelligence on Cuba are ‘fake news’",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/netanyahu-trump-cuba-intelligence-strikes-b3110189.html",
+          "published_at": "15:23"
+        },
         {
           "title": "Israeli intelligence flagged alleged Cuban drone threat to Mar-a-Lago ahead of US strikes: Report",
           "source_name": "Hindustan Times",
           "url": "https://www.hindustantimes.com/world-news/us-news/israeli-intelligence-flagged-alleged-cuban-drone-threat-to-mar-a-lago-ahead-of-us-strikes-report-101798590990019.html",
           "published_at": "01:05"
-        },
-        {
-          "title": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/trump-israeli-intelligence-iran-drones-cuba-attack-b3109842.html",
-          "published_at": "23:08"
         }
       ]
     },
     {
-      "id": "world-299",
-      "title": "Trump gleefully signed East Wing bricks for staff after rushing demolition for White House ballroom: report",
-      "title_en": "Trump gleefully signed East Wing bricks for staff after rushing demolition for White House ballroom: report",
+      "id": "world-268",
+      "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+      "title_en": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
       "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ballroom-payment-white-house-b3109597.html",
+      "title_url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019",
       "category": "유럽",
-      "primary_source": "The Independent",
-      "excerpt": "No matter where the president was or what he was doing, Trump often paused to consult with architects and staffers on the ballroom project",
-      "excerpt_en": "No matter where the president was or what he was doing, Trump often paused to consult with architects and staffers on the ballroom project",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ballroom-bathrooms-putin-summit-b3109766.html",
+      "primary_source": "NBC News",
+      "excerpt": "Dozens of miners were trapped underground as Russia launched waves of attacks across Ukraine before the U.S.-brokered ceasefire and a major prisoner swap begins.",
+      "excerpt_en": "Dozens of miners were trapped underground as Russia launched waves of attacks across Ukraine before the U.S.-brokered ceasefire and a major prisoner swap begins.",
+      "excerpt_source": "NBC News",
+      "excerpt_url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019",
       "translation_status": "failed",
       "score": 55,
       "score_breakdown": {
-        "article_score": 18,
+        "article_score": 12,
         "diversity_score": 10,
         "major_score": 10,
-        "breaking_score": 1,
+        "breaking_score": 7,
         "time_score": 2,
         "raw75": 41
       },
-      "area_value": 3,
-      "article_count": 3,
+      "area_value": 2,
+      "article_count": 2,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Hindustan Times",
+        "ABC News Australia",
+        "NBC News"
+      ],
+      "first_published_at": "2026-12-30T10:19:31+09:00",
+      "latest_published_at": "2026-12-30T12:46:29+09:00",
+      "articles": [
+        {
+          "title": "Russia pummels Ukraine ahead of New Year truce as prisoner swap held",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-30/russia-strikes-ukraine-ahead-of-new-year-truce/107546466",
+          "published_at": "12:46"
+        },
+        {
+          "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+          "source_name": "NBC News",
+          "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019",
+          "published_at": "10:19"
+        }
+      ]
+    },
+    {
+      "id": "world-0",
+      "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+      "title_en": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+      "title_source": "earliest_pick",
+      "title_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5",
+      "category": "미국",
+      "primary_source": "AP News",
+      "excerpt": "The president, Dan Scavino and Natalie Harp are likely infringing on First Amendment by denying equal access to government information, judge says",
+      "excerpt_en": "The president, Dan Scavino and Natalie Harp are likely infringing on First Amendment by denying equal access to government information, judge says",
+      "excerpt_source": "The Independent",
+      "excerpt_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-truth-social-constitution-judge-b3109787.html",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "AP News",
         "The Independent"
       ],
-      "first_published_at": "2026-12-29T16:53:35+09:00",
-      "latest_published_at": "2026-12-30T04:21:53+09:00",
+      "first_published_at": "2026-12-30T02:09:00+09:00",
+      "latest_published_at": "2026-12-30T12:59:30+09:00",
       "articles": [
         {
-          "title": "Trump’s $660 million ballroom may leave taxpayers footing half the bill: Report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trumps-660-million-white-house-ballroom-may-cost-taxpayers-half-report-101798603975926.html",
-          "published_at": "04:21"
+          "title": "Trump ‘likely’ violating Constitution by selling early access to his Truth posts: judge",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-truth-social-constitution-judge-b3109787.html",
+          "published_at": "12:59"
         },
         {
-          "title": "‘Three toilets and four urinals’: Trump’s ballroom potty planning before Putin summit",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ballroom-bathrooms-putin-summit-b3109766.html",
-          "published_at": "20:45"
-        },
-        {
-          "title": "Trump gleefully signed East Wing bricks for staff after rushing demolition for White House ballroom: report",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ballroom-payment-white-house-b3109597.html",
-          "published_at": "16:53"
+          "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5",
+          "published_at": "02:09"
         }
       ]
     },
     {
-      "id": "world-337",
-      "title": "Mexican author of vampire novel that allegedly inspired murder denounces arrest",
-      "title_en": "Mexican author of vampire novel that allegedly inspired murder denounces arrest",
+      "id": "world-1",
+      "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
+      "title_en": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/mexican-author-of-vampire-novel-that-allegedly-inspired-murder-denounces-arrest-101798571074431.html",
-      "category": "기타",
-      "primary_source": "Hindustan Times",
-      "excerpt": "A Mexican author said \"a lesson has to be learned\" after he was detained over allegations his vampire novel resulted in a real-life murder of a woman.",
-      "excerpt_en": "A Mexican author said \"a lesson has to be learned\" after he was detained over allegations his vampire novel resulted in a real-life murder of a woman.",
-      "excerpt_source": "CBS News",
-      "excerpt_url": "https://www.cbsnews.com/news/horror-novelist-accused-inspiring-murder-charges-dropped/",
+      "title_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXNXNnExSTVLejA2NFNpaHFiTF84ZkZOdVY5b2Z3UktaRll1WHYxampHaGI2UVRhLUw4czFUTDlzRXZFUGFBa0RYYXV0OWRYZTdYblFzVmFtdkwyQ1lhRUpvWTlRQWExZ09fTXdTakVLS0NBcTJ6emthaFZPZ3A4UTlVZmlYdGJwTVRUU2xOcVl1TEFYZE5lOTl4Rlo?oc=5",
+      "category": "아시아",
+      "primary_source": "AP News",
+      "excerpt": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport AP News",
+      "excerpt_en": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport AP News",
+      "excerpt_source": "AP News",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXNXNnExSTVLejA2NFNpaHFiTF84ZkZOdVY5b2Z3UktaRll1WHYxampHaGI2UVRhLUw4czFUTDlzRXZFUGFBa0RYYXV0OWRYZTdYblFzVmFtdkwyQ1lhRUpvWTlRQWExZ09fTXdTakVLS0NBcTJ6emthaFZPZ3A4UTlVZmlYdGJwTVRUU2xOcVl1TEFYZE5lOTl4Rlo?oc=5",
       "translation_status": "failed",
-      "score": 55,
+      "score": 53,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
+        "time_score": 2,
+        "raw75": 40
       },
       "area_value": 2,
       "article_count": 2,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "CBS News",
-        "Hindustan Times"
+        "AP News",
+        "The Independent"
       ],
-      "first_published_at": "2026-12-29T19:04:33+09:00",
-      "latest_published_at": "2026-12-30T12:12:33+09:00",
+      "first_published_at": "2026-12-30T04:09:00+09:00",
+      "latest_published_at": "2026-12-30T08:47:54+09:00",
       "articles": [
         {
-          "title": "New twist after horror novelist accused of inspiring woman's murder",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/horror-novelist-accused-inspiring-murder-charges-dropped/",
-          "published_at": "12:12"
+          "title": "Two Taiwanese F-16 jets catch fire after collision at Arizona airport",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/taiwanese-f16-jets-fire-crash-tucson-airport-arizona-b3109947.html",
+          "published_at": "08:47"
         },
         {
-          "title": "Mexican author of vampire novel that allegedly inspired murder denounces arrest",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/mexican-author-of-vampire-novel-that-allegedly-inspired-murder-denounces-arrest-101798571074431.html",
-          "published_at": "19:04"
+          "title": "2 Taiwanese military jets catch fire after colliding on the ground at Tucson International Airport",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXNXNnExSTVLejA2NFNpaHFiTF84ZkZOdVY5b2Z3UktaRll1WHYxampHaGI2UVRhLUw4czFUTDlzRXZFUGFBa0RYYXV0OWRYZTdYblFzVmFtdkwyQ1lhRUpvWTlRQWExZ09fTXdTakVLS0NBcTJ6emthaFZPZ3A4UTlVZmlYdGJwTVRUU2xOcVl1TEFYZE5lOTl4Rlo?oc=5",
+          "published_at": "04:09"
         }
       ]
     },
     {
-      "id": "world-338",
-      "title": "Netanyahu refuses to surrender official residence, leaving Eisenkot without PM accommodation: Report",
-      "title_en": "Netanyahu refuses to surrender official residence, leaving Eisenkot without PM accommodation: Report",
+      "id": "world-145",
+      "title": "Netanyahu refusing to leave prime minister's residence, citing security",
+      "title_en": "Netanyahu refusing to leave prime minister's residence, citing security",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/netanyahu-refuses-to-surrender-official-residence-leaving-eisenkot-without-pm-accommodation-report-101798571940818.html",
+      "title_url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
       "category": "중동",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Netanyahu is refusing to leave the state-funded Jerusalem residence until security work at his private home is completed, leaving Eisenkot in a hotel.",
-      "excerpt_en": "Netanyahu is refusing to leave the state-funded Jerusalem residence until security work at his private home is completed, leaving Eisenkot in a hotel.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/netanyahu-refuses-to-surrender-official-residence-leaving-eisenkot-without-pm-accommodation-report-101798571940818.html",
+      "primary_source": "CBS News",
+      "excerpt": "Gadi Eisenkot may have ousted Benjamin Netanyahu from office, but he has yet to physically replace his predecessor at the official prime minister’s residence, according to Israeli media. Instead, Eise",
+      "excerpt_en": "Gadi Eisenkot may have ousted Benjamin Netanyahu from office, but he has yet to physically replace his predecessor at the official prime minister’s residence, according to Israeli media. Instead, Eise",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/world/middle-east/article/3379854/israels-eisenkot-staying-hotel-netanyahu-refuses-leave-pms-residence",
       "translation_status": "failed",
-      "score": 55,
+      "score": 53,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
+        "time_score": 2,
+        "raw75": 40
       },
       "area_value": 2,
       "article_count": 2,
@@ -2345,37 +1483,37 @@
       "source_count": 2,
       "sources": [
         "CBS News",
-        "Hindustan Times"
+        "SCMP"
       ],
-      "first_published_at": "2026-12-29T21:20:47+09:00",
-      "latest_published_at": "2026-12-30T10:58:15+09:00",
+      "first_published_at": "2026-12-30T10:58:15+09:00",
+      "latest_published_at": "2026-12-30T13:38:15+09:00",
       "articles": [
+        {
+          "title": "Israel’s Eisenkot staying in hotel as Netanyahu refuses to leave PM’s residence",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3379854/israels-eisenkot-staying-hotel-netanyahu-refuses-leave-pms-residence",
+          "published_at": "13:38"
+        },
         {
           "title": "Netanyahu refusing to leave prime minister's residence, citing security",
           "source_name": "CBS News",
           "url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
           "published_at": "10:58"
-        },
-        {
-          "title": "Netanyahu refuses to surrender official residence, leaving Eisenkot without PM accommodation: Report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/netanyahu-refuses-to-surrender-official-residence-leaving-eisenkot-without-pm-accommodation-report-101798571940818.html",
-          "published_at": "21:20"
         }
       ]
     },
     {
-      "id": "world-8",
-      "title": "Indonesia says it does not re-export Nvidia chips",
-      "title_en": "Indonesia says it does not re-export Nvidia chips",
+      "id": "world-201",
+      "title": "Meta AI chief apologises for calling humans 'stupid' and using ableist slur",
+      "title_en": "Meta AI chief apologises for calling humans 'stupid' and using ableist slur",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVVnZnJ5UGNnUWEyX0MwdDYyR2JHdDl3OE9ObUVJZzhRa1ItajFBV05WcENhVEMzcDZyWTU3aEpxVmZQVlpaTE44Sk1oM1dlMlNtMEZpRXcteHF2a3BleV9DMnN1TGRzMmJlTlFOUU9LbUI0OTg3WVpsTkp6YlNMcVBfelZYaWNudTZVZFducEJzanV1MFAxZUZ0SjJyTmNGbkExS2FLZw?oc=5",
-      "category": "아시아",
-      "primary_source": "Reuters",
-      "excerpt": "Indonesia's chief economic minister also said that the country is preparing regulations governing the use of high-performance computing hardware in data centres.",
-      "excerpt_en": "Indonesia's chief economic minister also said that the country is preparing regulations governing the use of high-performance computing hardware in data centres.",
-      "excerpt_source": "Channel News Asia",
-      "excerpt_url": "https://www.channelnewsasia.com/asia/indonesia-says-does-not-re-export-nvidia-chips-6742836",
+      "title_url": "https://www.abc.net.au/news/2026-12-31/meta-ai-chief-alexandr-wang-uses-ableist-slur-/107546568",
+      "category": "미국",
+      "primary_source": "ABC News Australia",
+      "excerpt": "Meta's chief of artificial intelligence Alexandr Wang apologised for using an ableist slur and other \"provocative\" language revealed in a New York Times article.",
+      "excerpt_en": "Meta's chief of artificial intelligence Alexandr Wang apologised for using an ableist slur and other \"provocative\" language revealed in a New York Times article.",
+      "excerpt_source": "ABC News Australia",
+      "excerpt_url": "https://www.abc.net.au/news/2026-12-31/meta-ai-chief-alexandr-wang-uses-ableist-slur-/107546568",
       "translation_status": "failed",
       "score": 53,
       "score_breakdown": {
@@ -2391,85 +1529,38 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Channel News Asia",
-        "Reuters"
+        "ABC News Australia",
+        "The Independent"
       ],
-      "first_published_at": "2026-12-30T08:34:28+09:00",
-      "latest_published_at": "2026-12-30T09:58:41+09:00",
+      "first_published_at": "2026-12-30T14:27:46+09:00",
+      "latest_published_at": "2026-12-30T16:52:18+09:00",
       "articles": [
         {
-          "title": "Indonesia says it does not re-export Nvidia chips",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/asia/indonesia-says-does-not-re-export-nvidia-chips-6742836",
-          "published_at": "09:58"
+          "title": "‘Socially dysfunctional idiot’: Meta AI chief shredded over ‘R’-word rant that humans are doomed",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/alexandr-wang-meta-ai-comments-reaction-b3110259.html",
+          "published_at": "16:52"
         },
         {
-          "title": "Indonesia says it does not re-export Nvidia chips",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVVnZnJ5UGNnUWEyX0MwdDYyR2JHdDl3OE9ObUVJZzhRa1ItajFBV05WcENhVEMzcDZyWTU3aEpxVmZQVlpaTE44Sk1oM1dlMlNtMEZpRXcteHF2a3BleV9DMnN1TGRzMmJlTlFOUU9LbUI0OTg3WVpsTkp6YlNMcVBfelZYaWNudTZVZFducEJzanV1MFAxZUZ0SjJyTmNGbkExS2FLZw?oc=5",
-          "published_at": "08:34"
+          "title": "Meta AI chief apologises for calling humans 'stupid' and using ableist slur",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2026-12-31/meta-ai-chief-alexandr-wang-uses-ableist-slur-/107546568",
+          "published_at": "14:27"
         }
       ]
     },
     {
-      "id": "world-52",
-      "title": "SpaceX seeks US approval for 605 moon satellites as Elon Musk plans Lunarlink communications network",
-      "title_en": "SpaceX seeks US approval for 605 moon satellites as Elon Musk plans Lunarlink communications network",
+      "id": "world-224",
+      "title": "Stark Pentagon warning reveals China is actively training to crush Taiwan and keep the US military out",
+      "title_en": "Stark Pentagon warning reveals China is actively training to crush Taiwan and keep the US military out",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/spacex-seeks-us-approval-for-605-moon-satellites-as-elon-musk-plans-lunarlink-communications-network-101798568818266.html",
+      "title_url": "https://www.independent.co.uk/asia/china/china-military-taiwan-pentagon-report-b3110062.html",
       "category": "아시아",
-      "primary_source": "Hindustan Times",
-      "excerpt": "SpaceX seeks US approval for 605 Lunarlink satellites to provide communication services around the moon as NASA and China prepare for future lunar missions.",
-      "excerpt_en": "SpaceX seeks US approval for 605 Lunarlink satellites to provide communication services around the moon as NASA and China prepare for future lunar missions.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/spacex-seeks-us-approval-for-605-moon-satellites-as-elon-musk-plans-lunarlink-communications-network-101798568818266.html",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-29T18:31:56+09:00",
-      "latest_published_at": "2026-12-30T07:18:30+09:00",
-      "articles": [
-        {
-          "title": "SpaceX seeks US approval for Lunarlink satellite network around moon",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTRSMnZlZkt2WGdEMkVpQ25yWkVxUUQ4emtZRE9IUF8xTmllR1BHOGZjVUdXcVVNZGFOby1qWEp3RHhWWFVTV1hmUVVtWm1OLTZfTFBuMmRLZVExQ25TU2NDeHh5cndkWFVjNjBkUlh5MFFmN0ZlWUtOZFh2a2sxRzI5aW9KbE1PWHhEWk5fZmMxM25HOFpSdW5CZ2lhSVpnZzJBVjY3emZaQQ?oc=5",
-          "published_at": "07:18"
-        },
-        {
-          "title": "SpaceX seeks US approval for 605 moon satellites as Elon Musk plans Lunarlink communications network",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/spacex-seeks-us-approval-for-605-moon-satellites-as-elon-musk-plans-lunarlink-communications-network-101798568818266.html",
-          "published_at": "18:31"
-        }
-      ]
-    },
-    {
-      "id": "world-99",
-      "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
-      "title_en": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN1NFcUJMSGJiZ0htLWJiVlNfejZtTGd3al9tNUp1Y0gxSnIyQURxeWRaN0drbkE5anp0NFNYUzdSUG8zZkxUcFVZbzNWNFMxN2FydkgyYVBfUWJWcXF0SkV0UFBEUUxkbDVoNUpRUU5hS291YTFKVnlGUTQ1Z1Z2MnBHMlNpeXNkcms0TU9RR2plSlZkUGx2aUZzV0xSaGZxem5hRGgxY1FmQzBSR2lmZnNTdlJCZW04Rlo4?oc=5",
-      "category": "중동",
-      "primary_source": "AP News",
-      "excerpt": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue AP News",
-      "excerpt_en": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue AP News",
-      "excerpt_source": "AP News",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN1NFcUJMSGJiZ0htLWJiVlNfejZtTGd3al9tNUp1Y0gxSnIyQURxeWRaN0drbkE5anp0NFNYUzdSUG8zZkxUcFVZbzNWNFMxN2FydkgyYVBfUWJWcXF0SkV0UFBEUUxkbDVoNUpRUU5hS291YTFKVnlGUTQ1Z1Z2MnBHMlNpeXNkcms0TU9RR2plSlZkUGx2aUZzV0xSaGZxem5hRGgxY1FmQzBSR2lmZnNTdlJCZW04Rlo4?oc=5",
+      "primary_source": "The Independent",
+      "excerpt": "An annual Pentagon assessment says China’s military increased its pace of operations around Taiwan and enhanced its combat ability in 2025",
+      "excerpt_en": "An annual Pentagon assessment says China’s military increased its pace of operations around Taiwan and enhanced its combat ability in 2025",
+      "excerpt_source": "The Independent",
+      "excerpt_url": "https://www.independent.co.uk/asia/china/china-military-taiwan-pentagon-report-b3110062.html",
       "translation_status": "failed",
       "score": 53,
       "score_breakdown": {
@@ -2486,210 +1577,69 @@
       "source_count": 2,
       "sources": [
         "ABC News",
-        "AP News"
+        "The Independent"
       ],
-      "first_published_at": "2026-12-30T05:00:00+09:00",
-      "latest_published_at": "2026-12-30T06:52:00+09:00",
+      "first_published_at": "2026-12-30T11:21:42+09:00",
+      "latest_published_at": "2026-12-30T13:30:30+09:00",
       "articles": [
         {
-          "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
+          "title": "Pentagon says China has advanced its military capabilities as Taiwan concerns grow",
           "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/us-envoy-date-syria-israel-talks-pushes-constructive-139253776",
-          "published_at": "06:52"
+          "url": "https://abcnews.com/International/wireStory/pentagon-china-advanced-military-capabilities-concerns-grow-taiwan-139255929",
+          "published_at": "13:30"
         },
         {
-          "title": "US envoy says there's no date yet for next Syria-Israel talks as he pushes for constructive dialogue",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN1NFcUJMSGJiZ0htLWJiVlNfejZtTGd3al9tNUp1Y0gxSnIyQURxeWRaN0drbkE5anp0NFNYUzdSUG8zZkxUcFVZbzNWNFMxN2FydkgyYVBfUWJWcXF0SkV0UFBEUUxkbDVoNUpRUU5hS291YTFKVnlGUTQ1Z1Z2MnBHMlNpeXNkcms0TU9RR2plSlZkUGx2aUZzV0xSaGZxem5hRGgxY1FmQzBSR2lmZnNTdlJCZW04Rlo4?oc=5",
-          "published_at": "05:00"
+          "title": "Stark Pentagon warning reveals China is actively training to crush Taiwan and keep the US military out",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/asia/china/china-military-taiwan-pentagon-report-b3110062.html",
+          "published_at": "11:21"
         }
       ]
     },
     {
-      "id": "world-322",
-      "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets",
-      "title_en": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets",
+      "id": "world-188",
+      "title": "Goalkeeper, baby son, mum and nanny die in fatal speedboat accident",
+      "title_en": "Goalkeeper, baby son, mum and nanny die in fatal speedboat accident",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/russian-s-400-systems-no-longer-in-turkey-defence-ministry-101798621562429.html",
-      "category": "유럽",
-      "primary_source": "Hindustan Times",
-      "excerpt": "US President Donald Trump has repeatedly signalled his willingness to allow Turkey back into its fighter jet programme should it manage to offload the S-400s.",
-      "excerpt_en": "US President Donald Trump has repeatedly signalled his willingness to allow Turkey back into its fighter jet programme should it manage to offload the S-400s.",
-      "excerpt_source": "Euronews",
-      "excerpt_url": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Euronews",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2026-12-30T09:09:48+09:00",
-      "latest_published_at": "2026-12-30T09:57:02+09:00",
-      "articles": [
-        {
-          "title": "Turkey says all Russian S-400s have left the country, clearing key hurdle for F-35 jets",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/30/turkey-says-all-russian-s-400s-have-left-the-country-clearing-key-hurdle-for-f-35-jets",
-          "published_at": "09:57"
-        },
-        {
-          "title": "Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/russian-s-400-systems-no-longer-in-turkey-defence-ministry-101798621562429.html",
-          "published_at": "09:09"
-        }
-      ]
-    },
-    {
-      "id": "world-339",
-      "title": "Fidel Castro's daughter says Cuba's government needs to be \"pushed out\"",
-      "title_en": "Fidel Castro's daughter says Cuba's government needs to be \"pushed out\"",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
+      "title_url": "https://news.sky.com/story/santos-goalkeeper-diogenes-vinicius-da-silva-missing-after-fatal-boating-accident-13628615",
       "category": "기타",
-      "primary_source": "CBS News",
-      "excerpt": "In a broadcast exclusive, Alina Fernandez told CBS News she thinks this is the closest Cuba has been to freedom in 67 years, when her father rose to power.",
-      "excerpt_en": "In a broadcast exclusive, Alina Fernandez told CBS News she thinks this is the closest Cuba has been to freedom in 67 years, when her father rose to power.",
-      "excerpt_source": "CBS News",
-      "excerpt_url": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
+      "primary_source": "Sky News",
+      "excerpt": "Santos goalkeeper Diogenes Vinicius da Silva has died in a boating accident that also claimed the lives of his mother, baby son and the boy's nanny, the football club has confirmed.",
+      "excerpt_en": "Santos goalkeeper Diogenes Vinicius da Silva has died in a boating accident that also claimed the lives of his mother, baby son and the boy's nanny, the football club has confirmed.",
+      "excerpt_source": "Sky News",
+      "excerpt_url": "https://news.sky.com/story/santos-goalkeeper-diogenes-vinicius-da-silva-missing-after-fatal-boating-accident-13628615",
       "translation_status": "failed",
-      "score": 53,
+      "score": 51,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
+        "major_score": 10,
+        "breaking_score": 4,
         "time_score": 2,
-        "raw75": 40
+        "raw75": 38
       },
       "area_value": 2,
       "article_count": 2,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "CBS News",
-        "Hindustan Times"
+        "Channel News Asia",
+        "Sky News"
       ],
-      "first_published_at": "2026-12-30T00:20:30+09:00",
-      "latest_published_at": "2026-12-30T03:18:35+09:00",
+      "first_published_at": "2026-12-30T11:19:00+09:00",
+      "latest_published_at": "2026-12-30T12:53:31+09:00",
       "articles": [
         {
-          "title": "Fidel Castro's exiled daughter says Cuban government needs to be ‘pushed out’",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/fidel-castros-exiled-daughter-alina-fernandez-says-cuban-government-needs-to-be-pushed-out-101798599254726.html",
-          "published_at": "03:18"
+          "title": "Santos goalkeeper Diogenes found dead after speedboat accident",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/sport/santos-goalkeeper-diogenes-found-dead-after-speedboat-accident-6743251",
+          "published_at": "12:53"
         },
         {
-          "title": "Fidel Castro's daughter says Cuba's government needs to be \"pushed out\"",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
-          "published_at": "00:20"
-        }
-      ]
-    },
-    {
-      "id": "world-357",
-      "title": "The Wire cast disheartened, frustrated after police called during reunion photo shoot with 4 Black actors",
-      "title_en": "The Wire cast disheartened, frustrated after police called during reunion photo shoot with 4 Black actors",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.cbc.ca/news/entertainment/the-wire-photo-shoot-police-called-9.7476383?cmp=rss",
-      "category": "기타",
-      "primary_source": "CBC",
-      "excerpt": "Actors from the hit TV show The Wire were posing for a photo shoot when the police were called on them — and the incident has Julito McCullum speaking up about negative perceptions about Black men.",
-      "excerpt_en": "Actors from the hit TV show The Wire were posing for a photo shoot when the police were called on them — and the incident has Julito McCullum speaking up about negative perceptions about Black men.",
-      "excerpt_source": "CBC",
-      "excerpt_url": "https://www.cbc.ca/news/entertainment/the-wire-photo-shoot-police-called-9.7476383?cmp=rss",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "CBC",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2026-12-29T18:10:00+09:00",
-      "latest_published_at": "2026-12-30T09:18:04+09:00",
-      "articles": [
-        {
-          "title": "Woman faces backlash for calling cops over ‘The Wire’ cast's Season 4 reunion photoshoot",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/who-is-lindsey-k-gruenberg-woman-faces-backlash-for-calling-cops-over-the-wire-casts-season-4-reunion-photoshoot-101798619166015.html",
-          "published_at": "09:18"
-        },
-        {
-          "title": "The Wire cast disheartened, frustrated after police called during reunion photo shoot with 4 Black actors",
-          "source_name": "CBC",
-          "url": "https://www.cbc.ca/news/entertainment/the-wire-photo-shoot-police-called-9.7476383?cmp=rss",
-          "published_at": "18:10"
-        }
-      ]
-    },
-    {
-      "id": "world-150",
-      "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-      "title_en": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-      "category": "아시아",
-      "primary_source": "NPR",
-      "excerpt": "The selection of a new Bogd Gegeen – the Mongolian leader of Tibetan Buddhism – in a centuries-old rite was supported by the Dalai Lama, stoking tensions with China.",
-      "excerpt_en": "The selection of a new Bogd Gegeen – the Mongolian leader of Tibetan Buddhism – in a centuries-old rite was supported by the Dalai Lama, stoking tensions with China.",
-      "excerpt_source": "Sydney Morning Herald",
-      "excerpt_url": "https://www.smh.com.au/world/asia/mongolia-enthrones-11-year-old-boy-as-its-new-spiritual-leader-20261230-p61p9n.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "NPR",
-        "Sydney Morning Herald"
-      ],
-      "first_published_at": "2026-12-29T17:36:55+09:00",
-      "latest_published_at": "2026-12-29T19:28:22+09:00",
-      "articles": [
-        {
-          "title": "An 11-year-old boy has just been enthroned as this country’s new spiritual leader",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/asia/mongolia-enthrones-11-year-old-boy-as-its-new-spiritual-leader-20261230-p61p9n.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "19:28"
-        },
-        {
-          "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-          "source_name": "NPR",
-          "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
-          "published_at": "17:36"
+          "title": "Goalkeeper, baby son, mum and nanny die in fatal speedboat accident",
+          "source_name": "Sky News",
+          "url": "https://news.sky.com/story/santos-goalkeeper-diogenes-vinicius-da-silva-missing-after-fatal-boating-accident-13628615",
+          "published_at": "11:19"
         }
       ]
     }
