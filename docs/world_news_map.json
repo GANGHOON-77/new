@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "batch_time": "00:00",
+  "batch_time": "06:00",
   "timezone": "Asia/Seoul",
   "batch_slots": [
     "00:00",
@@ -8,23 +8,98 @@
     "12:00",
     "18:00"
   ],
-  "updated_at": "2027-01-01T01:08:23.391130+09:00",
+  "updated_at": "2027-01-01T06:54:01.118158+09:00",
   "score_version": "world-0.1",
   "clustering_method": "tfidf_word1-2gram_greedy_centroid(en)",
   "translation_engine": "deep-translator(google)",
   "view_mode": "world",
   "source_count_total": 26,
-  "article_count_total": 522,
-  "cluster_count_total": 418,
+  "article_count_total": 516,
+  "cluster_count_total": 417,
   "clusters": [
     {
-      "id": "world-15",
-      "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
-      "title_en": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
+      "id": "world-85",
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "title_en": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
       "title_source": "earliest_pick",
-      "title_url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
+      "title_url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+      "category": "유럽",
+      "primary_source": "NPR",
+      "excerpt": "Russia and Ukraine have exchanged more than a thousand prisoners in two days, but are accusing each other of violating a holiday ceasefire the United States helped negotiate. NBC News' Daniele Hamamdj",
+      "excerpt_en": "Russia and Ukraine have exchanged more than a thousand prisoners in two days, but are accusing each other of violating a holiday ceasefire the United States helped negotiate. NBC News' Daniele Hamamdj",
+      "excerpt_source": "NBC News",
+      "excerpt_url": "https://www.nbcnews.com/video/russia-and-ukraine-exchange-prisoners-but-accuse-each-other-of-violating-ceasefire-276148805625",
+      "translation_status": "failed",
+      "score": 95,
+      "score_breakdown": {
+        "article_score": 25,
+        "diversity_score": 20,
+        "major_score": 15,
+        "breaking_score": 9,
+        "time_score": 2,
+        "raw75": 71
+      },
+      "area_value": 6,
+      "article_count": 6,
+      "syndicated_count": 0,
+      "source_count": 6,
+      "sources": [
+        "ABC News",
+        "AP News",
+        "CBC",
+        "CBS News",
+        "NBC News",
+        "NPR"
+      ],
+      "first_published_at": "2026-12-31T09:56:52+09:00",
+      "latest_published_at": "2026-12-31T17:40:00+09:00",
+      "articles": [
+        {
+          "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+          "published_at": "17:40"
+        },
+        {
+          "title": "Russia and Ukraine exchange prisoners but accuse each other of violating ceasefire",
+          "source_name": "NBC News",
+          "url": "https://www.nbcnews.com/video/russia-and-ukraine-exchange-prisoners-but-accuse-each-other-of-violating-ceasefire-276148805625",
+          "published_at": "17:08"
+        },
+        {
+          "title": "Russia and Ukraine swap more prisoners as New Year's ceasefire starts",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/video/russia-and-ukraine-swap-more-prisoners-as-new-years-ceasefire-starts/",
+          "published_at": "14:34"
+        },
+        {
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
+          "published_at": "13:06"
+        },
+        {
+          "title": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
+          "source_name": "CBC",
+          "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss",
+          "published_at": "12:35"
+        },
+        {
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+          "source_name": "NPR",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+          "published_at": "09:56"
+        }
+      ]
+    },
+    {
+      "id": "world-28",
+      "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
+      "title_en": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
+      "title_source": "earliest_pick",
+      "title_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0kwTGpOdXFlVElLOHZtUHdrd0RWREFER2hEWXkzZG93TTYtRy0tOGdWenlkV1FwS0dNcnZkRkVnNkJpZkVIblc3RHVwY3gwSnUzUzdKWXNwTS1iTEE3ZWNQUEQwYUIxc0psUU9EQWlEQThaakhMUFlqai1yUUNmTHJibnRqRGY5T3c3aDZIbXdkb0I1M3BXSUo0T3F4R24zNHZ2UQ?oc=5",
       "category": "기타",
-      "primary_source": "Al Jazeera",
+      "primary_source": "AP News",
       "excerpt": "A man suspected of posting racist threats on social media shot dead a nine-year-old Roma girl in a village in western Hungary, Prime Minister Peter Magyar said on Thursday, describing the attack as “i",
       "excerpt_en": "A man suspected of posting racist threats on social media shot dead a nine-year-old Roma girl in a village in western Hungary, Prime Minister Peter Magyar said on Thursday, describing the attack as “i",
       "excerpt_source": "SCMP",
@@ -39,21 +114,40 @@
         "time_score": 3,
         "raw75": 70
       },
-      "area_value": 6,
-      "article_count": 6,
+      "area_value": 8,
+      "article_count": 8,
       "syndicated_count": 0,
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
         "ABC News",
-        "Al Jazeera",
+        "AP News",
         "DW",
         "Euronews",
+        "Hindustan Times",
         "Reuters",
         "SCMP"
       ],
-      "first_published_at": "2026-12-31T11:28:13+09:00",
-      "latest_published_at": "2026-12-31T13:45:00+09:00",
+      "first_published_at": "2026-12-31T10:54:00+09:00",
+      "latest_published_at": "2026-12-31T19:56:13+09:00",
       "articles": [
+        {
+          "title": "Man kills 9-year-old Roma girl in Hungary shooting, shocking nation",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVVwTXRMNGxTV0U5dGVxbHpaN1lRNEcxTkUxWF9yeEdQdUI5MkR3WG9ub1g0S0lwOUZXYjlrUmhLQXJVdkw1d2pwM3VBSWdRa2NWM1ZTMG1lMUdZbGhzVnlRcmk3cE40eElvMDRkemtacTE1UnFZS2FORnVEZmtIN3RKZk5nUXpWNkxtUTNmY0ZEMDBPNXBIWDhvaDI?oc=5",
+          "published_at": "19:56"
+        },
+        {
+          "title": "Hungarian police to probe possible racist motive in fatal shooting of Roma girl",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/hungarian-police-probe-racist-motive-fatal-shooting-9-139285524",
+          "published_at": "19:09"
+        },
+        {
+          "title": "Hungarian police to probe possible racist motive in fatal shooting of 9-year-old Roma girl",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/hungarian-police-to-probe-possible-racist-motive-in-fatal-shooting-of-9-year-old-roma-girl-101798743836717.html",
+          "published_at": "19:03"
+        },
         {
           "title": "Hungary: Man shoots dead 9-year-old Roma girl",
           "source_name": "DW",
@@ -79,21 +173,83 @@
           "published_at": "12:34"
         },
         {
-          "title": "Man shoots dead 9-year-old Roma girl in Hungary, shocking nation",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVVwTXRMNGxTV0U5dGVxbHpaN1lRNEcxTkUxWF9yeEdQdUI5MkR3WG9ub1g0S0lwOUZXYjlrUmhLQXJVdkw1d2pwM3VBSWdRa2NWM1ZTMG1lMUdZbGhzVnlRcmk3cE40eElvMDRkemtacTE1UnFZS2FORnVEZmtIN3RKZk5nUXpWNkxtUTNmY0ZEMDBPNXBIWDhvaDI?oc=5",
-          "published_at": "12:02"
-        },
-        {
-          "title": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
-          "published_at": "11:28"
+          "title": "Man fatally shoots 9-year-old Roma girl in Hungary after alleged racist threats",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0kwTGpOdXFlVElLOHZtUHdrd0RWREFER2hEWXkzZG93TTYtRy0tOGdWenlkV1FwS0dNcnZkRkVnNkJpZkVIblc3RHVwY3gwSnUzUzdKWXNwTS1iTEE3ZWNQUEQwYUIxc0psUU9EQWlEQThaakhMUFlqai1yUUNmTHJibnRqRGY5T3c3aDZIbXdkb0I1M3BXSUo0T3F4R24zNHZ2UQ?oc=5",
+          "published_at": "10:54"
         }
       ]
     },
     {
-      "id": "world-83",
+      "id": "world-36",
+      "title": "US intelligence has not found that Cuba is developing missiles cited by President Trump: Report",
+      "title_en": "US intelligence has not found that Cuba is developing missiles cited by President Trump: Report",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-president-donald-trump-report-101798697172779.html",
+      "category": "중동",
+      "primary_source": "Hindustan Times",
+      "excerpt": "Meanwhile, American intelligence assessments have not determined that Cuba is developing missiles that can hit the US – a key justification for Donald Trump’s attack this week.",
+      "excerpt_en": "Meanwhile, American intelligence assessments have not determined that Cuba is developing missiles that can hit the US – a key justification for Donald Trump’s attack this week.",
+      "excerpt_source": "Sydney Morning Herald",
+      "excerpt_url": "https://www.smh.com.au/world/north-america/we-are-ready-for-war-iran-warns-of-middle-east-wide-conflict-as-trump-mulls-new-strikes-20270101-p61plc.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "translation_status": "failed",
+      "score": 89,
+      "score_breakdown": {
+        "article_score": 22,
+        "diversity_score": 20,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 67
+      },
+      "area_value": 5,
+      "article_count": 5,
+      "syndicated_count": 0,
+      "source_count": 5,
+      "sources": [
+        "Channel News Asia",
+        "Hindustan Times",
+        "Reuters",
+        "Sydney Morning Herald",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-31T06:12:02+09:00",
+      "latest_published_at": "2026-12-31T21:45:37+09:00",
+      "articles": [
+        {
+          "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/us-intelligence-has-not-found-cuba-developing-missiles-cited-trump-sources-say-6744316",
+          "published_at": "21:45"
+        },
+        {
+          "title": "‘We are ready for war’: Iran warns of Middle East-wide conflict as Trump mulls new strikes",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/north-america/we-are-ready-for-war-iran-warns-of-middle-east-wide-conflict-as-trump-mulls-new-strikes-20270101-p61plc.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "21:14"
+        },
+        {
+          "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+          "published_at": "19:19"
+        },
+        {
+          "title": "US intelligence shreds Trump’s claim that Cuba is building missiles: report",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/us-intelligence-trump-cuba-missiles-b3110517.html",
+          "published_at": "10:36"
+        },
+        {
+          "title": "US intelligence has not found that Cuba is developing missiles cited by President Trump: Report",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-president-donald-trump-report-101798697172779.html",
+          "published_at": "06:12"
+        }
+      ]
+    },
+    {
+      "id": "world-82",
       "title": "23 killed, 25 others injured in tour bus crash on highway in Turkey",
       "title_en": "23 killed, 25 others injured in tour bus crash on highway in Turkey",
       "title_source": "earliest_pick",
@@ -105,25 +261,24 @@
       "excerpt_source": "SCMP",
       "excerpt_url": "https://www.scmp.com/news/world/europe/article/3379923/tour-bus-plunges-icy-highway-turkey-killing-23",
       "translation_status": "failed",
-      "score": 89,
+      "score": 88,
       "score_breakdown": {
         "article_score": 25,
         "diversity_score": 20,
         "major_score": 15,
         "breaking_score": 4,
-        "time_score": 3,
-        "raw75": 67
+        "time_score": 2,
+        "raw75": 66
       },
-      "area_value": 8,
-      "article_count": 8,
+      "area_value": 7,
+      "article_count": 7,
       "syndicated_count": 0,
-      "source_count": 8,
+      "source_count": 7,
       "sources": [
         "ABC News",
         "AP News",
         "Bangkok Post",
         "CBC",
-        "Channel News Asia",
         "France24",
         "Hindustan Times",
         "SCMP"
@@ -136,12 +291,6 @@
           "source_name": "France24",
           "url": "https://www.france24.com/en/video/20261231-bus-crash-on-highway-in-northeast-turkey-kills-23-people",
           "published_at": "13:54"
-        },
-        {
-          "title": "New Year tour bus crash in Türkiye kills 23",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/turkiye-new-year-bus-crash-23-killed-6744861",
-          "published_at": "13:01"
         },
         {
           "title": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
@@ -182,233 +331,17 @@
       ]
     },
     {
-      "id": "world-114",
-      "title": "Updates: Avalanche in Indian-administered Kashmir kills at least 65 people",
-      "title_en": "Updates: Avalanche in Indian-administered Kashmir kills at least 65 people",
+      "id": "world-99",
+      "title": "Al Jazeera says cameraman killed in drone attack on hotel in Sudan",
+      "title_en": "Al Jazeera says cameraman killed in drone attack on hotel in Sudan",
       "title_source": "earliest_pick",
-      "title_url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-      "category": "아시아",
-      "primary_source": "Al Jazeera",
-      "excerpt": "At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported on Thursday when survivors managed to reach a network signal and seek help, Indi",
-      "excerpt_en": "At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported on Thursday when survivors managed to reach a network signal and seek help, Indi",
-      "excerpt_source": "CBC",
-      "excerpt_url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
-      "translation_status": "failed",
-      "score": 89,
-      "score_breakdown": {
-        "article_score": 25,
-        "diversity_score": 20,
-        "major_score": 15,
-        "breaking_score": 4,
-        "time_score": 3,
-        "raw75": 67
-      },
-      "area_value": 7,
-      "article_count": 7,
-      "syndicated_count": 0,
-      "source_count": 6,
-      "sources": [
-        "ABC News",
-        "Al Jazeera",
-        "CBC",
-        "CBS News",
-        "NPR",
-        "Sydney Morning Herald"
-      ],
-      "first_published_at": "2026-12-31T09:03:59+09:00",
-      "latest_published_at": "2026-12-31T13:28:38+09:00",
-      "articles": [
-        {
-          "title": "Dozens killed after avalanche buries village in Kashmir",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
-          "published_at": "13:28"
-        },
-        {
-          "title": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140",
-          "published_at": "13:22"
-        },
-        {
-          "title": "Avalanche kills at least 65 people in India's Kashmir region",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-          "published_at": "11:28"
-        },
-        {
-          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-          "source_name": "NPR",
-          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-          "published_at": "11:13"
-        },
-        {
-          "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
-          "source_name": "CBC",
-          "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
-          "published_at": "10:43"
-        },
-        {
-          "title": "Dozens of people killed in avalanche in Indian Kashmir",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/asia/around-60-feared-killed-in-avalanche-in-indian-kashmir-20261231-p61pkr.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "09:10"
-        },
-        {
-          "title": "Updates: Avalanche in Indian-administered Kashmir kills at least 65 people",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-          "published_at": "09:03"
-        }
-      ]
-    },
-    {
-      "id": "world-85",
-      "title": "Trump formally notifies Congress of Cuba strikes, says attack targeted drone facility to protect US interests",
-      "title_en": "Trump formally notifies Congress of Cuba strikes, says attack targeted drone facility to protect US interests",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/trump-formally-notifies-congress-of-cuba-strikes-says-attack-targeted-drone-facility-to-protect-us-interests-101798665744063.html",
-      "category": "미국",
+      "title_url": "https://www.hindustantimes.com/world-news/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan-ethiopia-101798695125788.html",
+      "category": "중동",
       "primary_source": "Hindustan Times",
-      "excerpt": "The US president said Secretary of State Marco Rubio had been “dispatched to deliver our terms” to the Cuban government.",
-      "excerpt_en": "The US president said Secretary of State Marco Rubio had been “dispatched to deliver our terms” to the Cuban government.",
-      "excerpt_source": "Sydney Morning Herald",
-      "excerpt_url": "https://www.smh.com.au/world/north-america/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned-20261231-p61pj6.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "translation_status": "failed",
-      "score": 88,
-      "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 20,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 66
-      },
-      "area_value": 4,
-      "article_count": 4,
-      "syndicated_count": 0,
-      "source_count": 4,
-      "sources": [
-        "AP News",
-        "Hindustan Times",
-        "Sydney Morning Herald",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-30T22:44:23+09:00",
-      "latest_published_at": "2026-12-31T10:13:38+09:00",
-      "articles": [
-        {
-          "title": "Trump formally notifies Congress of Havana airstrikes, calling action ‘limited’ and ‘measured’ in letter",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-letter-congress-cuba-airstrikes-b3110569.html",
-          "published_at": "10:13"
-        },
-        {
-          "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNmUGZnNV9DQjlPWDZjTEJaWF9uRlNIcHVMckV4bWdBWnBfNDE1a2Jxa21WYVg5bTItYkZoZUhjLWNHODRPTnhfUkVMLUNoOUk3LWozaFVuTnU5ZEZtb0Vvd20xTUJXV1dOalBWdVJBM2xkMjlkOGxpMHk5M0ZqbktiYlAyWXBYX01adlVnUQ?oc=5",
-          "published_at": "04:35"
-        },
-        {
-          "title": "Trump formally notifies Congress of Cuba strikes, calls attack ‘limited, measured, planned’",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/north-america/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned-20261231-p61pj6.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "03:02"
-        },
-        {
-          "title": "Trump formally notifies Congress of Cuba strikes, says attack targeted drone facility to protect US interests",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-formally-notifies-congress-of-cuba-strikes-says-attack-targeted-drone-facility-to-protect-us-interests-101798665744063.html",
-          "published_at": "22:44"
-        }
-      ]
-    },
-    {
-      "id": "world-33",
-      "title": "Trump administration to impose 15% tariff on refined copper imports from January 1",
-      "title_en": "Trump administration to impose 15% tariff on refined copper imports from January 1",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/trump-administration-to-impose-15-tariff-on-refined-copper-imports-from-january-1-101798692051921.html",
-      "category": "미국",
-      "primary_source": "Hindustan Times",
-      "excerpt": "US President Donald Trump has imposed a 15 per cent tariff on refined copper imports starting January 1, 2027, a move that sent copper prices soaring. Copper is a key component in electronics as well ",
-      "excerpt_en": "US President Donald Trump has imposed a 15 per cent tariff on refined copper imports starting January 1, 2027, a move that sent copper prices soaring. Copper is a key component in electronics as well ",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
-      "translation_status": "failed",
-      "score": 85,
-      "score_breakdown": {
-        "article_score": 25,
-        "diversity_score": 20,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 64
-      },
-      "area_value": 6,
-      "article_count": 6,
-      "syndicated_count": 0,
-      "source_count": 5,
-      "sources": [
-        "Channel News Asia",
-        "Hindustan Times",
-        "Reuters",
-        "SCMP",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-31T04:49:39+09:00",
-      "latest_published_at": "2026-12-31T13:24:22+09:00",
-      "articles": [
-        {
-          "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5",
-          "published_at": "13:24"
-        },
-        {
-          "title": "Trump hits refined copper imports with 15% tariff",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-          "published_at": "12:53"
-        },
-        {
-          "title": "Trump slaps 15% tariff on copper imports",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
-          "published_at": "10:31"
-        },
-        {
-          "title": "Trump hits refined copper imports with 15% tariff",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/trump-15-cent-import-duty-refined-copper-jan-1-6744571",
-          "published_at": "10:28"
-        },
-        {
-          "title": "Trump slaps 15% tariff on refined copper starting tomorrow in ‘New Year’s Eve ambush’",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-refined-copper-import-tariffs-b3110514.html",
-          "published_at": "08:15"
-        },
-        {
-          "title": "Trump administration to impose 15% tariff on refined copper imports from January 1",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/trump-administration-to-impose-15-tariff-on-refined-copper-imports-from-january-1-101798692051921.html",
-          "published_at": "04:49"
-        }
-      ]
-    },
-    {
-      "id": "world-242",
-      "title": "Russia, Ukraine exchange 700 prisoners of war ahead of New Year ceasefire",
-      "title_en": "Russia, Ukraine exchange 700 prisoners of war ahead of New Year ceasefire",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/russia-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-ceasefire-101798659097118.html",
-      "category": "유럽",
-      "primary_source": "Hindustan Times",
-      "excerpt": "A New Year's holiday ceasefire between Russia and Ukraine took effect on Wednesday night. Also on Wednesday, another U.S.-brokered prisoner swap sent hundreds more soldiers from each side home. Leigh ",
-      "excerpt_en": "A New Year's holiday ceasefire between Russia and Ukraine took effect on Wednesday night. Also on Wednesday, another U.S.-brokered prisoner swap sent hundreds more soldiers from each side home. Leigh ",
-      "excerpt_source": "CBS News",
-      "excerpt_url": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
+      "excerpt": "Eltayib Hassan was in his room at the Al-Rabwa hotel when it was hit by a succession of drones, the Qatari broadcaster reported.",
+      "excerpt_en": "Eltayib Hassan was in his room at the Al-Rabwa hotel when it was hit by a succession of drones, the Qatari broadcaster reported.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan-ethiopia-101798695125788.html",
       "translation_status": "failed",
       "score": 83,
       "score_breakdown": {
@@ -419,52 +352,46 @@
         "time_score": 3,
         "raw75": 62
       },
-      "area_value": 5,
-      "article_count": 5,
+      "area_value": 4,
+      "article_count": 4,
       "syndicated_count": 0,
       "source_count": 3,
       "sources": [
-        "CBS News",
-        "Hindustan Times",
-        "Sky News"
+        "Al Jazeera",
+        "BBC",
+        "Hindustan Times"
       ],
-      "first_published_at": "2026-12-30T21:47:10+09:00",
-      "latest_published_at": "2026-12-31T15:02:57+09:00",
+      "first_published_at": "2026-12-31T05:39:34+09:00",
+      "latest_published_at": "2026-12-31T21:17:56+09:00",
       "articles": [
         {
-          "title": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
-          "published_at": "15:02"
+          "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+          "published_at": "21:17"
         },
         {
-          "title": "New Year ceasefire between Russia and Ukraine takes effect",
-          "source_name": "Sky News",
-          "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
-          "published_at": "02:02"
+          "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+          "published_at": "16:12"
         },
         {
-          "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
-          "published_at": "00:56"
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+          "published_at": "10:52"
         },
         {
-          "title": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
-          "published_at": "00:36"
-        },
-        {
-          "title": "Russia, Ukraine exchange 700 prisoners of war ahead of New Year ceasefire",
+          "title": "Al Jazeera says cameraman killed in drone attack on hotel in Sudan",
           "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/russia-ukraine-exchange-700-prisoners-of-war-ahead-of-new-year-ceasefire-101798659097118.html",
-          "published_at": "21:47"
+          "url": "https://www.hindustantimes.com/world-news/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan-ethiopia-101798695125788.html",
+          "published_at": "05:39"
         }
       ]
     },
     {
-      "id": "world-32",
+      "id": "world-47",
       "title": "Trump signs legislation to ban Chinese cars through at least 2042",
       "title_en": "Trump signs legislation to ban Chinese cars through at least 2042",
       "title_source": "earliest_pick",
@@ -485,12 +412,11 @@
         "time_score": 2,
         "raw75": 60
       },
-      "area_value": 5,
-      "article_count": 5,
+      "area_value": 4,
+      "article_count": 4,
       "syndicated_count": 0,
-      "source_count": 5,
+      "source_count": 4,
       "sources": [
-        "ABC News Australia",
         "BBC",
         "Hindustan Times",
         "Reuters",
@@ -518,12 +444,6 @@
           "published_at": "07:20"
         },
         {
-          "title": "US bans Chinese cars until at least 2042",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260",
-          "published_at": "06:51"
-        },
-        {
           "title": "Trump signs legislation to ban Chinese cars through at least 2042",
           "source_name": "Hindustan Times",
           "url": "https://www.hindustantimes.com/world-news/us-news/donald-trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-101798689323859.html",
@@ -532,76 +452,69 @@
       ]
     },
     {
-      "id": "world-132",
-      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-      "title_en": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "id": "world-2",
+      "title": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes",
+      "title_en": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes",
       "title_source": "earliest_pick",
-      "title_url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-      "category": "유럽",
-      "primary_source": "NPR",
-      "excerpt": "Russia and Ukraine began a 48-hour ceasefire Thursday to mark the new year and swapped 700 more prisoners of war as part of the largest exchange since Moscow began its all-out invasion of its neighbou",
-      "excerpt_en": "Russia and Ukraine began a 48-hour ceasefire Thursday to mark the new year and swapped 700 more prisoners of war as part of the largest exchange since Moscow began its all-out invasion of its neighbou",
-      "excerpt_source": "CBC",
-      "excerpt_url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss",
+      "title_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5",
+      "category": "아시아",
+      "primary_source": "Reuters",
+      "excerpt": "Army reported 18 soldiers and 23 militants killed during clashes and operations in Noshki, Balochistan. In Khyber Pakhtunkhwa, forces killed 22 TTP militants, while five army personnel died in fightin",
+      "excerpt_en": "Army reported 18 soldiers and 23 militants killed during clashes and operations in Noshki, Balochistan. In Khyber Pakhtunkhwa, forces killed 22 TTP militants, while five army personnel died in fightin",
+      "excerpt_source": "Times of India",
+      "excerpt_url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-army-says-18-soldiers-killed-in-militant-attack-in-balochistan/articleshow/137205661.cms",
       "translation_status": "failed",
-      "score": 79,
+      "score": 77,
       "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 20,
-        "major_score": 5,
-        "breaking_score": 9,
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 15,
+        "breaking_score": 7,
         "time_score": 3,
-        "raw75": 59
+        "raw75": 58
       },
-      "area_value": 4,
-      "article_count": 4,
+      "area_value": 3,
+      "article_count": 3,
       "syndicated_count": 0,
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
-        "ABC News",
-        "CBC",
-        "CBS News",
-        "NPR"
+        "DW",
+        "Reuters",
+        "Times of India"
       ],
-      "first_published_at": "2026-12-31T09:56:52+09:00",
-      "latest_published_at": "2026-12-31T14:34:13+09:00",
+      "first_published_at": "2026-12-31T16:31:59+09:00",
+      "latest_published_at": "2026-12-31T21:01:00+09:00",
       "articles": [
         {
-          "title": "Russia and Ukraine swap more prisoners as New Year's ceasefire starts",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/video/russia-and-ukraine-swap-more-prisoners-as-new-years-ceasefire-starts/",
-          "published_at": "14:34"
+          "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+          "source_name": "DW",
+          "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "21:01"
         },
         {
-          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
-          "published_at": "13:06"
+          "title": "45 militants, 23 Pak soldiers killed in clashes in Balochistan and Khyber Pakhtunkhwa",
+          "source_name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/pakistan/pakistan-army-says-18-soldiers-killed-in-militant-attack-in-balochistan/articleshow/137205661.cms",
+          "published_at": "16:33"
         },
         {
-          "title": "Russia and Ukraine enter 2-day New Year's ceasefire, swap hundreds more prisoners",
-          "source_name": "CBC",
-          "url": "https://www.cbc.ca/news/world/russia-ukraine-war-new-year-ceasefire-prisoner-swap-9.7477906?cmp=rss",
-          "published_at": "12:35"
-        },
-        {
-          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-          "source_name": "NPR",
-          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-          "published_at": "09:56"
+          "title": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5",
+          "published_at": "16:31"
         }
       ]
     },
     {
-      "id": "world-31",
+      "id": "world-50",
       "title": "US embassy says Americans in Cuba should consider departing the island",
       "title_en": "US embassy says Americans in Cuba should consider departing the island",
       "title_source": "earliest_pick",
       "title_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXpEOU1CdW9XYUpYZkpSRE1JaHVyLXhHNjVCY1R3eFB2ME53elpqY3FTVUZSOFJmQUNOMWRRR21aLUVKTDRUZlUtVUJDX3ZHM0RuUW9Ya2s5d19nSlc2MGMtUnRnWjlZZnJwV2o3OTFZa3UwWVcydC1rTDZDSF92ZzNhMlg1NTlvbURZQy1rTlJBb1RRX09adUtIRjdrSG83eTFPYWVaRjRDRXM3?oc=5",
       "category": "미국",
       "primary_source": "Reuters",
-      "excerpt": "\"All Americans in Cuba should limit their visibility in public spaces and consider sheltering in place,\" the US embassy said in a security alert",
-      "excerpt_en": "\"All Americans in Cuba should limit their visibility in public spaces and consider sheltering in place,\" the US embassy said in a security alert",
+      "excerpt": "‘All Americans in Cuba should limit their visibility in public spaces and consider sheltering in place,’ the US embassy said in a security alert",
+      "excerpt_en": "‘All Americans in Cuba should limit their visibility in public spaces and consider sheltering in place,’ the US embassy said in a security alert",
       "excerpt_source": "The Independent",
       "excerpt_url": "https://www.independent.co.uk/news/world/americas/us-politics/us-embassy-cuba-trump-strikes-b3110533.html",
       "translation_status": "failed",
@@ -624,13 +537,13 @@
         "The Independent"
       ],
       "first_published_at": "2026-12-31T04:32:35+09:00",
-      "latest_published_at": "2026-12-31T09:03:34+09:00",
+      "latest_published_at": "2026-12-31T16:34:48+09:00",
       "articles": [
         {
-          "title": "US Embassy urges Americans to consider fleeing Cuba as thousands stranded by Trump strikes",
+          "title": "US embassy urges Americans to consider fleeing Cuba as thousands stranded by Trump strikes",
           "source_name": "The Independent",
           "url": "https://www.independent.co.uk/news/world/americas/us-politics/us-embassy-cuba-trump-strikes-b3110533.html",
-          "published_at": "09:03"
+          "published_at": "16:34"
         },
         {
           "title": "US Embassy in Havana issues security alert, urges Americans in Cuba to limit public visibility and consider departure",
@@ -647,7 +560,61 @@
       ]
     },
     {
-      "id": "world-139",
+      "id": "world-84",
+      "title": "Trump formally notifies Congress of Cuba strikes, calls attack ‘limited, measured, planned’",
+      "title_en": "Trump formally notifies Congress of Cuba strikes, calls attack ‘limited, measured, planned’",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.smh.com.au/world/north-america/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned-20261231-p61pj6.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "category": "미국",
+      "primary_source": "Sydney Morning Herald",
+      "excerpt": "The US president said Secretary of State Marco Rubio had been “dispatched to deliver our terms” to the Cuban government.",
+      "excerpt_en": "The US president said Secretary of State Marco Rubio had been “dispatched to deliver our terms” to the Cuban government.",
+      "excerpt_source": "Sydney Morning Herald",
+      "excerpt_url": "https://www.smh.com.au/world/north-america/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned-20261231-p61pj6.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "translation_status": "failed",
+      "score": 76,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 57
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "AP News",
+        "Sydney Morning Herald",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-31T03:02:34+09:00",
+      "latest_published_at": "2026-12-31T10:13:38+09:00",
+      "articles": [
+        {
+          "title": "Trump formally notifies Congress of Havana airstrikes, calling action ‘limited’ and ‘measured’ in letter",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-letter-congress-cuba-airstrikes-b3110569.html",
+          "published_at": "10:13"
+        },
+        {
+          "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNmUGZnNV9DQjlPWDZjTEJaWF9uRlNIcHVMckV4bWdBWnBfNDE1a2Jxa21WYVg5bTItYkZoZUhjLWNHODRPTnhfUkVMLUNoOUk3LWozaFVuTnU5ZEZtb0Vvd20xTUJXV1dOalBWdVJBM2xkMjlkOGxpMHk5M0ZqbktiYlAyWXBYX01adlVnUQ?oc=5",
+          "published_at": "04:35"
+        },
+        {
+          "title": "Trump formally notifies Congress of Cuba strikes, calls attack ‘limited, measured, planned’",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/north-america/trump-formally-notifies-congress-of-cuba-strikes-calls-attack-limited-measured-planned-20261231-p61pj6.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "03:02"
+        }
+      ]
+    },
+    {
+      "id": "world-141",
       "title": "Trump weighing new round of major strikes against Iran",
       "title_en": "Trump weighing new round of major strikes against Iran",
       "title_source": "earliest_pick",
@@ -701,6 +668,60 @@
       ]
     },
     {
+      "id": "world-27",
+      "title": "Dozens of people killed in avalanche in Indian Kashmir",
+      "title_en": "Dozens of people killed in avalanche in Indian Kashmir",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.smh.com.au/world/asia/around-60-feared-killed-in-avalanche-in-indian-kashmir-20261231-p61pkr.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "category": "아시아",
+      "primary_source": "Sydney Morning Herald",
+      "excerpt": "At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported on Thursday, when survivors managed to reach a network signal and seek help, Ind",
+      "excerpt_en": "At least 65 people have been killed by a massive avalanche in a remote village in Indian Kashmir that was only reported on Thursday, when survivors managed to reach a network signal and seek help, Ind",
+      "excerpt_source": "CBC",
+      "excerpt_url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
+      "translation_status": "failed",
+      "score": 72,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 15,
+        "breaking_score": 4,
+        "time_score": 2,
+        "raw75": 54
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "CBC",
+        "Reuters",
+        "Sydney Morning Herald"
+      ],
+      "first_published_at": "2026-12-31T09:10:01+09:00",
+      "latest_published_at": "2026-12-31T12:53:28+09:00",
+      "articles": [
+        {
+          "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDAwc21qMlRfUEQxZ0ttb1Robjd3cDVENlZBZmYxbnVlS2pIZk5qODRfbGhGSU5nbWp3cXU3TkNoWENHMFMzY2xHMTZ2bG1pbDBNeWQ0c29iRUVkUHNEem1tREM3cmk1bHhScHNVTnoxdC1fRWtMM0RxNzd2cDN2UEszZUNXSnpiN251WkFUbzdRb2lJd1VVcW5Fa1k4NU5hcXN4ODVMZVYxWWNuY05OYmRFYUZET05xT04yay1YTQ?oc=5",
+          "published_at": "12:53"
+        },
+        {
+          "title": "At least 65 people killed in avalanche in Indian Kashmir amid worst snowfall in decades",
+          "source_name": "CBC",
+          "url": "https://www.cbc.ca/news/world/kashmir-avalanche-snow-people-killed-9.7477876?cmp=rss",
+          "published_at": "10:43"
+        },
+        {
+          "title": "Dozens of people killed in avalanche in Indian Kashmir",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/asia/around-60-feared-killed-in-avalanche-in-indian-kashmir-20261231-p61pkr.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "09:10"
+        }
+      ]
+    },
+    {
       "id": "world-75",
       "title": "California storms force Rose Parade delay as worst yet to come",
       "title_en": "California storms force Rose Parade delay as worst yet to come",
@@ -713,14 +734,14 @@
       "excerpt_source": "DW",
       "excerpt_url": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-xml-mrss",
       "translation_status": "failed",
-      "score": 73,
+      "score": 72,
       "score_breakdown": {
         "article_score": 22,
         "diversity_score": 15,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 55
+        "time_score": 1,
+        "raw75": 54
       },
       "area_value": 4,
       "article_count": 4,
@@ -761,61 +782,7 @@
       ]
     },
     {
-      "id": "world-293",
-      "title": "At least two dead in Ecuador military aircraft crash",
-      "title_en": "At least two dead in Ecuador military aircraft crash",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/ecuadorian-military-plane-overruns-runway-slams-into-buildings-and-bursts-into-flames-in-shocking-video-101798675861455.html",
-      "category": "기타",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Ecuador's Ministry of National Defense confirmed the Beechcraft King Air 350i crash in Cuenca Wednesday, the second crash there in under three months.",
-      "excerpt_en": "Ecuador's Ministry of National Defense confirmed the Beechcraft King Air 350i crash in Cuenca Wednesday, the second crash there in under three months.",
-      "excerpt_source": "Fox News",
-      "excerpt_url": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
-      "translation_status": "failed",
-      "score": 73,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 4,
-        "time_score": 3,
-        "raw75": 55
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "CBS News",
-        "Fox News",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2026-12-31T00:23:55+09:00",
-      "latest_published_at": "2026-12-31T14:55:24+09:00",
-      "articles": [
-        {
-          "title": "Military plane crashes into building in Ecuador, killing 2 airmen",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/ecuador-military-plane-crash-building-deaths/",
-          "published_at": "14:55"
-        },
-        {
-          "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
-          "source_name": "Fox News",
-          "url": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
-          "published_at": "01:25"
-        },
-        {
-          "title": "At least two dead in Ecuador military aircraft crash",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/ecuadorian-military-plane-overruns-runway-slams-into-buildings-and-bursts-into-flames-in-shocking-video-101798675861455.html",
-          "published_at": "00:23"
-        }
-      ]
-    },
-    {
-      "id": "world-268",
+      "id": "world-280",
       "title": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
       "title_en": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
       "title_source": "earliest_pick",
@@ -869,17 +836,17 @@
       ]
     },
     {
-      "id": "world-21",
-      "title": "US intelligence has not found that Cuba is developing missiles cited by President Trump: Report",
-      "title_en": "US intelligence has not found that Cuba is developing missiles cited by President Trump: Report",
+      "id": "world-77",
+      "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+      "title_en": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-president-donald-trump-report-101798697172779.html",
-      "category": "미국",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Intelligence assessments reportedly do not support a claim by President Donald Trump this week that Cuba is developing missiles that can hit the United States",
-      "excerpt_en": "Intelligence assessments reportedly do not support a claim by President Donald Trump this week that Cuba is developing missiles that can hit the United States",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/americas/us-politics/us-intelligence-trump-cuba-missiles-b3110517.html",
+      "title_url": "https://www.independent.co.uk/news/world/americas/donald-trump-chinese-west-palm-beach-bernie-moreno-iran-b3110668.html",
+      "category": "중동",
+      "primary_source": "The Independent",
+      "excerpt": "Trump has signed a law banning vehicles and certain automotive technology linked to China, Russia, Iran, North Korea from the US market for at least 15 years.",
+      "excerpt_en": "Trump has signed a law banning vehicles and certain automotive technology linked to China, Russia, Iran, North Korea from the US market for at least 15 years.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/trump-signs-bill-banning-chinese-vehicles-in-us-for-15-years-expands-restrictions-to-russia-iran-north-korea-101798737661778.html",
       "translation_status": "failed",
       "score": 69,
       "score_breakdown": {
@@ -895,153 +862,152 @@
       "syndicated_count": 0,
       "source_count": 3,
       "sources": [
+        "AP News",
         "Hindustan Times",
-        "Reuters",
         "The Independent"
       ],
-      "first_published_at": "2026-12-31T06:12:02+09:00",
-      "latest_published_at": "2026-12-31T14:22:13+09:00",
+      "first_published_at": "2026-12-31T13:08:18+09:00",
+      "latest_published_at": "2026-12-31T20:06:00+09:00",
       "articles": [
         {
-          "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
-          "published_at": "14:22"
-        },
-        {
-          "title": "US intelligence shreds Trump’s claim that Cuba is building missiles: report",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/us-intelligence-trump-cuba-missiles-b3110517.html",
-          "published_at": "10:36"
-        },
-        {
-          "title": "US intelligence has not found that Cuba is developing missiles cited by President Trump: Report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-president-donald-trump-report-101798697172779.html",
-          "published_at": "06:12"
-        }
-      ]
-    },
-    {
-      "id": "world-86",
-      "title": "Epstein report exposes 'societal failures' for not investigating abuse",
-      "title_en": "Epstein report exposes 'societal failures' for not investigating abuse",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.abc.net.au/news/2026-12-31/jeffrey-epstein-report-shows-law-enforcement-failures-new-mexico/107547176",
-      "category": "기타",
-      "primary_source": "ABC News Australia",
-      "excerpt": "A report by the New Mexico Survivors Truth Commission includes an unnamed woman’s allegation against Bill Clinton concerning abuse at Epstein’s Zorro Ranch.",
-      "excerpt_en": "A report by the New Mexico Survivors Truth Commission includes an unnamed woman’s allegation against Bill Clinton concerning abuse at Epstein’s Zorro Ranch.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/bill-clinton-denies-sexually-abusing-girl-at-epsteins-zorro-ranch-after-new-report-101798709331315.html",
-      "translation_status": "failed",
-      "score": 68,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 51
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "ABC News Australia",
-        "AP News",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2026-12-31T02:44:04+09:00",
-      "latest_published_at": "2026-12-31T09:37:09+09:00",
-      "articles": [
-        {
-          "title": "Bill Clinton denies sexually abusing girl at Epstein's Zorro Ranch after new report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/bill-clinton-denies-sexually-abusing-girl-at-epsteins-zorro-ranch-after-new-report-101798709331315.html",
-          "published_at": "09:37"
-        },
-        {
-          "title": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch",
+          "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
           "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZW1XTkgxcHpiQjBuVlA4LVdvXzRqS1BMZWVhSzh0VG1FRjA1RHhISm9Xa3BuanJFX2lUMFg2dmZfUHJDNktqZjA2c3FIVkFmelhYaTN3Y0llWnR6YmNTdUxtQTYtcUF6Z3c2S1hGNzNOUnBrMWs5WUtHMVB3Q3NaREhFVkFCTUpXcG5iNVIzUEpMVFlMLURwZzVKbUtMYlYxT0FrcjRvbnVnZWM?oc=5",
-          "published_at": "03:37"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
+          "published_at": "20:06"
         },
         {
-          "title": "Epstein report exposes 'societal failures' for not investigating abuse",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-31/jeffrey-epstein-report-shows-law-enforcement-failures-new-mexico/107547176",
-          "published_at": "02:44"
+          "title": "Trump signs bill banning Chinese vehicles in US for 15 years, expands restrictions to Russia, Iran, North Korea",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-signs-bill-banning-chinese-vehicles-in-us-for-15-years-expands-restrictions-to-russia-iran-north-korea-101798737661778.html",
+          "published_at": "18:24"
+        },
+        {
+          "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/donald-trump-chinese-west-palm-beach-bernie-moreno-iran-b3110668.html",
+          "published_at": "13:08"
         }
       ]
     },
     {
       "id": "world-211",
-      "title": "Avalanche in Indian Kashmir kills at least 28, deputy chief minister says",
-      "title_en": "Avalanche in Indian Kashmir kills at least 28, deputy chief minister says",
+      "title": "Trump administration to impose 15% tariff on refined copper imports from January 1",
+      "title_en": "Trump administration to impose 15% tariff on refined copper imports from January 1",
       "title_source": "earliest_pick",
-      "title_url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
-      "category": "아시아",
-      "primary_source": "Euronews",
-      "excerpt": "A massive avalanche buried a village in Indian-administered Kashmir killing 28 people and leaving 60 others missing, the region’s deputy chief minister said on Thursday. The picturesque Himalayan regi",
-      "excerpt_en": "A massive avalanche buried a village in Indian-administered Kashmir killing 28 people and leaving 60 others missing, the region’s deputy chief minister said on Thursday. The picturesque Himalayan regi",
+      "title_url": "https://www.hindustantimes.com/world-news/trump-administration-to-impose-15-tariff-on-refined-copper-imports-from-january-1-101798692051921.html",
+      "category": "미국",
+      "primary_source": "Hindustan Times",
+      "excerpt": "US President Donald Trump has imposed a 15 per cent tariff on refined copper imports starting January 1, 2027, a move that sent copper prices soaring. Copper is a key component in electronics as well ",
+      "excerpt_en": "US President Donald Trump has imposed a 15 per cent tariff on refined copper imports starting January 1, 2027, a move that sent copper prices soaring. Copper is a key component in electronics as well ",
       "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
+      "excerpt_url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
       "translation_status": "failed",
-      "score": 68,
+      "score": 67,
       "score_breakdown": {
-        "article_score": 18,
+        "article_score": 22,
         "diversity_score": 15,
-        "major_score": 15,
+        "major_score": 10,
         "breaking_score": 1,
         "time_score": 2,
-        "raw75": 51
+        "raw75": 50
       },
-      "area_value": 3,
-      "article_count": 3,
+      "area_value": 4,
+      "article_count": 4,
       "syndicated_count": 0,
       "source_count": 3,
       "sources": [
-        "Bangkok Post",
-        "Euronews",
-        "SCMP"
+        "Hindustan Times",
+        "SCMP",
+        "The Independent"
       ],
-      "first_published_at": "2026-12-31T08:37:20+09:00",
-      "latest_published_at": "2026-12-31T11:45:00+09:00",
+      "first_published_at": "2026-12-31T04:49:39+09:00",
+      "latest_published_at": "2026-12-31T18:24:08+09:00",
       "articles": [
         {
-          "title": "Avalanche in Indian Kashmir kills 28 people, 60 missing",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3380193/avalanche-in-indian-kashmir-kills-28-people-60-missing",
-          "published_at": "11:45"
+          "title": "Trump announces 15% tariff on refined copper imports from January 1, plans to double it in 2028",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-announces-15-tariff-on-refined-copper-imports-from-january-1-plans-to-double-it-in-2028-101798735997017.html",
+          "published_at": "18:24"
         },
         {
-          "title": "Avalanche in Indian Kashmir kills 28, 60 missing",
+          "title": "Trump slaps 15% tariff on copper imports",
           "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir",
-          "published_at": "10:23"
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports",
+          "published_at": "10:31"
         },
         {
-          "title": "Avalanche in Indian Kashmir kills at least 28, deputy chief minister says",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
-          "published_at": "08:37"
+          "title": "Trump slaps 15% tariff on refined copper starting tomorrow in ‘New Year’s Eve ambush’",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-refined-copper-import-tariffs-b3110514.html",
+          "published_at": "08:15"
+        },
+        {
+          "title": "Trump administration to impose 15% tariff on refined copper imports from January 1",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/trump-administration-to-impose-15-tariff-on-refined-copper-imports-from-january-1-101798692051921.html",
+          "published_at": "04:49"
         }
       ]
     },
     {
-      "id": "world-8",
-      "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-      "title_en": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+      "id": "world-55",
+      "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+      "title_en": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
       "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/world/iran-warns-ready-war-trump-mull-resuming-strikes-6744566",
-      "category": "중동",
+      "title_url": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256",
+      "category": "기타",
       "primary_source": "Channel News Asia",
-      "excerpt": "Iranian Foreign Minister Abbas Araqchi said fresh attacks would endanger the wider Middle East and undermine diplomatic efforts.",
-      "excerpt_en": "Iranian Foreign Minister Abbas Araqchi said fresh attacks would endanger the wider Middle East and undermine diplomatic efforts.",
-      "excerpt_source": "Channel News Asia",
-      "excerpt_url": "https://www.channelnewsasia.com/world/iran-warns-ready-war-trump-mull-resuming-strikes-6744566",
+      "excerpt": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks Reuters",
+      "excerpt_en": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks Reuters",
+      "excerpt_source": "Reuters",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVVlEc1ZZTjBnZndfdF9mWFhUdnB6YV94cTJBQ3VLN1lLTlB4VXd6TzFVSERaVTMzRFdYZlNBQ2JzRGx5QWNobWIyLUR0UHU4TUNNZXpYTXNhd1VoQzRrR1FxWmZ4Z1FmelBLMDZKODc2VWF0N0ZQbU5DQnlTQU12TVRGbWJkUzJQcVRCc1czNUo2NFplVE90UzJ3X0otOWRNdGFfcFFpRURNa0VJMFBmTFlPbHJBSjhxWVJ0b3NSeU5TaWF5d0szTg?oc=5",
+      "translation_status": "failed",
+      "score": 65,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 9,
+        "time_score": 3,
+        "raw75": 49
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Channel News Asia",
+        "Reuters"
+      ],
+      "first_published_at": "2026-12-31T19:53:46+09:00",
+      "latest_published_at": "2026-12-31T20:09:12+09:00",
+      "articles": [
+        {
+          "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVVlEc1ZZTjBnZndfdF9mWFhUdnB6YV94cTJBQ3VLN1lLTlB4VXd6TzFVSERaVTMzRFdYZlNBQ2JzRGx5QWNobWIyLUR0UHU4TUNNZXpYTXNhd1VoQzRrR1FxWmZ4Z1FmelBLMDZKODc2VWF0N0ZQbU5DQnlTQU12TVRGbWJkUzJQcVRCc1czNUo2NFplVE90UzJ3X0otOWRNdGFfcFFpRURNa0VJMFBmTFlPbHJBSjhxWVJ0b3NSeU5TaWF5d0szTg?oc=5",
+          "published_at": "20:09"
+        },
+        {
+          "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256",
+          "published_at": "19:53"
+        }
+      ]
+    },
+    {
+      "id": "world-131",
+      "title": "Palestinian-American detained by Israel on hunger strike, says family",
+      "title_en": "Palestinian-American detained by Israel on hunger strike, says family",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+      "category": "중동",
+      "primary_source": "Al Jazeera",
+      "excerpt": "ISRAEL-PALESTINIANS/USA-CITIZEN (PIX):Palestinian US citizen detained by Israel begins hunger strike, family says",
+      "excerpt_en": "ISRAEL-PALESTINIANS/USA-CITIZEN (PIX):Palestinian US citizen detained by Israel begins hunger strike, family says",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/palestinian-us-citizen-detained-by-israel-begins-hunger-strike-family-says-101798746229331.html",
       "translation_status": "failed",
       "score": 63,
       "score_breakdown": {
@@ -1057,122 +1023,128 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Channel News Asia",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-31T10:52:00+09:00",
-      "latest_published_at": "2026-12-31T15:17:02+09:00",
-      "articles": [
-        {
-          "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-          "published_at": "15:17"
-        },
-        {
-          "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/iran-warns-ready-war-trump-mull-resuming-strikes-6744566",
-          "published_at": "10:52"
-        }
-      ]
-    },
-    {
-      "id": "world-89",
-      "title": "Australian supermarket chain expects to resume online services in January after cyberattacks",
-      "title_en": "Australian supermarket chain expects to resume online services in January after cyberattacks",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVlVVm9fMmFHYWNBSzRkQnhnTFNLdV9aLWFiV2tWMU9CMnBQMUJKZkZhOUp2cm5GQ3dhUUZUUUZzWVA0UWc4LWVqc1piLUM5ZlJZSWFQU3p4UWJseGxfWERrSE5UX3FMVzNTZllFV3p1VHhjSUZQVWdBYk01bUVSUVJkTGdxVndWVllfa0cwbXNURy0yWnRwQTRKeU9TbHRJLXhCdEhR?oc=5",
-      "category": "아시아",
-      "primary_source": "AP News",
-      "excerpt": "Australia’s largest supermarket chain Woolworths Group says it expects to resume online shopping and delivery services in January following cyberattacks",
-      "excerpt_en": "Australia’s largest supermarket chain Woolworths Group says it expects to resume online shopping and delivery services in January following cyberattacks",
-      "excerpt_source": "ABC News",
-      "excerpt_url": "https://abcnews.com/International/wireStory/australian-supermarket-chain-expects-resume-online-services-january-139275254",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "ABC News",
-        "AP News"
-      ],
-      "first_published_at": "2026-12-31T03:22:00+09:00",
-      "latest_published_at": "2026-12-31T04:05:55+09:00",
-      "articles": [
-        {
-          "title": "Australian supermarket chain expects to resume online services",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/australian-supermarket-chain-expects-resume-online-services-january-139275254",
-          "published_at": "04:05"
-        },
-        {
-          "title": "Australian supermarket chain expects to resume online services in January after cyberattacks",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVlVVm9fMmFHYWNBSzRkQnhnTFNLdV9aLWFiV2tWMU9CMnBQMUJKZkZhOUp2cm5GQ3dhUUZUUUZzWVA0UWc4LWVqc1piLUM5ZlJZSWFQU3p4UWJseGxfWERrSE5UX3FMVzNTZllFV3p1VHhjSUZQVWdBYk01bUVSUVJkTGdxVndWVllfa0cwbXNURy0yWnRwQTRKeU9TbHRJLXhCdEhR?oc=5",
-          "published_at": "03:22"
-        }
-      ]
-    },
-    {
-      "id": "world-98",
-      "title": "Al Jazeera says cameraman killed in drone attack on hotel in Sudan",
-      "title_en": "Al Jazeera says cameraman killed in drone attack on hotel in Sudan",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan-ethiopia-101798695125788.html",
-      "category": "중동",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Eltayib Hassan was in his room at the Al-Rabwa hotel when it was hit by a succession of drones, the Qatari broadcaster reported.",
-      "excerpt_en": "Eltayib Hassan was in his room at the Al-Rabwa hotel when it was hit by a succession of drones, the Qatari broadcaster reported.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan-ethiopia-101798695125788.html",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "BBC",
+        "Al Jazeera",
         "Hindustan Times"
       ],
-      "first_published_at": "2026-12-31T05:39:34+09:00",
-      "latest_published_at": "2026-12-31T10:52:37+09:00",
+      "first_published_at": "2026-12-31T15:44:30+09:00",
+      "latest_published_at": "2026-12-31T19:43:48+09:00",
       "articles": [
         {
-          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-          "source_name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-          "published_at": "10:52"
+          "title": "Palestinian US citizen detained by Israel begins hunger strike, family says",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/palestinian-us-citizen-detained-by-israel-begins-hunger-strike-family-says-101798746229331.html",
+          "published_at": "19:43"
         },
         {
-          "title": "Al Jazeera says cameraman killed in drone attack on hotel in Sudan",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/al-jazeera-says-cameraman-killed-in-drone-attack-on-hotel-in-eastern-sudan-ethiopia-101798695125788.html",
-          "published_at": "05:39"
+          "title": "Palestinian-American detained by Israel on hunger strike, says family",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+          "published_at": "15:44"
         }
       ]
     },
     {
-      "id": "world-137",
+      "id": "world-238",
+      "title": "Ukraine, Russia begin New Year's ceasefire after deadly strikes",
+      "title_en": "Ukraine, Russia begin New Year's ceasefire after deadly strikes",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+      "category": "유럽",
+      "primary_source": "CBS News",
+      "excerpt": "A New Year's ceasefire took effect hours after the two countries exchanged 1,400 prisoners of war and Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine.",
+      "excerpt_en": "A New Year's ceasefire took effect hours after the two countries exchanged 1,400 prisoners of war and Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine.",
+      "excerpt_source": "CBS News",
+      "excerpt_url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+      "translation_status": "failed",
+      "score": 63,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 10,
+        "major_score": 10,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 47
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "CBS News",
+        "Sky News"
+      ],
+      "first_published_at": "2026-12-31T00:56:00+09:00",
+      "latest_published_at": "2026-12-31T15:02:57+09:00",
+      "articles": [
+        {
+          "title": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
+          "published_at": "15:02"
+        },
+        {
+          "title": "New Year ceasefire between Russia and Ukraine takes effect - but violations reported",
+          "source_name": "Sky News",
+          "url": "https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+          "published_at": "02:02"
+        },
+        {
+          "title": "Ukraine, Russia begin New Year's ceasefire after deadly strikes",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+          "published_at": "00:56"
+        }
+      ]
+    },
+    {
+      "id": "world-21",
+      "title": "Jobless claims edge up to 188,000 but stay near lowest level since 1969, Labor Department says",
+      "title_en": "Jobless claims edge up to 188,000 but stay near lowest level since 1969, Labor Department says",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.independent.co.uk/news/world/americas/us-politics/us-jobless-claims-labor-department-b3110713.html",
+      "category": "미국",
+      "primary_source": "The Independent",
+      "excerpt": "The number of Americans filing for unemployment benefits rose slightly but remained near multi-decade lows last week, a sign that layoffs remain relatively rare",
+      "excerpt_en": "The number of Americans filing for unemployment benefits rose slightly but remained near multi-decade lows last week, a sign that layoffs remain relatively rare",
+      "excerpt_source": "The Independent",
+      "excerpt_url": "https://www.independent.co.uk/news/world/americas/us-politics/us-jobless-claims-labor-department-b3110713.html",
+      "translation_status": "failed",
+      "score": 61,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 46
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Reuters",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-31T15:16:02+09:00",
+      "latest_published_at": "2026-12-31T16:42:37+09:00",
+      "articles": [
+        {
+          "title": "US weekly jobless claims edge up from cyber-attack induced lows",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYU53bEF0TDYyOWdWUVl0a0hoU1A3VmhKbmI2bHRlT2xXV3RsSzg1SHlwbC1HT21XM01ldV93Wms1dHZzM29WR3J2MWtpMzNHUzVDUExKbDEyQ05hNmNacEFPMFpLSW8xbkFkN1N2YS1FNDAwRElKTTRZWEVBWUFNSE0xdVd3SFNBUlZReGJUekk2dw?oc=5",
+          "published_at": "16:42"
+        },
+        {
+          "title": "Jobless claims edge up to 188,000 but stay near lowest level since 1969, Labor Department says",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/us-jobless-claims-labor-department-b3110713.html",
+          "published_at": "15:16"
+        }
+      ]
+    },
+    {
+      "id": "world-139",
       "title": "Russia, Ukraine swap 350 prisoners of war in latest exchange",
       "title_en": "Russia, Ukraine swap 350 prisoners of war in latest exchange",
       "title_source": "earliest_pick",
@@ -1219,17 +1191,17 @@
       ]
     },
     {
-      "id": "world-149",
-      "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-      "title_en": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
+      "id": "world-273",
+      "title": "Iran’s foreign minister says his country is ready for war, and other Mideast news",
+      "title_en": "Iran’s foreign minister says his country is ready for war, and other Mideast news",
       "title_source": "earliest_pick",
-      "title_url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-xml-mrss",
-      "category": "유럽",
-      "primary_source": "DW",
-      "excerpt": "After decades of moving towards an increasingly cashless society, the world is being reminded of the value of physical money as artificial intelligence-powered cyberattacks raise the risk of disruptio",
-      "excerpt_en": "After decades of moving towards an increasingly cashless society, the world is being reminded of the value of physical money as artificial intelligence-powered cyberattacks raise the risk of disruptio",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life",
+      "title_url": "https://www.independent.co.uk/news/world/americas/iran-united-states-donald-trump-tehran-israel-b3110587.html",
+      "category": "중동",
+      "primary_source": "The Independent",
+      "excerpt": "Iranian Foreign Minister Abbas Araghchi says Tehran is ready for war as Donald Trump reportedly weighs renewed military strikes against Iran.",
+      "excerpt_en": "Iranian Foreign Minister Abbas Araghchi says Tehran is ready for war as Donald Trump reportedly weighs renewed military strikes against Iran.",
+      "excerpt_source": "Fox News",
+      "excerpt_url": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
       "translation_status": "failed",
       "score": 61,
       "score_breakdown": {
@@ -1245,38 +1217,85 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "DW",
-        "SCMP"
+        "Fox News",
+        "The Independent"
       ],
-      "first_published_at": "2026-12-31T01:31:00+09:00",
-      "latest_published_at": "2026-12-31T05:00:23+09:00",
+      "first_published_at": "2026-12-31T10:38:56+09:00",
+      "latest_published_at": "2026-12-31T16:00:50+09:00",
       "articles": [
         {
-          "title": "Cash is king again? AI cyberattacks give physical money a new lease of life",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life",
-          "published_at": "05:00"
+          "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
+          "source_name": "Fox News",
+          "url": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
+          "published_at": "16:00"
         },
         {
-          "title": "France under 'unprecedented' wave of AI-powered cyberattacks — PM",
-          "source_name": "DW",
-          "url": "https://www.dw.com/en/france-under-unprecedented-wave-of-ai-powered-cyberattacks-pm/a-80323519?maca=en-rss-en-all-1573-xml-mrss",
-          "published_at": "01:31"
+          "title": "Iran’s foreign minister says his country is ready for war, and other Mideast news",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/iran-united-states-donald-trump-tehran-israel-b3110587.html",
+          "published_at": "10:38"
         }
       ]
     },
     {
-      "id": "world-318",
-      "title": "Lindsay Clancy will not have to undergo another psychiatric exam before murder retrial: judge",
-      "title_en": "Lindsay Clancy will not have to undergo another psychiatric exam before murder retrial: judge",
+      "id": "world-88",
+      "title": "Australian supermarket chain expects to resume online services in January after cyberattacks",
+      "title_en": "Australian supermarket chain expects to resume online services in January after cyberattacks",
       "title_source": "earliest_pick",
-      "title_url": "https://www.cbc.ca/news/world/psychiatric-exam-lindsay-clancy-murder-trial-9.7477397?cmp=rss",
+      "title_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVlVVm9fMmFHYWNBSzRkQnhnTFNLdV9aLWFiV2tWMU9CMnBQMUJKZkZhOUp2cm5GQ3dhUUZUUUZzWVA0UWc4LWVqc1piLUM5ZlJZSWFQU3p4UWJseGxfWERrSE5UX3FMVzNTZllFV3p1VHhjSUZQVWdBYk01bUVSUVJkTGdxVndWVllfa0cwbXNURy0yWnRwQTRKeU9TbHRJLXhCdEhR?oc=5",
+      "category": "아시아",
+      "primary_source": "AP News",
+      "excerpt": "Australia’s largest supermarket chain Woolworths Group says it expects to resume online shopping and delivery services in January following cyberattacks",
+      "excerpt_en": "Australia’s largest supermarket chain Woolworths Group says it expects to resume online shopping and delivery services in January following cyberattacks",
+      "excerpt_source": "ABC News",
+      "excerpt_url": "https://abcnews.com/International/wireStory/australian-supermarket-chain-expects-resume-online-services-january-139275254",
+      "translation_status": "failed",
+      "score": 60,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 1,
+        "raw75": 45
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "ABC News",
+        "AP News"
+      ],
+      "first_published_at": "2026-12-31T03:22:00+09:00",
+      "latest_published_at": "2026-12-31T04:05:55+09:00",
+      "articles": [
+        {
+          "title": "Australian supermarket chain expects to resume online services",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/australian-supermarket-chain-expects-resume-online-services-january-139275254",
+          "published_at": "04:05"
+        },
+        {
+          "title": "Australian supermarket chain expects to resume online services in January after cyberattacks",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVlVVm9fMmFHYWNBSzRkQnhnTFNLdV9aLWFiV2tWMU9CMnBQMUJKZkZhOUp2cm5GQ3dhUUZUUUZzWVA0UWc4LWVqc1piLUM5ZlJZSWFQU3p4UWJseGxfWERrSE5UX3FMVzNTZllFV3p1VHhjSUZQVWdBYk01bUVSUVJkTGdxVndWVllfa0cwbXNURy0yWnRwQTRKeU9TbHRJLXhCdEhR?oc=5",
+          "published_at": "03:22"
+        }
+      ]
+    },
+    {
+      "id": "world-240",
+      "title": "AI could become smarter than humans in 2027, Microsoft AI chief warns of safety risks",
+      "title_en": "AI could become smarter than humans in 2027, Microsoft AI chief warns of safety risks",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/ai-could-become-smarter-than-humans-in-2027-microsoft-ai-chief-warns-of-safety-risks-101798676505559.html",
       "category": "기타",
-      "primary_source": "CBC",
-      "excerpt": "For now, Lindsay Clancy won't have to undergo another psychiatric examination by prosecutors before her second trial in the killings of her three children begins next year, a Massachusetts judge ruled",
-      "excerpt_en": "For now, Lindsay Clancy won't have to undergo another psychiatric examination by prosecutors before her second trial in the killings of her three children begins next year, a Massachusetts judge ruled",
-      "excerpt_source": "CBC",
-      "excerpt_url": "https://www.cbc.ca/news/world/psychiatric-exam-lindsay-clancy-murder-trial-9.7477397?cmp=rss",
+      "primary_source": "Hindustan Times",
+      "excerpt": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge ",
+      "excerpt_en": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge ",
+      "excerpt_source": "Sky News",
+      "excerpt_url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
       "translation_status": "failed",
       "score": 60,
       "score_breakdown": {
@@ -1292,145 +1311,152 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "CBC",
-        "Hindustan Times"
+        "Hindustan Times",
+        "Sky News"
       ],
-      "first_published_at": "2026-12-30T19:35:00+09:00",
-      "latest_published_at": "2026-12-30T21:45:10+09:00",
+      "first_published_at": "2026-12-31T01:12:46+09:00",
+      "latest_published_at": "2026-12-31T03:14:00+09:00",
       "articles": [
         {
-          "title": "Lindsay Clancy won't face fresh psychiatric exam before second trial, judge rules",
+          "title": "Microsoft boss reveals his 15 AI predictions for next year",
+          "source_name": "Sky News",
+          "url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
+          "published_at": "03:14"
+        },
+        {
+          "title": "Microsoft AI head warns of ‘loss of control’ in 2027",
           "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/lindsay-clancy-wont-face-fresh-psychiatric-exam-before-second-trial-judge-rules-101798658420971.html",
-          "published_at": "21:45"
+          "url": "https://www.hindustantimes.com/world-news/microsoft-ai-head-warns-of-loss-of-control-in-2027-artificial-intelligence-mustafa-suleyman-101798679875020.html",
+          "published_at": "01:24"
         },
         {
-          "title": "Lindsay Clancy hearing highlights: Judge rejects jury isolation, rules on psychiatric exam and courtroom camera restrictions",
+          "title": "AI could become smarter than humans in 2027, Microsoft AI chief warns of safety risks",
           "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/lindsay-clancy-hearing-highlights-judge-rejects-jury-isolation-rules-on-psychiatric-exam-and-courtroom-camera-restrictions-101798660657582.html",
-          "published_at": "21:44"
-        },
-        {
-          "title": "Lindsay Clancy will not have to undergo another psychiatric exam before murder retrial: judge",
-          "source_name": "CBC",
-          "url": "https://www.cbc.ca/news/world/psychiatric-exam-lindsay-clancy-murder-trial-9.7477397?cmp=rss",
-          "published_at": "19:35"
+          "url": "https://www.hindustantimes.com/world-news/us-news/ai-could-become-smarter-than-humans-in-2027-microsoft-ai-chief-warns-of-safety-risks-101798676505559.html",
+          "published_at": "01:12"
         }
       ]
     },
     {
-      "id": "world-46",
-      "title": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges",
-      "title_en": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges",
+      "id": "world-12",
+      "title": "US: Trump signs aviation safety bill after deadly midair collision",
+      "title_en": "US: Trump signs aviation safety bill after deadly midair collision",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
-      "category": "아시아",
-      "primary_source": "Reuters",
-      "excerpt": "Cambodia has detained a North ⁠Korean national on ⁠charges of online fraud ⁠and money laundering involving cryptocurrency transactions valued at more than US$1.2 billion, the Phnom Penh municipal cour",
-      "excerpt_en": "Cambodia has detained a North ⁠Korean national on ⁠charges of online fraud ⁠and money laundering involving cryptocurrency transactions valued at more than US$1.2 billion, the Phnom Penh municipal cour",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/asia/southeast-asia/article/3379902/cambodia-arrests-north-korean-over-us12-billion-cryptocurrency-fraud",
-      "translation_status": "failed",
-      "score": 57,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 4,
-        "time_score": 2,
-        "raw75": 43
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Reuters",
-        "SCMP"
-      ],
-      "first_published_at": "2026-12-31T04:51:21+09:00",
-      "latest_published_at": "2026-12-31T05:35:32+09:00",
-      "articles": [
-        {
-          "title": "Cambodia arrests North Korean over US$1.2 billion cryptocurrency fraud",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379902/cambodia-arrests-north-korean-over-us12-billion-cryptocurrency-fraud",
-          "published_at": "05:35"
-        },
-        {
-          "title": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
-          "published_at": "04:51"
-        }
-      ]
-    },
-    {
-      "id": "world-167",
-      "title": "Survivors, bereaved brace for anniversary of Swiss fire tragedy",
-      "title_en": "Survivors, bereaved brace for anniversary of Swiss fire tragedy",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.bangkokpost.com/world/3380208/survivors-bereaved-brace-for-anniversary-of-swiss-fire-tragedy",
-      "category": "유럽",
-      "primary_source": "Bangkok Post",
-      "excerpt": "A year on from the deadly fire in Crans-Montana, Switzerland, crowds are gathering to remember the 41 people who lost their lives in the blaze. Photos of the victims line the walls as mourners lay flo",
-      "excerpt_en": "A year on from the deadly fire in Crans-Montana, Switzerland, crowds are gathering to remember the 41 people who lost their lives in the blaze. Photos of the victims line the walls as mourners lay flo",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/video/20261231-crans-montana-fire-one-year-on-switzerland-remembers-the-victims",
-      "translation_status": "failed",
-      "score": 57,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 4,
-        "time_score": 2,
-        "raw75": 43
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Bangkok Post",
-        "France24"
-      ],
-      "first_published_at": "2026-12-31T11:45:00+09:00",
-      "latest_published_at": "2026-12-31T11:53:05+09:00",
-      "articles": [
-        {
-          "title": "Crans-Montana fire: One year on, Switzerland remembers the victims",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/video/20261231-crans-montana-fire-one-year-on-switzerland-remembers-the-victims",
-          "published_at": "11:53"
-        },
-        {
-          "title": "Survivors, bereaved brace for anniversary of Swiss fire tragedy",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3380208/survivors-bereaved-brace-for-anniversary-of-swiss-fire-tragedy",
-          "published_at": "11:45"
-        }
-      ]
-    },
-    {
-      "id": "world-389",
-      "title": "Outgunned Cuba banks on popular resistance",
-      "title_en": "Outgunned Cuba banks on popular resistance",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.bangkokpost.com/world/3380152/outgunned-cuba-banks-on-popular-resistance",
+      "title_url": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-xml-mrss",
       "category": "미국",
-      "primary_source": "Bangkok Post",
-      "excerpt": "HAVANA - Cuba’s military is ageing, outgunned and acutely vulnerable to American airstrikes. But a decades-old strategy devised by Fidel Castro could still make a US invasion a costly proposition.",
-      "excerpt_en": "HAVANA - Cuba’s military is ageing, outgunned and acutely vulnerable to American airstrikes. But a decades-old strategy devised by Fidel Castro could still make a US invasion a costly proposition.",
-      "excerpt_source": "Bangkok Post",
-      "excerpt_url": "https://www.bangkokpost.com/world/3380152/outgunned-cuba-banks-on-popular-resistance",
+      "primary_source": "DW",
+      "excerpt": "The aviation safety bill is a direct response to a midair collision over the Potomac River near Washington in 2025 that killed all 67 people aboard the two aircraft.",
+      "excerpt_en": "The aviation safety bill is a direct response to a midair collision over the Potomac River near Washington in 2025 that killed all 67 people aboard the two aircraft.",
+      "excerpt_source": "DW",
+      "excerpt_url": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-xml-mrss",
+      "translation_status": "failed",
+      "score": 59,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 4,
+        "time_score": 3,
+        "raw75": 44
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "DW",
+        "Reuters"
+      ],
+      "first_published_at": "2026-12-31T16:18:00+09:00",
+      "latest_published_at": "2026-12-31T19:21:24+09:00",
+      "articles": [
+        {
+          "title": "Trump signs US aviation safety bill after fatal air collision",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHI1TzZ5YzdBdXh3ZnVEdnZQZ1NnMjJCY0VRdWloNWZNaWx5Z20wSUlqLWNVQWlUOVQ0Mmo5X0tKV2QxQnhFbVlnVEthRjhFRTZIa2VkYmI5Y1dsaE1sYm1jMzd0dlg1dUNZQUdELU1uLXlVd3p1SjRxVkQ2d2xaRUV6ZmZrWFBWNFRQODA4TEw0c3dKMU9Rdm5pOGdnb0IyVGdWZHBNV21vaGNsWUFyOUdaQ1g?oc=5",
+          "published_at": "19:21"
+        },
+        {
+          "title": "US: Trump signs aviation safety bill after deadly midair collision",
+          "source_name": "DW",
+          "url": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "16:18"
+        }
+      ]
+    },
+    {
+      "id": "world-134",
+      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "title_en": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "category": "아시아",
+      "primary_source": "NPR",
+      "excerpt": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing an avalanche that has buried a village, killing dozens of people.",
+      "excerpt_en": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing an avalanche that has buried a village, killing dozens of people.",
+      "excerpt_source": "CBS News",
+      "excerpt_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+      "translation_status": "failed",
+      "score": 59,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 5,
+        "breaking_score": 4,
+        "time_score": 2,
+        "raw75": 44
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "ABC News",
+        "CBS News",
+        "NPR"
+      ],
+      "first_published_at": "2026-12-31T11:13:35+09:00",
+      "latest_published_at": "2026-12-31T13:22:16+09:00",
+      "articles": [
+        {
+          "title": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140",
+          "published_at": "13:22"
+        },
+        {
+          "title": "Avalanche kills at least 65 people in India's Kashmir region",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+          "published_at": "11:28"
+        },
+        {
+          "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+          "source_name": "NPR",
+          "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+          "published_at": "11:13"
+        }
+      ]
+    },
+    {
+      "id": "world-8",
+      "title": "Household contact of MERS patient in China’s Xinjiang tests positive, says WHO",
+      "title_en": "Household contact of MERS patient in China’s Xinjiang tests positive, says WHO",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/household-contact-of-mers-patient-in-china-xinjiang-tests-positive-says-who-101798726479406.html",
+      "category": "아시아",
+      "primary_source": "Hindustan Times",
+      "excerpt": "Earlier this month, China confirmed three cases of MERS in Urumqi, the nation's first since 2015, including the death of ‌an elderly woman.",
+      "excerpt_en": "Earlier this month, China confirmed three cases of MERS in Urumqi, the nation's first since 2015, including the death of ‌an elderly woman.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/household-contact-of-mers-patient-in-china-xinjiang-tests-positive-says-who-101798726479406.html",
       "translation_status": "failed",
       "score": 57,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
-        "major_score": 10,
-        "breaking_score": 9,
+        "major_score": 15,
+        "breaking_score": 4,
         "time_score": 2,
         "raw75": 43
       },
@@ -1439,38 +1465,38 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Bangkok Post",
-        "Channel News Asia"
+        "Hindustan Times",
+        "Reuters"
       ],
-      "first_published_at": "2026-12-31T03:13:00+09:00",
-      "latest_published_at": "2026-12-31T10:01:00+09:00",
+      "first_published_at": "2026-12-31T14:20:40+09:00",
+      "latest_published_at": "2026-12-31T14:33:19+09:00",
       "articles": [
         {
-          "title": "Outgunned and under fire, Cuba banks on popular resistance",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/cuba-popular-resistance-military-us-attack-6744586",
-          "published_at": "10:01"
+          "title": "WHO says household contact of MERS patient in China tests positive",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOby1aZ0llbHZtNWZBb2REamUxV1lDUS1YSlNBVzJRQkJDNURobVJFNWZ0TFBFbkk2NC0zZ0FGUUFaSGxEdmVTU014T3QzWk5EanRKaldkWXhxcjZnY1V0dGlJdzVfRWxRTHlhaDM1WTdCQkI4UzZFTnFVRHhCY1dNekpuZVlrcG96d0VkOFlMaUJzaFVsSDI1aFZZT0tfcWh4Q182S1l5b3NYNHBJbDA0OEE2S1NNV1JiTWhyUm82SEpCUC1sRjFSNmtIdU0?oc=5",
+          "published_at": "14:33"
         },
         {
-          "title": "Outgunned Cuba banks on popular resistance",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3380152/outgunned-cuba-banks-on-popular-resistance",
-          "published_at": "03:13"
+          "title": "Household contact of MERS patient in China’s Xinjiang tests positive, says WHO",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/household-contact-of-mers-patient-in-china-xinjiang-tests-positive-says-who-101798726479406.html",
+          "published_at": "14:20"
         }
       ]
     },
     {
-      "id": "world-177",
-      "title": "Iran’s foreign minister says his country is ready for war, and other Mideast news",
-      "title_en": "Iran’s foreign minister says his country is ready for war, and other Mideast news",
+      "id": "world-247",
+      "title": "‘Surrender? Never’: Cuba president defies Trump after US strikes",
+      "title_en": "‘Surrender? Never’: Cuba president defies Trump after US strikes",
       "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/iran-united-states-donald-trump-tehran-israel-b3110587.html",
-      "category": "중동",
-      "primary_source": "The Independent",
-      "excerpt": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
-      "excerpt_en": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
-      "excerpt_source": "New York Times",
-      "excerpt_url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+      "title_url": "https://timesofindia.indiatimes.com/world/us/surrender-never-cuba-president-defies-trump-after-us-strikes-claims-pots-and-pans-factory-hit/articleshow/137201853.cms",
+      "category": "미국",
+      "primary_source": "Times of India",
+      "excerpt": "Cuban president vows island nation will ‘never surrender’ as White House defends strikes as ‘consistent’ with American interests",
+      "excerpt_en": "Cuban president vows island nation will ‘never surrender’ as White House defends strikes as ‘consistent’ with American interests",
+      "excerpt_source": "The Independent",
+      "excerpt_url": "https://www.independent.co.uk/news/world/americas/cuba-trump-strikes-live-updates-b3110833.html",
       "translation_status": "failed",
       "score": 56,
       "score_breakdown": {
@@ -1486,38 +1512,132 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "New York Times",
+        "The Independent",
+        "Times of India"
+      ],
+      "first_published_at": "2026-12-31T13:30:04+09:00",
+      "latest_published_at": "2026-12-31T20:34:09+09:00",
+      "articles": [
+        {
+          "title": "US-Cuba strikes latest: Trump declares America ‘winning like never before’ as he golfs for third consecutive day after attack",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/cuba-trump-strikes-live-updates-b3110833.html",
+          "published_at": "20:34"
+        },
+        {
+          "title": "‘Surrender? Never’: Cuba president defies Trump after US strikes",
+          "source_name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/us/surrender-never-cuba-president-defies-trump-after-us-strikes-claims-pots-and-pans-factory-hit/articleshow/137201853.cms",
+          "published_at": "13:30"
+        }
+      ]
+    },
+    {
+      "id": "world-252",
+      "title": "Cuba releases dissident detained after US airstrike",
+      "title_en": "Cuba releases dissident detained after US airstrike",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.bangkokpost.com/world/3380222/cuba-releases-dissident-detained-after-us-airstrike",
+      "category": "미국",
+      "primary_source": "Bangkok Post",
+      "excerpt": "HAVANA - Cuban authorities released a prominent dissident who was detained this week shortly after a US airstrike on Havana's port, his opposition group said Thursday, as citizens prepared nervously f",
+      "excerpt_en": "HAVANA - Cuban authorities released a prominent dissident who was detained this week shortly after a US airstrike on Havana's port, his opposition group said Thursday, as citizens prepared nervously f",
+      "excerpt_source": "Bangkok Post",
+      "excerpt_url": "https://www.bangkokpost.com/world/3380222/cuba-releases-dissident-detained-after-us-airstrike",
+      "translation_status": "failed",
+      "score": 56,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 10,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 42
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Bangkok Post",
         "The Independent"
       ],
-      "first_published_at": "2026-12-31T10:38:56+09:00",
-      "latest_published_at": "2026-12-31T15:08:32+09:00",
+      "first_published_at": "2026-12-31T15:45:00+09:00",
+      "latest_published_at": "2026-12-31T19:27:34+09:00",
       "articles": [
         {
-          "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-          "source_name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-          "published_at": "15:08"
+          "title": "Cuba releases dissident who was detained after US strikes",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/cuba-dissident-detained-manuel-cuesta-morua-us-strikes-b3110809.html",
+          "published_at": "19:27"
         },
         {
-          "title": "Iran’s foreign minister says his country is ready for war, and other Mideast news",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/iran-united-states-donald-trump-tehran-israel-b3110587.html",
-          "published_at": "10:38"
+          "title": "Cuba releases dissident detained after US airstrike",
+          "source_name": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/world/3380222/cuba-releases-dissident-detained-after-us-airstrike",
+          "published_at": "15:45"
         }
       ]
     },
     {
-      "id": "world-0",
-      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
-      "title_en": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+      "id": "world-342",
+      "title": "‘We are ready’: Iran warns US against renewed military action as Trump weighs fresh strikes",
+      "title_en": "‘We are ready’: Iran warns US against renewed military action as Trump weighs fresh strikes",
       "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016",
+      "title_url": "https://www.hindustantimes.com/world-news/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes-101798721086810.html",
+      "category": "중동",
+      "primary_source": "Hindustan Times",
+      "excerpt": "The war has also caused a global energy crisis. Oil prices rose 6% on Thursday on the reports that Trump was considering a return to military action.",
+      "excerpt_en": "The war has also caused a global energy crisis. Oil prices rose 6% on Thursday on the reports that Trump was considering a return to military action.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes-101798721086810.html",
+      "translation_status": "failed",
+      "score": 56,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 10,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 42
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "ABC News Australia",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2026-12-31T12:54:46+09:00",
+      "latest_published_at": "2026-12-31T19:09:38+09:00",
+      "articles": [
+        {
+          "title": "Iran 'ready for war' as Trump weighs fresh military action",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990",
+          "published_at": "19:09"
+        },
+        {
+          "title": "‘We are ready’: Iran warns US against renewed military action as Trump weighs fresh strikes",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes-101798721086810.html",
+          "published_at": "12:54"
+        }
+      ]
+    },
+    {
+      "id": "world-1",
+      "title": "Datadog says partner network issue resolved after leak of employee's credentials",
+      "title_en": "Datadog says partner network issue resolved after leak of employee's credentials",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.channelnewsasia.com/business/datadog-says-partner-network-issue-resolved-after-leak-employees-credentials-6745171",
       "category": "기타",
       "primary_source": "Channel News Asia",
-      "excerpt": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say Reuters",
-      "excerpt_en": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say Reuters",
+      "excerpt": "Datadog says partner network issue resolved after leak of employee's credentials Reuters",
+      "excerpt_en": "Datadog says partner network issue resolved after leak of employee's credentials Reuters",
       "excerpt_source": "Reuters",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
       "translation_status": "failed",
       "score": 55,
       "score_breakdown": {
@@ -1536,35 +1656,35 @@
         "Channel News Asia",
         "Reuters"
       ],
-      "first_published_at": "2026-12-31T15:03:44+09:00",
-      "latest_published_at": "2026-12-31T15:07:04+09:00",
+      "first_published_at": "2026-12-31T17:57:13+09:00",
+      "latest_published_at": "2026-12-31T20:44:59+09:00",
       "articles": [
         {
-          "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+          "title": "Datadog says partner network issue resolved after leak of employee's credentials",
           "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5",
-          "published_at": "15:07"
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
+          "published_at": "20:44"
         },
         {
-          "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+          "title": "Datadog says partner network issue resolved after leak of employee's credentials",
           "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016",
-          "published_at": "15:03"
+          "url": "https://www.channelnewsasia.com/business/datadog-says-partner-network-issue-resolved-after-leak-employees-credentials-6745171",
+          "published_at": "17:57"
         }
       ]
     },
     {
-      "id": "world-2",
-      "title": "World begins to welcome 2027 with fireworks and hopes for peace",
-      "title_en": "World begins to welcome 2027 with fireworks and hopes for peace",
+      "id": "world-11",
+      "title": "Dollar posts best year in a decade",
+      "title_en": "Dollar posts best year in a decade",
       "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/world/new-year-celebrations-2027-fireworks-sydney-6744736",
-      "category": "아시아",
+      "title_url": "https://www.channelnewsasia.com/business/dollar-posts-best-year-in-decade-6744981",
+      "category": "기타",
       "primary_source": "Channel News Asia",
-      "excerpt": "From fireworks over Sydney Harbour to the traditional ball drop in New York's Times Square, revellers around the world are welcoming 2027 with hopes for peace and better days ahead.",
-      "excerpt_en": "From fireworks over Sydney Harbour to the traditional ball drop in New York's Times Square, revellers around the world are welcoming 2027 with hopes for peace and better days ahead.",
-      "excerpt_source": "Channel News Asia",
-      "excerpt_url": "https://www.channelnewsasia.com/world/new-year-celebrations-2027-fireworks-sydney-6744736",
+      "excerpt": "Dollar posts best year in a decade Reuters",
+      "excerpt_en": "Dollar posts best year in a decade Reuters",
+      "excerpt_source": "Reuters",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
       "translation_status": "failed",
       "score": 55,
       "score_breakdown": {
@@ -1583,35 +1703,129 @@
         "Channel News Asia",
         "Reuters"
       ],
-      "first_published_at": "2026-12-31T11:39:00+09:00",
-      "latest_published_at": "2026-12-31T14:31:27+09:00",
+      "first_published_at": "2026-12-31T14:36:08+09:00",
+      "latest_published_at": "2026-12-31T19:52:41+09:00",
       "articles": [
         {
-          "title": "World to welcome 2027 with fireworks and hopes for peace",
+          "title": "Dollar posts best year in a decade",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
+          "published_at": "19:52"
+        },
+        {
+          "title": "Dollar posts best year in a decade",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/business/dollar-posts-best-year-in-decade-6744981",
+          "published_at": "14:36"
+        }
+      ]
+    },
+    {
+      "id": "world-13",
+      "title": "US stocks stumble to end 2026, down for fourth straight day",
+      "title_en": "US stocks stumble to end 2026, down for fourth straight day",
+      "title_source": "earliest_pick",
+      "title_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+      "category": "미국",
+      "primary_source": "Reuters",
+      "excerpt": "Much of Wall Street's concern in the latter stages of the year surrounded the durability of the AI boom.",
+      "excerpt_en": "Much of Wall Street's concern in the latter stages of the year surrounded the durability of the AI boom.",
+      "excerpt_source": "Channel News Asia",
+      "excerpt_url": "https://www.channelnewsasia.com/business/us-stocks-stumble-end-2026-down-fourth-straight-day-6745316",
+      "translation_status": "failed",
+      "score": 55,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 41
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Channel News Asia",
+        "Reuters"
+      ],
+      "first_published_at": "2026-12-31T21:01:53+09:00",
+      "latest_published_at": "2026-12-31T21:27:34+09:00",
+      "articles": [
+        {
+          "title": "US stocks stumble to end 2026, down for fourth straight day",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/business/us-stocks-stumble-end-2026-down-fourth-straight-day-6745316",
+          "published_at": "21:27"
+        },
+        {
+          "title": "US stocks stumble to end 2026, down for fourth straight day",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+          "published_at": "21:01"
+        }
+      ]
+    },
+    {
+      "id": "world-15",
+      "title": "The world welcomes in 2027 with fireworks and celebrations",
+      "title_en": "The world welcomes in 2027 with fireworks and celebrations",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846",
+      "category": "기타",
+      "primary_source": "ABC News Australia",
+      "excerpt": "From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.",
+      "excerpt_en": "From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.",
+      "excerpt_source": "ABC News Australia",
+      "excerpt_url": "https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846",
+      "translation_status": "failed",
+      "score": 55,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 41
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "ABC News Australia",
+        "Reuters"
+      ],
+      "first_published_at": "2026-12-31T20:26:05+09:00",
+      "latest_published_at": "2026-12-31T21:13:36+09:00",
+      "articles": [
+        {
+          "title": "World welcomes 2027 with fireworks and hopes for peace",
           "source_name": "Reuters",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
-          "published_at": "14:31"
+          "published_at": "21:13"
         },
         {
-          "title": "World begins to welcome 2027 with fireworks and hopes for peace",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/new-year-celebrations-2027-fireworks-sydney-6744736",
-          "published_at": "11:39"
+          "title": "The world welcomes in 2027 with fireworks and celebrations",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846",
+          "published_at": "20:26"
         }
       ]
     },
     {
-      "id": "world-22",
-      "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
-      "title_en": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
+      "id": "world-45",
+      "title": "Trump removes South Africa, Rwanda from duty-free trade program",
+      "title_en": "Trump removes South Africa, Rwanda from duty-free trade program",
       "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761",
-      "category": "기타",
-      "primary_source": "Channel News Asia",
-      "excerpt": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion Reuters",
-      "excerpt_en": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion Reuters",
-      "excerpt_source": "Reuters",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
+      "title_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWtEcWx4Q0k5XzJDNWM1UWdoZW9FTHh2VDNBd2hzblVIb2lXRWpzQ0M5X3RNWi1nS2RqRzcwUGRMSExqVU1oYjhKLWhzQjBMemF0Qmd3d1VEajhUckJBTGNyYkZGMVhiZzJlVG1Bbm9JVWRGVHplanFKaG0zUWNseVdCUTM0dEphUHhpaklLRHZWeXlOdFZOWXFmTmM0aS1vZjNrMV9icHZUYVFyMTNjLTZ1bzN5QQ?oc=5",
+      "category": "미국",
+      "primary_source": "Reuters",
+      "excerpt": "The Trump administration informed Congress two months ago that it was taking action against South Africa and Rwanda over practices it said were \"inconsistent\" with the trade scheme's eligibility crite",
+      "excerpt_en": "The Trump administration informed Congress two months ago that it was taking action against South Africa and Rwanda over practices it said were \"inconsistent\" with the trade scheme's eligibility crite",
+      "excerpt_source": "Channel News Asia",
+      "excerpt_url": "https://www.channelnewsasia.com/world/trump-removes-south-africa-rwanda-africa-trade-deal-6745286",
       "translation_status": "failed",
       "score": 55,
       "score_breakdown": {
@@ -1630,35 +1844,82 @@
         "Channel News Asia",
         "Reuters"
       ],
-      "first_published_at": "2026-12-31T11:38:52+09:00",
-      "latest_published_at": "2026-12-31T14:17:10+09:00",
+      "first_published_at": "2026-12-31T15:05:22+09:00",
+      "latest_published_at": "2026-12-31T20:43:19+09:00",
       "articles": [
         {
-          "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWTBBc3NSYUwzdC0tczAwcXdWUVh5TUlaNGRiUGo4LVlSNEIzRUFBSjdCSEktMkVwUzZfYUJSZlo5dEpwSTNHaTc4ckxXWG9NUl9MSXlOd2psMjI1bHQ1SGZYQTV0YUFLYW1BUk9sV2RyN2RoZ3NXOFVZWEdlNVA4NnRnVndSY2xiWEtWZXNuRlRnM05jMTc0cktLRTk4dThpNnMzUm4ycFZiLWpNa0VhT0ppQk14UDd1MzdlelQ1VkI1R0ZEZGFMSmk1Qk5uZw?oc=5",
-          "published_at": "14:17"
+          "title": "Trump removes South Africa, Rwanda from Africa trade deal",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/trump-removes-south-africa-rwanda-africa-trade-deal-6745286",
+          "published_at": "20:43"
         },
         {
-          "title": "Xcel Energy signs AI data-center power deal with hyperscaler, to invest $8 billion",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/business/xcel-energy-signs-ai-data-center-power-deal-hyperscaler-invest-8-billion-6744761",
-          "published_at": "11:38"
+          "title": "Trump removes South Africa, Rwanda from duty-free trade program",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWtEcWx4Q0k5XzJDNWM1UWdoZW9FTHh2VDNBd2hzblVIb2lXRWpzQ0M5X3RNWi1nS2RqRzcwUGRMSExqVU1oYjhKLWhzQjBMemF0Qmd3d1VEajhUckJBTGNyYkZGMVhiZzJlVG1Bbm9JVWRGVHplanFKaG0zUWNseVdCUTM0dEphUHhpaklLRHZWeXlOdFZOWXFmTmM0aS1vZjNrMV9icHZUYVFyMTNjLTZ1bzN5QQ?oc=5",
+          "published_at": "15:05"
         }
       ]
     },
     {
-      "id": "world-77",
-      "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
-      "title_en": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+      "id": "world-51",
+      "title": "Trump blocks US money transfers to Somalia over terror claims as officials warn of ‘devastating’ impact",
+      "title_en": "Trump blocks US money transfers to Somalia over terror claims as officials warn of ‘devastating’ impact",
       "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/donald-trump-chinese-west-palm-beach-bernie-moreno-iran-b3110668.html",
-      "category": "아시아",
+      "title_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-blocks-money-transfers-somalia-b3110626.html",
+      "category": "미국",
       "primary_source": "The Independent",
-      "excerpt": "President Donald Trump has signed a bill into law that will ban Chinese vehicles from the United States for at least 15 years",
-      "excerpt_en": "President Donald Trump has signed a bill into law that will ban Chinese vehicles from the United States for at least 15 years",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/americas/donald-trump-chinese-west-palm-beach-bernie-moreno-iran-b3110668.html",
+      "excerpt": "Trump bans money transfers from US to Somalia, threatening vital lifeline Reuters",
+      "excerpt_en": "Trump bans money transfers from US to Somalia, threatening vital lifeline Reuters",
+      "excerpt_source": "Reuters",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
+      "translation_status": "failed",
+      "score": 55,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 41
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Reuters",
+        "The Independent"
+      ],
+      "first_published_at": "2026-12-31T11:49:26+09:00",
+      "latest_published_at": "2026-12-31T19:33:54+09:00",
+      "articles": [
+        {
+          "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
+          "published_at": "19:33"
+        },
+        {
+          "title": "Trump blocks US money transfers to Somalia over terror claims as officials warn of ‘devastating’ impact",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-blocks-money-transfers-somalia-b3110626.html",
+          "published_at": "11:49"
+        }
+      ]
+    },
+    {
+      "id": "world-89",
+      "title": "UN peacekeeping mandate in Lebanon ending, and other Mideast news",
+      "title_en": "UN peacekeeping mandate in Lebanon ending, and other Mideast news",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/un-peacekeeping-mandate-in-lebanon-ending-and-other-mideast-news-101798741829470.html",
+      "category": "중동",
+      "primary_source": "Hindustan Times",
+      "excerpt": "UN peacekeepers’ nearly 50-year mandate in Lebanon is ending, and other Mideast news AP News",
+      "excerpt_en": "UN peacekeepers’ nearly 50-year mandate in Lebanon is ending, and other Mideast news AP News",
+      "excerpt_source": "AP News",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3k3di14TkdvNXlzVF9WSThTMVA4eE81V0lGLVhqNkVLVGRCajFkaEdYRkhJb1QxZ1RJNEFROE5JZExTZ2VWVGFDSVlXbE1nU2tsZEd5VWd3Z05rRzlQZ1RpMGtjWVJEUDh6NnNiLWtQQVdRajlRQi1ucml2TW8wYm1tTDFrc241UmNueEloNjVBVjZHejlvZHlDYnIydzM1T3Zn?oc=5",
       "translation_status": "failed",
       "score": 55,
       "score_breakdown": {
@@ -1675,45 +1936,45 @@
       "source_count": 2,
       "sources": [
         "AP News",
-        "The Independent"
+        "Hindustan Times"
       ],
-      "first_published_at": "2026-12-31T13:08:18+09:00",
-      "latest_published_at": "2026-12-31T13:19:00+09:00",
+      "first_published_at": "2026-12-31T18:30:29+09:00",
+      "latest_published_at": "2026-12-31T19:43:00+09:00",
       "articles": [
         {
-          "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+          "title": "UN peacekeepers’ nearly 50-year mandate in Lebanon is ending, and other Mideast news",
           "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
-          "published_at": "13:19"
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3k3di14TkdvNXlzVF9WSThTMVA4eE81V0lGLVhqNkVLVGRCajFkaEdYRkhJb1QxZ1RJNEFROE5JZExTZ2VWVGFDSVlXbE1nU2tsZEd5VWd3Z05rRzlQZ1RpMGtjWVJEUDh6NnNiLWtQQVdRajlRQi1ucml2TW8wYm1tTDFrc241UmNueEloNjVBVjZHejlvZHlDYnIydzM1T3Zn?oc=5",
+          "published_at": "19:43"
         },
         {
-          "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/donald-trump-chinese-west-palm-beach-bernie-moreno-iran-b3110668.html",
-          "published_at": "13:08"
+          "title": "UN peacekeeping mandate in Lebanon ending, and other Mideast news",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/un-peacekeeping-mandate-in-lebanon-ending-and-other-mideast-news-101798741829470.html",
+          "published_at": "18:30"
         }
       ]
     },
     {
-      "id": "world-237",
-      "title": "Police arrest Hong Kong man with HK$4.76 million of suspected drugs in his flat",
-      "title_en": "Police arrest Hong Kong man with HK$4.76 million of suspected drugs in his flat",
+      "id": "world-192",
+      "title": "Macron says in farewell NYE address that 'history will judge' his 10 years in power",
+      "title_en": "Macron says in farewell NYE address that 'history will judge' his 10 years in power",
       "title_source": "earliest_pick",
-      "title_url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379885/police-arrest-hong-kong-man-hk476-million-suspected-drugs-his-flat",
-      "category": "아시아",
-      "primary_source": "SCMP",
-      "excerpt": "Hong Kong police have arrested a man on suspicion of trafficking dangerous drugs and seized about HK$4.76 million (US$607,000) worth of illegal narcotics in his Tseung Kwan O flat. The force said on T",
-      "excerpt_en": "Hong Kong police have arrested a man on suspicion of trafficking dangerous drugs and seized about HK$4.76 million (US$607,000) worth of illegal narcotics in his Tseung Kwan O flat. The force said on T",
+      "title_url": "https://abcnews.com/International/wireStory/macron-farewell-new-years-eve-address-history-judge-139287021",
+      "category": "유럽",
+      "primary_source": "ABC News",
+      "excerpt": "French President Emmanuel Macron said on Thursday history would judge his ⁠presidency, using his final New Year’s ⁠speech to analyse 10 years marked ⁠by some wins and even more setbacks. “Time shall p",
+      "excerpt_en": "French President Emmanuel Macron said on Thursday history would judge his ⁠presidency, using his final New Year’s ⁠speech to analyse 10 years marked ⁠by some wins and even more setbacks. “Time shall p",
       "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379885/police-arrest-hong-kong-man-hk476-million-suspected-drugs-his-flat",
+      "excerpt_url": "https://www.scmp.com/news/world/europe/article/3380001/frances-macron-defends-his-record-last-new-year-speech-history-shall-judge",
       "translation_status": "failed",
       "score": 55,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
-        "major_score": 10,
-        "breaking_score": 7,
-        "time_score": 2,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 3,
         "raw75": 41
       },
       "area_value": 2,
@@ -1721,28 +1982,169 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "ABC News Australia",
+        "ABC News",
         "SCMP"
       ],
-      "first_published_at": "2026-12-31T03:51:49+09:00",
-      "latest_published_at": "2026-12-31T04:41:10+09:00",
+      "first_published_at": "2026-12-31T21:09:20+09:00",
+      "latest_published_at": "2026-12-31T21:15:29+09:00",
       "articles": [
         {
-          "title": "Man arrested over alleged tomahawk attack in Alice Springs",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-31/alice-springs-man-arrested-over-alleged-axe-attack/107547834",
-          "published_at": "04:41"
+          "title": "France’s Macron defends his record in last New Year speech: ‘history shall judge’",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/europe/article/3380001/frances-macron-defends-his-record-last-new-year-speech-history-shall-judge",
+          "published_at": "21:15"
         },
         {
-          "title": "Police arrest Hong Kong man with HK$4.76 million of suspected drugs in his flat",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379885/police-arrest-hong-kong-man-hk476-million-suspected-drugs-his-flat",
-          "published_at": "03:51"
+          "title": "Macron says in farewell NYE address that 'history will judge' his 10 years in power",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/macron-farewell-new-years-eve-address-history-judge-139287021",
+          "published_at": "21:09"
         }
       ]
     },
     {
-      "id": "world-275",
+      "id": "world-3",
+      "title": "France suspends ID agency's online services until Monday after data breach",
+      "title_en": "France suspends ID agency's online services until Monday after data breach",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.channelnewsasia.com/business/france-suspends-id-agencys-online-services-until-monday-after-data-breach-6745061",
+      "category": "유럽",
+      "primary_source": "Channel News Asia",
+      "excerpt": "France suspends ID agency's online services until Monday after data breach Reuters",
+      "excerpt_en": "France suspends ID agency's online services until Monday after data breach Reuters",
+      "excerpt_source": "Reuters",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3J0MXJjSWF2OTZYaU5rdDlscU1iLU9lajh6dUZmbzlPbnd1cVFiNTVaR0NYYTZaOVp4aVRwOUliUTBvUDc2aG5NdGZubWdRREYzUGRsa1B3LWQxd0NZZ1pBVVB2VldGTElOUU1qS0VwYmdVR0RNM1RkYTRjVDc5RXpTWGptc2tuTFpYQnh3bDNZNDNDZGt4blR0NG9DamJQZUk1dGtQbEJ5UQ?oc=5",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Channel News Asia",
+        "Reuters"
+      ],
+      "first_published_at": "2026-12-31T15:57:46+09:00",
+      "latest_published_at": "2026-12-31T17:51:33+09:00",
+      "articles": [
+        {
+          "title": "France suspends ID agency's online services until Monday after data breach",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3J0MXJjSWF2OTZYaU5rdDlscU1iLU9lajh6dUZmbzlPbnd1cVFiNTVaR0NYYTZaOVp4aVRwOUliUTBvUDc2aG5NdGZubWdRREYzUGRsa1B3LWQxd0NZZ1pBVVB2VldGTElOUU1qS0VwYmdVR0RNM1RkYTRjVDc5RXpTWGptc2tuTFpYQnh3bDNZNDNDZGt4blR0NG9DamJQZUk1dGtQbEJ5UQ?oc=5",
+          "published_at": "17:51"
+        },
+        {
+          "title": "France suspends ID agency's online services until Monday after data breach",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/business/france-suspends-id-agencys-online-services-until-monday-after-data-breach-6745061",
+          "published_at": "15:57"
+        }
+      ]
+    },
+    {
+      "id": "world-4",
+      "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+      "title_en": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016",
+      "category": "기타",
+      "primary_source": "Channel News Asia",
+      "excerpt": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say Reuters",
+      "excerpt_en": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say Reuters",
+      "excerpt_source": "Reuters",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Channel News Asia",
+        "Reuters"
+      ],
+      "first_published_at": "2026-12-31T15:03:44+09:00",
+      "latest_published_at": "2026-12-31T17:44:15+09:00",
+      "articles": [
+        {
+          "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5",
+          "published_at": "17:44"
+        },
+        {
+          "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/business/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-6745016",
+          "published_at": "15:03"
+        }
+      ]
+    },
+    {
+      "id": "world-78",
+      "title": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch",
+      "title_en": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch",
+      "title_source": "earliest_pick",
+      "title_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZW1XTkgxcHpiQjBuVlA4LVdvXzRqS1BMZWVhSzh0VG1FRjA1RHhISm9Xa3BuanJFX2lUMFg2dmZfUHJDNktqZjA2c3FIVkFmelhYaTN3Y0llWnR6YmNTdUxtQTYtcUF6Z3c2S1hGNzNOUnBrMWs5WUtHMVB3Q3NaREhFVkFCTUpXcG5iNVIzUEpMVFlMLURwZzVKbUtMYlYxT0FrcjRvbnVnZWM?oc=5",
+      "category": "기타",
+      "primary_source": "AP News",
+      "excerpt": "A report by the New Mexico Survivors Truth Commission includes an unnamed woman’s allegation against Bill Clinton concerning abuse at Epstein’s Zorro Ranch.",
+      "excerpt_en": "A report by the New Mexico Survivors Truth Commission includes an unnamed woman’s allegation against Bill Clinton concerning abuse at Epstein’s Zorro Ranch.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/bill-clinton-denies-sexually-abusing-girl-at-epsteins-zorro-ranch-after-new-report-101798709331315.html",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "AP News",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2026-12-31T03:37:00+09:00",
+      "latest_published_at": "2026-12-31T09:37:09+09:00",
+      "articles": [
+        {
+          "title": "Bill Clinton denies sexually abusing girl at Epstein's Zorro Ranch after new report",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/bill-clinton-denies-sexually-abusing-girl-at-epsteins-zorro-ranch-after-new-report-101798709331315.html",
+          "published_at": "09:37"
+        },
+        {
+          "title": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZW1XTkgxcHpiQjBuVlA4LVdvXzRqS1BMZWVhSzh0VG1FRjA1RHhISm9Xa3BuanJFX2lUMFg2dmZfUHJDNktqZjA2c3FIVkFmelhYaTN3Y0llWnR6YmNTdUxtQTYtcUF6Z3c2S1hGNzNOUnBrMWs5WUtHMVB3Q3NaREhFVkFCTUpXcG5iNVIzUEpMVFlMLURwZzVKbUtMYlYxT0FrcjRvbnVnZWM?oc=5",
+          "published_at": "03:37"
+        }
+      ]
+    },
+    {
+      "id": "world-285",
       "title": "Island nation Kiribati, New Zealand’s Auckland ring in New Year 2027",
       "title_en": "Island nation Kiribati, New Zealand’s Auckland ring in New Year 2027",
       "title_source": "earliest_pick",
@@ -1754,14 +2156,14 @@
       "excerpt_source": "Hindustan Times",
       "excerpt_url": "https://www.hindustantimes.com/world-news/island-nation-kiribati-new-zealand-s-auckland-ring-in-new-year-2027-101798715641696.html",
       "translation_status": "failed",
-      "score": 55,
+      "score": 53,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
+        "time_score": 2,
+        "raw75": 40
       },
       "area_value": 2,
       "article_count": 2,
@@ -1789,7 +2191,7 @@
       ]
     },
     {
-      "id": "world-294",
+      "id": "world-298",
       "title": "CIA finds Cuba’s drones could not reach continental US, despite Trump’s ‘direct threat’ claim: Report",
       "title_en": "CIA finds Cuba’s drones could not reach continental US, despite Trump’s ‘direct threat’ claim: Report",
       "title_source": "earliest_pick",
@@ -1801,14 +2203,14 @@
       "excerpt_source": "CBS News",
       "excerpt_url": "https://www.cbsnews.com/video/cia-concluded-cubas-drones-werent-capable-of-reaching-the-us-officials-tell-cbs-news/",
       "translation_status": "failed",
-      "score": 55,
+      "score": 53,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
+        "time_score": 2,
+        "raw75": 40
       },
       "area_value": 2,
       "article_count": 2,
@@ -1836,26 +2238,73 @@
       ]
     },
     {
-      "id": "world-304",
+      "id": "world-299",
+      "title": "Some flights will take off in 2027 and \"literally travel back in time\"",
+      "title_en": "Some flights will take off in 2027 and \"literally travel back in time\"",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.cbsnews.com/news/flights-taking-off-2027-landing-2026-literally-travel-back-in-time/",
+      "category": "유럽",
+      "primary_source": "CBS News",
+      "excerpt": "PARIS (FRANCE) - A few lucky travellers will get to celebrate the New Year twice this year, and they will not be flying in a special time machine -- just ordinary planes. At least 37 flights, includin",
+      "excerpt_en": "PARIS (FRANCE) - A few lucky travellers will get to celebrate the New Year twice this year, and they will not be flying in a special time machine -- just ordinary planes. At least 37 flights, includin",
+      "excerpt_source": "Bangkok Post",
+      "excerpt_url": "https://www.bangkokpost.com/world/3380226/at-least-37-flights-set-to-take-off-in-2027-and-land-in-2026",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Bangkok Post",
+        "CBS News"
+      ],
+      "first_published_at": "2026-12-31T11:57:44+09:00",
+      "latest_published_at": "2026-12-31T16:52:00+09:00",
+      "articles": [
+        {
+          "title": "At least 37 flights set to take off in 2027 and land in 2026",
+          "source_name": "Bangkok Post",
+          "url": "https://www.bangkokpost.com/world/3380226/at-least-37-flights-set-to-take-off-in-2027-and-land-in-2026",
+          "published_at": "16:52"
+        },
+        {
+          "title": "Some flights will take off in 2027 and \"literally travel back in time\"",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/news/flights-taking-off-2027-landing-2026-literally-travel-back-in-time/",
+          "published_at": "11:57"
+        }
+      ]
+    },
+    {
+      "id": "world-302",
       "title": "Rewind 2026: The world confronts new wars, AI concerns and an uncertain future",
       "title_en": "Rewind 2026: The world confronts new wars, AI concerns and an uncertain future",
       "title_source": "earliest_pick",
       "title_url": "https://www.hindustantimes.com/world-news/rewind-2026-the-world-confronts-new-wars-ai-concerns-and-an-uncertain-future-101798684253453.html",
       "category": "기타",
       "primary_source": "Hindustan Times",
-      "excerpt": "The world began ringing in the new year on Thursday after a 2026 that was dominated by wars, and growing concerns about the potential threats posed by AI.",
-      "excerpt_en": "The world began ringing in the new year on Thursday after a 2026 that was dominated by wars, and growing concerns about the potential threats posed by AI.",
+      "excerpt": "The world began ringing in the new year Thursday after a 2026 that was dominated by wars and growing concerns about the potential threats posed by AI.",
+      "excerpt_en": "The world began ringing in the new year Thursday after a 2026 that was dominated by wars and growing concerns about the potential threats posed by AI.",
       "excerpt_source": "NBC News",
       "excerpt_url": "https://www.nbcnews.com/world/north-america/new-year-eve-day-iran-war-ukraine-russia-ai-political-upheaval-trump-rcna617207",
       "translation_status": "failed",
-      "score": 55,
+      "score": 53,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
+        "time_score": 2,
+        "raw75": 40
       },
       "area_value": 2,
       "article_count": 2,
@@ -1883,195 +2332,7 @@
       ]
     },
     {
-      "id": "world-1",
-      "title": "Trump signs US aviation safety bill after fatal air collision",
-      "title_en": "Trump signs US aviation safety bill after fatal air collision",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHI1TzZ5YzdBdXh3ZnVEdnZQZ1NnMjJCY0VRdWloNWZNaWx5Z20wSUlqLWNVQWlUOVQ0Mmo5X0tKV2QxQnhFbVlnVEthRjhFRTZIa2VkYmI5Y1dsaE1sYm1jMzd0dlg1dUNZQUdELU1uLXlVd3p1SjRxVkQ2d2xaRUV6ZmZrWFBWNFRQODA4TEw0c3dKMU9Rdm5pOGdnb0IyVGdWZHBNV21vaGNsWUFyOUdaQ1g?oc=5",
-      "category": "미국",
-      "primary_source": "Reuters",
-      "excerpt": "Prompted by the January 2025 midair collision between an American Airlines regional jet and a US Army Black Hawk helicopter, the law will require passenger airplanes to be equipped with technology sho",
-      "excerpt_en": "Prompted by the January 2025 midair collision between an American Airlines regional jet and a US Army Black Hawk helicopter, the law will require passenger airplanes to be equipped with technology sho",
-      "excerpt_source": "Channel News Asia",
-      "excerpt_url": "https://www.channelnewsasia.com/world/us-aviation-safety-law-air-collision-6744806",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Channel News Asia",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-31T12:16:21+09:00",
-      "latest_published_at": "2026-12-31T12:21:40+09:00",
-      "articles": [
-        {
-          "title": "Trump signs US aviation safety legislation after fatal air collision",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/us-aviation-safety-law-air-collision-6744806",
-          "published_at": "12:21"
-        },
-        {
-          "title": "Trump signs US aviation safety bill after fatal air collision",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHI1TzZ5YzdBdXh3ZnVEdnZQZ1NnMjJCY0VRdWloNWZNaWx5Z20wSUlqLWNVQWlUOVQ0Mmo5X0tKV2QxQnhFbVlnVEthRjhFRTZIa2VkYmI5Y1dsaE1sYm1jMzd0dlg1dUNZQUdELU1uLXlVd3p1SjRxVkQ2d2xaRUV6ZmZrWFBWNFRQODA4TEw0c3dKMU9Rdm5pOGdnb0IyVGdWZHBNV21vaGNsWUFyOUdaQ1g?oc=5",
-          "published_at": "12:16"
-        }
-      ]
-    },
-    {
-      "id": "world-9",
-      "title": "Xi says China attains year's major economic goals, expects growth of about 4.6%",
-      "title_en": "Xi says China attains year's major economic goals, expects growth of about 4.6%",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/east-asia/xi-says-china-attains-major-economic-goals-6744661",
-      "category": "아시아",
-      "primary_source": "Channel News Asia",
-      "excerpt": "China's booming exports have helped sustain economic growth despite weak domestic consumption and a prolonged property market downturn.",
-      "excerpt_en": "China's booming exports have helped sustain economic growth despite weak domestic consumption and a prolonged property market downturn.",
-      "excerpt_source": "Channel News Asia",
-      "excerpt_url": "https://www.channelnewsasia.com/east-asia/xi-says-china-attains-major-economic-goals-6744661",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Channel News Asia",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-31T10:38:00+09:00",
-      "latest_published_at": "2026-12-31T12:55:03+09:00",
-      "articles": [
-        {
-          "title": "Xi says China attains year's major economic goals, expects growth of about 4.6%",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWZtNlV1eHgtcUhneGxSdzRmNnRnRkNGdHZKUjMwUGUzU2lKMHFWLXMwdFRvZWN3cEpsMm5nREhyVklGcmd2dHFYcGhBSWFBenktMGNxQnlWV213M1M3YkY1SzJ1bVNCMmNiUE11TG1pOTBka3NyN0xMVUp2SFF5U3paR08xcXl6STBYdnhpamJ4ZzZSeThDZHZueWNUVUlCazVtOHZmaDEzaVZNUjM5UTJRZGJfanRhOUlZMw?oc=5",
-          "published_at": "12:55"
-        },
-        {
-          "title": "Xi says China attains year's major economic goals, expects growth of about 4.6%",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/east-asia/xi-says-china-attains-major-economic-goals-6744661",
-          "published_at": "10:38"
-        }
-      ]
-    },
-    {
-      "id": "world-38",
-      "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline",
-      "title_en": "Trump bans money transfers from US to Somalia, threatening vital lifeline",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
-      "category": "미국",
-      "primary_source": "Reuters",
-      "excerpt": "Trump bans money transfers from US to Somalia, threatening vital lifeline Reuters",
-      "excerpt_en": "Trump bans money transfers from US to Somalia, threatening vital lifeline Reuters",
-      "excerpt_source": "Reuters",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Reuters",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-31T10:10:04+09:00",
-      "latest_published_at": "2026-12-31T11:49:26+09:00",
-      "articles": [
-        {
-          "title": "Trump blocks US money transfers to Somalia over terror claims as officials warn of ‘devastating’ impact",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-blocks-money-transfers-somalia-b3110626.html",
-          "published_at": "11:49"
-        },
-        {
-          "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
-          "published_at": "10:10"
-        }
-      ]
-    },
-    {
-      "id": "world-52",
-      "title": "‘Look the other way’: New Epstein ranch report exposes missed chances to investigate abuse",
-      "title_en": "‘Look the other way’: New Epstein ranch report exposes missed chances to investigate abuse",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.smh.com.au/world/north-america/look-the-other-way-new-epstein-ranch-report-exposes-missed-chances-to-investigate-abuse-20261231-p61pgx.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "category": "기타",
-      "primary_source": "Sydney Morning Herald",
-      "excerpt": "Numerous missed opportunities to investigate allegations of sexual abuse at Epstein’s New Mexico ranch over several decades are cited in a 332-page report released by the New Mexico Truth Commission.",
-      "excerpt_en": "Numerous missed opportunities to investigate allegations of sexual abuse at Epstein’s New Mexico ranch over several decades are cited in a 332-page report released by the New Mexico Truth Commission.",
-      "excerpt_source": "Sydney Morning Herald",
-      "excerpt_url": "https://www.smh.com.au/world/north-america/look-the-other-way-new-epstein-ranch-report-exposes-missed-chances-to-investigate-abuse-20261231-p61pgx.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Reuters",
-        "Sydney Morning Herald"
-      ],
-      "first_published_at": "2026-12-31T04:30:00+09:00",
-      "latest_published_at": "2026-12-31T05:09:10+09:00",
-      "articles": [
-        {
-          "title": "New Mexico Epstein report exposes missed chances to investigate abuse",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnVibmVBVmVBZnNXSGtHUGpKaEM1N24tWm5PejZFRm1mMzM2TUlMZ0hXaDZ4TV9OUjZFX0NsRDdlYnI4TVd1dmpydU8wb0V4eG5oWHVrdG9kQUpud2N5NlJOTEZKei1TaHpUT1d0WlFGUXVXMURfd1k4RXNuX0c4c3kxOFdnS3dRVTdPSWtVTFRkd0ozS3NoQWprVm9YanJkNzFqWXQydkpnUWxWRWNiNVVrZGR5OTY0R0tV?oc=5",
-          "published_at": "05:09"
-        },
-        {
-          "title": "‘Look the other way’: New Epstein ranch report exposes missed chances to investigate abuse",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/north-america/look-the-other-way-new-epstein-ranch-report-exposes-missed-chances-to-investigate-abuse-20261231-p61pgx.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "04:30"
-        }
-      ]
-    },
-    {
-      "id": "world-53",
+      "id": "world-62",
       "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
       "title_en": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
       "title_source": "earliest_pick",
@@ -2083,14 +2344,14 @@
       "excerpt_source": "Reuters",
       "excerpt_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNDZ4SUZuNVJpdktKR3BHbEFOc3Y4dWFMeGJ4cFFKWVp3dWpVbGdGdlEyenpKSkZleTFMcDBCdWY3REtqNXByMjg4MF9CalAxejYxZUVaV1d2cXQzaVFSeDBFYzJZMy1rc2hhZmNtWDR3bFRkVDduMm11Tmx5TUR1UUpxTGw0SVFfbGJOMnoxb1o1X0FCUGUyZV9KMU8wTWVUbzY3Nm9yRkFveFo1NG5VOEV1LVRvd0VKR2c?oc=5",
       "translation_status": "failed",
-      "score": 53,
+      "score": 52,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
+        "time_score": 1,
+        "raw75": 39
       },
       "area_value": 2,
       "article_count": 2,
@@ -2118,26 +2379,26 @@
       ]
     },
     {
-      "id": "world-54",
-      "title": "Iranian state media carry video threatening Trump shooting",
-      "title_en": "Iranian state media carry video threatening Trump shooting",
+      "id": "world-64",
+      "title": "‘Look the other way’: New Epstein ranch report exposes missed chances to investigate abuse",
+      "title_en": "‘Look the other way’: New Epstein ranch report exposes missed chances to investigate abuse",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFVZeklHSUwtM2twWFFxbjRlSXk3ZXh6SmdIYzQ0SlJDc0h6UjhCa0xlZ2V5Y0RRcEMtRVlNaHhESWVMelJsemlTMklvdUpPWVhtRlFBTlhnUzVLaTR1aGVCVTJZMDYtSC1JN0t6OXRYOFJIbEtKdmQwclRRS21PcEFIejBmVURZamMtNDZqYkhQT3B0ZlJkcnB3bF9FM0w4cEt0ak53YVVHMUFqVC1CYmtB?oc=5",
-      "category": "중동",
-      "primary_source": "Reuters",
-      "excerpt": "Iranian state media has broadcast a video that depicts Donald Trump being assassinated.",
-      "excerpt_en": "Iranian state media has broadcast a video that depicts Donald Trump being assassinated.",
-      "excerpt_source": "Sky News",
-      "excerpt_url": "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818",
+      "title_url": "https://www.smh.com.au/world/north-america/look-the-other-way-new-epstein-ranch-report-exposes-missed-chances-to-investigate-abuse-20261231-p61pgx.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "category": "기타",
+      "primary_source": "Sydney Morning Herald",
+      "excerpt": "Numerous missed opportunities to investigate allegations of sexual abuse at Epstein’s New Mexico ranch over several decades are cited in a 332-page report released by the New Mexico Truth Commission.",
+      "excerpt_en": "Numerous missed opportunities to investigate allegations of sexual abuse at Epstein’s New Mexico ranch over several decades are cited in a 332-page report released by the New Mexico Truth Commission.",
+      "excerpt_source": "Sydney Morning Herald",
+      "excerpt_url": "https://www.smh.com.au/world/north-america/look-the-other-way-new-epstein-ranch-report-exposes-missed-chances-to-investigate-abuse-20261231-p61pgx.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "translation_status": "failed",
-      "score": 53,
+      "score": 52,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
+        "time_score": 1,
+        "raw75": 39
       },
       "area_value": 2,
       "article_count": 2,
@@ -2145,492 +2406,22 @@
       "source_count": 2,
       "sources": [
         "Reuters",
-        "Sky News"
-      ],
-      "first_published_at": "2026-12-30T22:13:20+09:00",
-      "latest_published_at": "2026-12-31T04:41:00+09:00",
-      "articles": [
-        {
-          "title": "Iran media broadcasts video that depicts Trump's assassination",
-          "source_name": "Sky News",
-          "url": "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818",
-          "published_at": "04:41"
-        },
-        {
-          "title": "Iranian state media carry video threatening Trump shooting",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFVZeklHSUwtM2twWFFxbjRlSXk3ZXh6SmdIYzQ0SlJDc0h6UjhCa0xlZ2V5Y0RRcEMtRVlNaHhESWVMelJsemlTMklvdUpPWVhtRlFBTlhnUzVLaTR1aGVCVTJZMDYtSC1JN0t6OXRYOFJIbEtKdmQwclRRS21PcEFIejBmVURZamMtNDZqYkhQT3B0ZlJkcnB3bF9FM0w4cEt0ak53YVVHMUFqVC1CYmtB?oc=5",
-          "published_at": "22:13"
-        }
-      ]
-    },
-    {
-      "id": "world-57",
-      "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
-      "title_en": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5",
-      "category": "기타",
-      "primary_source": "Reuters",
-      "excerpt": "Microsoft AI chief Suleyman has predicted a major AI safety incident in 2027, while also forecasting medical breakthroughs and wider use of humanoid robots.",
-      "excerpt_en": "Microsoft AI chief Suleyman has predicted a major AI safety incident in 2027, while also forecasting medical breakthroughs and wider use of humanoid robots.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/ai-could-become-smarter-than-humans-in-2027-microsoft-ai-chief-warns-of-safety-risks-101798676505559.html",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2026-12-30T20:53:31+09:00",
-      "latest_published_at": "2026-12-31T01:12:46+09:00",
-      "articles": [
-        {
-          "title": "AI could become smarter than humans in 2027, Microsoft AI chief warns of safety risks",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/ai-could-become-smarter-than-humans-in-2027-microsoft-ai-chief-warns-of-safety-risks-101798676505559.html",
-          "published_at": "01:12"
-        },
-        {
-          "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5",
-          "published_at": "20:53"
-        }
-      ]
-    },
-    {
-      "id": "world-121",
-      "title": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems",
-      "title_en": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s-400-systems-101798708003969.html",
-      "category": "유럽",
-      "primary_source": "Hindustan Times",
-      "excerpt": "The ministry said the transfer of the S-400s had begun on Dec. 24 but that it could not disclose the country of destination for security reasons.",
-      "excerpt_en": "The ministry said the transfer of the S-400s had begun on Dec. 24 but that it could not disclose the country of destination for security reasons.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s-400-systems-101798708003969.html",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2026-12-31T09:12:03+09:00",
-      "latest_published_at": "2026-12-31T11:29:04+09:00",
-      "articles": [
-        {
-          "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
-          "published_at": "11:29"
-        },
-        {
-          "title": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s-400-systems-101798708003969.html",
-          "published_at": "09:12"
-        }
-      ]
-    },
-    {
-      "id": "world-182",
-      "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-      "title_en": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-      "category": "중동",
-      "primary_source": "New York Times",
-      "excerpt": "Omani national Hammam al-Hammami – who authorities in Dubai allege began his descent into extremism while living in Australia – faces charges including hijacking an aircraft, attempted murder and prom",
-      "excerpt_en": "Omani national Hammam al-Hammami – who authorities in Dubai allege began his descent into extremism while living in Australia – faces charges including hijacking an aircraft, attempted murder and prom",
-      "excerpt_source": "Sydney Morning Herald",
-      "excerpt_url": "https://www.smh.com.au/world/middle-east/flydubai-co-pilot-charged-with-terrorism-over-attempted-suicide-attack-on-tel-aviv-flight-20261231-p61ph3.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 10,
-        "breaking_score": 7,
-        "time_score": 1,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "New York Times",
         "Sydney Morning Herald"
       ],
-      "first_published_at": "2026-12-30T20:05:08+09:00",
-      "latest_published_at": "2026-12-30T22:57:12+09:00",
+      "first_published_at": "2026-12-31T04:30:00+09:00",
+      "latest_published_at": "2026-12-31T05:09:10+09:00",
       "articles": [
         {
-          "title": "Flydubai co-pilot charged with terrorism over attempted suicide hijack of Tel Aviv flight",
+          "title": "New Mexico Epstein report exposes missed chances to investigate abuse",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnVibmVBVmVBZnNXSGtHUGpKaEM1N24tWm5PejZFRm1mMzM2TUlMZ0hXaDZ4TV9OUjZFX0NsRDdlYnI4TVd1dmpydU8wb0V4eG5oWHVrdG9kQUpud2N5NlJOTEZKei1TaHpUT1d0WlFGUXVXMURfd1k4RXNuX0c4c3kxOFdnS3dRVTdPSWtVTFRkd0ozS3NoQWprVm9YanJkNzFqWXQydkpnUWxWRWNiNVVrZGR5OTY0R0tV?oc=5",
+          "published_at": "05:09"
+        },
+        {
+          "title": "‘Look the other way’: New Epstein ranch report exposes missed chances to investigate abuse",
           "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/middle-east/flydubai-co-pilot-charged-with-terrorism-over-attempted-suicide-attack-on-tel-aviv-flight-20261231-p61ph3.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "22:57"
-        },
-        {
-          "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
-          "source_name": "New York Times",
-          "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
-          "published_at": "20:05"
-        }
-      ]
-    },
-    {
-      "id": "world-239",
-      "title": "Panama ex-president gets 10-year jail term in bribery scandal, but avoids prison",
-      "title_en": "Panama ex-president gets 10-year jail term in bribery scandal, but avoids prison",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.scmp.com/news/world/americas/article/3379879/panama-ex-president-gets-10-year-jail-term-bribery-scandal-avoids-prison",
-      "category": "미국",
-      "primary_source": "SCMP",
-      "excerpt": "A Panamanian court convicted former president Ricardo Martinelli of money laundering and sentenced him to 10 years in prison over millions of dollars in bribes paid by Brazilian construction giant Ode",
-      "excerpt_en": "A Panamanian court convicted former president Ricardo Martinelli of money laundering and sentenced him to 10 years in prison over millions of dollars in bribes paid by Brazilian construction giant Ode",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/americas/article/3379879/panama-ex-president-gets-10-year-jail-term-bribery-scandal-avoids-prison",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "ABC News",
-        "SCMP"
-      ],
-      "first_published_at": "2026-12-31T03:24:37+09:00",
-      "latest_published_at": "2026-12-31T04:04:12+09:00",
-      "articles": [
-        {
-          "title": "Panama’s ex-President Martinelli sentenced to 10 years in prison in Odebrecht bribery scandal",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/panamas-president-martinelli-sentenced-10-years-prison-odebrecht-139273589",
-          "published_at": "04:04"
-        },
-        {
-          "title": "Panama ex-president gets 10-year jail term in bribery scandal, but avoids prison",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3379879/panama-ex-president-gets-10-year-jail-term-bribery-scandal-avoids-prison",
-          "published_at": "03:24"
-        }
-      ]
-    },
-    {
-      "id": "world-243",
-      "title": "Microsoft AI head warns of ‘loss of control’ in 2027",
-      "title_en": "Microsoft AI head warns of ‘loss of control’ in 2027",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/microsoft-ai-head-warns-of-loss-of-control-in-2027-artificial-intelligence-mustafa-suleyman-101798679875020.html",
-      "category": "기타",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge ",
-      "excerpt_en": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge ",
-      "excerpt_source": "Sky News",
-      "excerpt_url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Sky News"
-      ],
-      "first_published_at": "2026-12-31T01:24:17+09:00",
-      "latest_published_at": "2026-12-31T03:14:00+09:00",
-      "articles": [
-        {
-          "title": "Microsoft boss reveals his 15 AI predictions for next year",
-          "source_name": "Sky News",
-          "url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
-          "published_at": "03:14"
-        },
-        {
-          "title": "Microsoft AI head warns of ‘loss of control’ in 2027",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/microsoft-ai-head-warns-of-loss-of-control-in-2027-artificial-intelligence-mustafa-suleyman-101798679875020.html",
-          "published_at": "01:24"
-        }
-      ]
-    },
-    {
-      "id": "world-264",
-      "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags: report",
-      "title_en": "Staff at Epstein's New Mexico ranch saw young women but no red flags: report",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.cbc.ca/news/world/esptein-new-mexico-final-report-9.7477622?cmp=rss",
-      "category": "기타",
-      "primary_source": "CBC",
-      "excerpt": "Workers at Jeffrey Epstein's ranch in New Mexico saw young women coming and going, but in depositions given as part of an investigation by the state's truth commission, they denied seeing any who appe",
-      "excerpt_en": "Workers at Jeffrey Epstein's ranch in New Mexico saw young women coming and going, but in depositions given as part of an investigation by the state's truth commission, they denied seeing any who appe",
-      "excerpt_source": "CBC",
-      "excerpt_url": "https://www.cbc.ca/news/world/esptein-new-mexico-final-report-9.7477622?cmp=rss",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "CBC",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-30T23:22:13+09:00",
-      "latest_published_at": "2026-12-31T09:50:18+09:00",
-      "articles": [
-        {
-          "title": "Epstein Zorro Ranch report reveals shredded files, secret cover-up and feds halting investigation",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/epstein-new-mexico-zorro-ranch-report-b3110555.html",
-          "published_at": "09:50"
-        },
-        {
-          "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags: report",
-          "source_name": "CBC",
-          "url": "https://www.cbc.ca/news/world/esptein-new-mexico-final-report-9.7477622?cmp=rss",
-          "published_at": "23:22"
-        }
-      ]
-    },
-    {
-      "id": "world-266",
-      "title": "Rapper Future accused of raping and assaulting pregnant ex-girlfriend",
-      "title_en": "Rapper Future accused of raping and assaulting pregnant ex-girlfriend",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/crime/future-lawsuit-abuse-assault-girlfriend-b3110503.html",
-      "category": "미국",
-      "primary_source": "The Independent",
-      "excerpt": "US rapper Future is accused of raping and assaulting an ex-girlfriend over several years, including when she was pregnant with his child.",
-      "excerpt_en": "US rapper Future is accused of raping and assaulting an ex-girlfriend over several years, including when she was pregnant with his child.",
-      "excerpt_source": "ABC News Australia",
-      "excerpt_url": "https://www.abc.net.au/news/2026-12-31/us-rapper-future-accused-of-raping-ex-girlfriend/107548552",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "ABC News Australia",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-31T08:14:11+09:00",
-      "latest_published_at": "2026-12-31T09:14:11+09:00",
-      "articles": [
-        {
-          "title": "US rapper Future accused of raping ex-girlfriend",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2026-12-31/us-rapper-future-accused-of-raping-ex-girlfriend/107548552",
-          "published_at": "09:14"
-        },
-        {
-          "title": "Rapper Future accused of raping and assaulting pregnant ex-girlfriend",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/future-lawsuit-abuse-assault-girlfriend-b3110503.html",
-          "published_at": "08:14"
-        }
-      ]
-    },
-    {
-      "id": "world-76",
-      "title": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’",
-      "title_en": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5",
-      "category": "기타",
-      "primary_source": "AP News",
-      "excerpt": "Luca de Meo, chief executive of Gucci’s parent company Kering, has apologised after he described high-end luxury consumers who spend as much as 100,000 euros ($163,000) a year as “crazy people”.",
-      "excerpt_en": "Luca de Meo, chief executive of Gucci’s parent company Kering, has apologised after he described high-end luxury consumers who spend as much as 100,000 euros ($163,000) a year as “crazy people”.",
-      "excerpt_source": "Sydney Morning Herald",
-      "excerpt_url": "https://www.smh.com.au/world/gucci-owner-s-ceo-says-big-spenders-are-milked-like-cows-20261231-p61pgd.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "AP News",
-        "Sydney Morning Herald"
-      ],
-      "first_published_at": "2026-12-30T21:17:00+09:00",
-      "latest_published_at": "2026-12-30T21:19:04+09:00",
-      "articles": [
-        {
-          "title": "Gucci owner’s CEO says big spenders are milked ‘like cows’",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/gucci-owner-s-ceo-says-big-spenders-are-milked-like-cows-20261231-p61pgd.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "21:19"
-        },
-        {
-          "title": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5",
-          "published_at": "21:17"
-        }
-      ]
-    },
-    {
-      "id": "world-78",
-      "title": "Fabled Route 66 inspired songs and road trips. Now it's won designation as a national historic trail",
-      "title_en": "Fabled Route 66 inspired songs and road trips. Now it's won designation as a national historic trail",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPamZNb1VQazNCRFhSUUlNUXo2MDJ4WDZtWEY4b0k3c2RaQ1ZiRFd6aGQzMFZjdkV2bmF0UmdDOFk3alZad0VyODFLT3BOTjVCM1htckd1ekNFbjJYM0x1Q0dmUUVJZWJBV01ub2hCZkU1a2todnFhLUloVzQ5cjYyMU94R0xxbFB6TkFpaUdBMjIxMFk2andsUWRjVUJYMW15ZHRXOQ?oc=5",
-      "category": "기타",
-      "primary_source": "AP News",
-      "excerpt": "Fabled Route 66 inspired songs and road trips. Now it's won designation as a national historic trail AP News",
-      "excerpt_en": "Fabled Route 66 inspired songs and road trips. Now it's won designation as a national historic trail AP News",
-      "excerpt_source": "AP News",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPamZNb1VQazNCRFhSUUlNUXo2MDJ4WDZtWEY4b0k3c2RaQ1ZiRFd6aGQzMFZjdkV2bmF0UmdDOFk3alZad0VyODFLT3BOTjVCM1htckd1ekNFbjJYM0x1Q0dmUUVJZWJBV01ub2hCZkU1a2todnFhLUloVzQ5cjYyMU94R0xxbFB6TkFpaUdBMjIxMFk2andsUWRjVUJYMW15ZHRXOQ?oc=5",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "AP News",
-        "The Independent"
-      ],
-      "first_published_at": "2026-12-30T21:31:00+09:00",
-      "latest_published_at": "2026-12-30T21:49:36+09:00",
-      "articles": [
-        {
-          "title": "Iconic Route 66 finally wins national historic trail designation",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/route-66-national-historic-trail-trump-b3110377.html",
-          "published_at": "21:49"
-        },
-        {
-          "title": "Fabled Route 66 inspired songs and road trips. Now it's won designation as a national historic trail",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPamZNb1VQazNCRFhSUUlNUXo2MDJ4WDZtWEY4b0k3c2RaQ1ZiRFd6aGQzMFZjdkV2bmF0UmdDOFk3alZad0VyODFLT3BOTjVCM1htckd1ekNFbjJYM0x1Q0dmUUVJZWJBV01ub2hCZkU1a2todnFhLUloVzQ5cjYyMU94R0xxbFB6TkFpaUdBMjIxMFk2andsUWRjVUJYMW15ZHRXOQ?oc=5",
-          "published_at": "21:31"
-        }
-      ]
-    },
-    {
-      "id": "world-84",
-      "title": "Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva",
-      "title_en": "Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb2dlMGwySUdGZnBrMVFXTDJ6djZwaDBoQXBYSnNFMlp3ZS1qZmRXYkJrLVZMZlZYakxGUGJfN0xEWDFtMWw2cWpoVjVUR1Q1V2RKa3VvaWVyWlJiZHRhOXRCcndlQzItWEVHbHgwUzJtX3B6Q2ZNM19JUHFQQl9mb1FoczJwWWZ5Rng2OHBvakFWT2h3RXNybUNmbmlKU1JIaGwyVnRCaFJQNXZpWEgwZ3ZtU0dZcEZwNXRSTllBaVZCUU1NcHc?oc=5",
-      "category": "기타",
-      "primary_source": "AP News",
-      "excerpt": "Brazil's President Luiz Inácio Lula da Silva has appointed Jorge Viana as Environment Minister in his fourth term",
-      "excerpt_en": "Brazil's President Luiz Inácio Lula da Silva has appointed Jorge Viana as Environment Minister in his fourth term",
-      "excerpt_source": "ABC News",
-      "excerpt_url": "https://abcnews.com/International/wireStory/brazils-lula-taps-jorge-viana-environment-minister-snubbing-139270264",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "ABC News",
-        "AP News"
-      ],
-      "first_published_at": "2026-12-30T22:43:00+09:00",
-      "latest_published_at": "2026-12-30T23:24:38+09:00",
-      "articles": [
-        {
-          "title": "Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/brazils-lula-taps-jorge-viana-environment-minister-snubbing-139270264",
-          "published_at": "23:24"
-        },
-        {
-          "title": "Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb2dlMGwySUdGZnBrMVFXTDJ6djZwaDBoQXBYSnNFMlp3ZS1qZmRXYkJrLVZMZlZYakxGUGJfN0xEWDFtMWw2cWpoVjVUR1Q1V2RKa3VvaWVyWlJiZHRhOXRCcndlQzItWEVHbHgwUzJtX3B6Q2ZNM19JUHFQQl9mb1FoczJwWWZ5Rng2OHBvakFWT2h3RXNybUNmbmlKU1JIaGwyVnRCaFJQNXZpWEgwZ3ZtU0dZcEZwNXRSTllBaVZCUU1NcHc?oc=5",
-          "published_at": "22:43"
+          "url": "https://www.smh.com.au/world/north-america/look-the-other-way-new-epstein-ranch-report-exposes-missed-chances-to-investigate-abuse-20261231-p61pgx.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "04:30"
         }
       ]
     }
