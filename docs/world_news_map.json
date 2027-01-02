@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "batch_time": "06:00",
+  "batch_time": "12:00",
   "timezone": "Asia/Seoul",
   "batch_slots": [
     "00:00",
@@ -8,52 +8,61 @@
     "12:00",
     "18:00"
   ],
-  "updated_at": "2027-01-02T08:42:50.994314+09:00",
+  "updated_at": "2027-01-02T12:45:05.488954+09:00",
   "score_version": "world-0.1",
   "clustering_method": "tfidf_word1-2gram_greedy_centroid(en)",
   "translation_engine": "deep-translator(google)",
   "view_mode": "world",
   "source_count_total": 26,
-  "article_count_total": 447,
-  "cluster_count_total": 364,
+  "article_count_total": 465,
+  "cluster_count_total": 368,
   "clusters": [
     {
-      "id": "world-24",
-      "title": "Ukraine accuses Russia of killing 6 people during New Year truce",
-      "title_en": "Ukraine accuses Russia of killing 6 people during New Year truce",
+      "id": "world-31",
+      "title": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+      "title_en": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
       "title_source": "earliest_pick",
-      "title_url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
+      "title_url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
       "category": "유럽",
-      "primary_source": "CBS News",
+      "primary_source": "Euronews",
       "excerpt": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48",
       "excerpt_en": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48",
       "excerpt_source": "France24",
       "excerpt_url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
       "translation_status": "failed",
-      "score": 96,
+      "score": 95,
       "score_breakdown": {
         "article_score": 25,
         "diversity_score": 20,
         "major_score": 15,
         "breaking_score": 9,
-        "time_score": 3,
-        "raw75": 72
+        "time_score": 2,
+        "raw75": 71
       },
-      "area_value": 7,
-      "article_count": 7,
+      "area_value": 10,
+      "article_count": 10,
       "syndicated_count": 0,
-      "source_count": 6,
+      "source_count": 9,
       "sources": [
+        "Al Jazeera",
         "CBS News",
         "Channel News Asia",
+        "Euronews",
         "France24",
+        "NBC News",
         "Reuters",
         "Sky News",
         "The Independent"
       ],
-      "first_published_at": "2027-01-01T12:26:21+09:00",
-      "latest_published_at": "2027-01-01T22:42:59+09:00",
+      "first_published_at": "2027-01-01T09:27:06+09:00",
+      "latest_published_at": "2027-01-01T23:37:25+09:00",
       "articles": [
+        {
+          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+          "published_at": "23:37"
+        },
         {
           "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires",
           "source_name": "Reuters",
@@ -71,6 +80,12 @@
           "source_name": "Channel News Asia",
           "url": "https://www.channelnewsasia.com/world/russia-ukraine-accuse-each-other-thousands-new-year-truce-violations-6745686",
           "published_at": "21:54"
+        },
+        {
+          "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
+          "source_name": "NBC News",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
+          "published_at": "21:27"
         },
         {
           "title": "Russia, Ukraine accuse each other of ceasefire violations",
@@ -95,11 +110,92 @@
           "source_name": "CBS News",
           "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
           "published_at": "12:26"
+        },
+        {
+          "title": "Russia and Ukraine exchange 700 prisoners of war in New Year truce",
+          "source_name": "Euronews",
+          "url": "https://www.euronews.com/video/2027/01/01/russia-and-ukraine-exchange-700-prisoners-of-war-in-new-year-truce",
+          "published_at": "09:27"
         }
       ]
     },
     {
-      "id": "world-212",
+      "id": "world-100",
+      "title": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
+      "title_en": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520",
+      "category": "중동",
+      "primary_source": "NBC News",
+      "excerpt": "The United States and Israel launched multiple strikes against Iran, a U.S. official confirmed to NBC News. It comes after explosions were reported across the Islamic Republic. NBC News' Yamiche Alcin",
+      "excerpt_en": "The United States and Israel launched multiple strikes against Iran, a U.S. official confirmed to NBC News. It comes after explosions were reported across the Islamic Republic. NBC News' Yamiche Alcin",
+      "excerpt_source": "NBC News",
+      "excerpt_url": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520",
+      "translation_status": "failed",
+      "score": 93,
+      "score_breakdown": {
+        "article_score": 25,
+        "diversity_score": 20,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 70
+      },
+      "area_value": 6,
+      "article_count": 6,
+      "syndicated_count": 0,
+      "source_count": 6,
+      "sources": [
+        "ABC News",
+        "ABC News Australia",
+        "France24",
+        "NBC News",
+        "NPR",
+        "The Independent"
+      ],
+      "first_published_at": "2027-01-01T23:35:16+09:00",
+      "latest_published_at": "2027-01-02T02:50:49+09:00",
+      "articles": [
+        {
+          "title": "What we know about the latest US-Israel strikes against Iran",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172",
+          "published_at": "02:50"
+        },
+        {
+          "title": "US and Israel launch strikes on Iran",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+          "published_at": "02:29"
+        },
+        {
+          "title": "The Latest: US and Israel have launched joint campaign against Iran",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/donald-trump-iran-israel-president-iraq-b3111226.html",
+          "published_at": "02:18"
+        },
+        {
+          "title": "President Trump says US and Israel have launched joint campaign against Iran",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
+          "published_at": "00:08"
+        },
+        {
+          "title": "The U.S. and Israel have launched new strikes against Iran",
+          "source_name": "NPR",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+          "published_at": "23:48"
+        },
+        {
+          "title": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
+          "source_name": "NBC News",
+          "url": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520",
+          "published_at": "23:35"
+        }
+      ]
+    },
+    {
+      "id": "world-233",
       "title": "'He is considering another dust off': Trump discusses Iran with Eisenkot",
       "title_en": "'He is considering another dust off': Trump discusses Iran with Eisenkot",
       "title_source": "earliest_pick",
@@ -111,14 +207,14 @@
       "excerpt_source": "Times of India",
       "excerpt_url": "https://timesofindia.indiatimes.com/world/us/he-is-considering-another-dust-off-donald-trump-discusses-iran-with-israel-pm-eisenkot-amid-fresh-strike-speculation/articleshow/137231448.cms",
       "translation_status": "failed",
-      "score": 89,
+      "score": 92,
       "score_breakdown": {
         "article_score": 22,
         "diversity_score": 20,
         "major_score": 15,
-        "breaking_score": 7,
+        "breaking_score": 9,
         "time_score": 3,
-        "raw75": 67
+        "raw75": 69
       },
       "area_value": 4,
       "article_count": 4,
@@ -131,8 +227,14 @@
         "Times of India"
       ],
       "first_published_at": "2027-01-01T17:47:25+09:00",
-      "latest_published_at": "2027-01-01T22:59:50+09:00",
+      "latest_published_at": "2027-01-02T01:08:10+09:00",
       "articles": [
+        {
+          "title": "Israel PM says US concluded Iran diplomacy had ‘run its course’ as joint strikes target nuclear capabilities",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/israel-pm-says-us-concluded-iran-diplomacy-had-run-its-course-as-joint-strikes-target-nuclear-capabilities-101798851186741.html",
+          "published_at": "01:08"
+        },
         {
           "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
           "source_name": "Fox News",
@@ -146,12 +248,6 @@
           "published_at": "22:21"
         },
         {
-          "title": "UK embassy pulls staff from Iran amid fresh strike fears as Trump says Tehran is ‘misbehaving’",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/uk-embassy-pulls-staff-from-iran-amid-fresh-strike-fears-as-trump-says-tehran-is-misbehaving-101798838203926.html",
-          "published_at": "22:16"
-        },
-        {
           "title": "'He is considering another dust off': Trump discusses Iran with Eisenkot",
           "source_name": "Times of India",
           "url": "https://timesofindia.indiatimes.com/world/us/he-is-considering-another-dust-off-donald-trump-discusses-iran-with-israel-pm-eisenkot-amid-fresh-strike-speculation/articleshow/137231448.cms",
@@ -160,68 +256,135 @@
       ]
     },
     {
-      "id": "world-33",
-      "title": "Xi calls on Taiwanese to join the ‘reunification’ cause in New Year’s message",
-      "title_en": "Xi calls on Taiwanese to join the ‘reunification’ cause in New Year’s message",
+      "id": "world-4",
+      "title": "Israel attempted to assassinate Iran’s Supreme Leader Mojtaba Khamenei in Mashhad: Report",
+      "title_en": "Israel attempted to assassinate Iran’s Supreme Leader Mojtaba Khamenei in Mashhad: Report",
       "title_source": "earliest_pick",
-      "title_url": "https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "category": "아시아",
-      "primary_source": "Sydney Morning Herald",
-      "excerpt": "The Chinese president’s remarks came after US President Donald Trump suggested that Taiwan was part of China, drawing a backlash from the Taiwanese government.",
-      "excerpt_en": "The Chinese president’s remarks came after US President Donald Trump suggested that Taiwan was part of China, drawing a backlash from the Taiwanese government.",
-      "excerpt_source": "Sydney Morning Herald",
-      "excerpt_url": "https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "title_url": "https://www.hindustantimes.com/world-news/israel-attempted-to-assassinate-iran-s-supreme-leader-mojtaba-khamenei-in-mashhad-report-101798845205041.html",
+      "category": "중동",
+      "primary_source": "Hindustan Times",
+      "excerpt": "Operation True Alliance opened with a reported strike targeting Mojtaba Khamenei in Mashhad as explosions rang out and his fate stayed unknown.",
+      "excerpt_en": "Operation True Alliance opened with a reported strike targeting Mojtaba Khamenei in Mashhad as explosions rang out and his fate stayed unknown.",
+      "excerpt_source": "Fox News",
+      "excerpt_url": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
       "translation_status": "failed",
-      "score": 80,
+      "score": 89,
       "score_breakdown": {
         "article_score": 22,
         "diversity_score": 20,
         "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 60
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 67
       },
-      "area_value": 4,
-      "article_count": 4,
+      "area_value": 5,
+      "article_count": 5,
       "syndicated_count": 0,
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
-        "ABC News",
+        "Al Jazeera",
         "Fox News",
+        "Hindustan Times",
         "Reuters",
-        "Sydney Morning Herald"
+        "The Independent"
       ],
-      "first_published_at": "2027-01-01T02:55:23+09:00",
-      "latest_published_at": "2027-01-01T10:00:05+09:00",
+      "first_published_at": "2027-01-01T23:16:49+09:00",
+      "latest_published_at": "2027-01-02T01:30:16+09:00",
       "articles": [
         {
-          "title": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
+          "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+          "published_at": "01:30"
+        },
+        {
+          "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
           "source_name": "Fox News",
-          "url": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
-          "published_at": "10:00"
+          "url": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+          "published_at": "01:11"
         },
         {
-          "title": "Taiwan's Lai calls for peace with China as Xi urges reunification",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/taiwans-lai-calls-peace-china-xi-urges-reunification-139294734",
-          "published_at": "08:58"
+          "title": "Israel tried to kill Iran’s supreme leader in major new wave of strikes: report",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/israel-iran-war-supreme-leader-trump-b3111223.html",
+          "published_at": "00:45"
         },
         {
-          "title": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark",
+          "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
           "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTDZCcE5xVUNPV21kOU5SQTRNYi1iejhrTGhXbm9uVEt5VWEtV0ktVTNvV1hzbGg4d0pxR0hSTFNTbVZJOGgtWHpuLTJHU2pWUHNUR3RCYkt5eEVEekY4N0lLTlBHNjlRWTd4WmRyZkhTQWRzMHVjTV9nMk9tRTVDcUpTRk5qMFNsTGpXNHRXQUJRaHFjVkk1cUtucTFJV1gzZ2dmd01BaEk4cVFzSEFWRkw2RE5BaTk5YU5uRQ?oc=5",
-          "published_at": "03:05"
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
+          "published_at": "23:19"
         },
         {
-          "title": "Xi calls on Taiwanese to join the ‘reunification’ cause in New Year’s message",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/asia/xi-calls-on-taiwanese-to-join-the-reunification-cause-in-new-year-message-20270101-p61pnh.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "02:55"
+          "title": "Israel attempted to assassinate Iran’s Supreme Leader Mojtaba Khamenei in Mashhad: Report",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/israel-attempted-to-assassinate-iran-s-supreme-leader-mojtaba-khamenei-in-mashhad-report-101798845205041.html",
+          "published_at": "23:16"
         }
       ]
     },
     {
-      "id": "world-59",
+      "id": "world-79",
+      "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+      "title_en": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.channelnewsasia.com/world/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks-6746091",
+      "category": "중동",
+      "primary_source": "Channel News Asia",
+      "excerpt": "Israel, Iran and Syria shut parts of their airspace following US-Israeli strikes on Iran, disrupting civilian flights.",
+      "excerpt_en": "Israel, Iran and Syria shut parts of their airspace following US-Israeli strikes on Iran, disrupting civilian flights.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/israel-iran-and-syria-close-airspace-after-us-israeli-strikes-on-tehran-101798849014535.html",
+      "translation_status": "failed",
+      "score": 83,
+      "score_breakdown": {
+        "article_score": 22,
+        "diversity_score": 15,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 62
+      },
+      "area_value": 4,
+      "article_count": 4,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "Channel News Asia",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2027-01-01T19:54:00+09:00",
+      "latest_published_at": "2027-01-02T01:29:08+09:00",
+      "articles": [
+        {
+          "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+          "published_at": "01:29"
+        },
+        {
+          "title": "Iran warns US and Israel of 'heavy consequences' after joint strikes on Tehran",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/iran-warns-us-and-israel-of-heavy-consequences-after-joint-strikes-on-tehran-101798850828936.html",
+          "published_at": "00:51"
+        },
+        {
+          "title": "Israel, Iran and Syria close airspace after US-Israeli strikes on Tehran",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/israel-iran-and-syria-close-airspace-after-us-israeli-strikes-on-tehran-101798849014535.html",
+          "published_at": "00:19"
+        },
+        {
+          "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks-6746091",
+          "published_at": "19:54"
+        }
+      ]
+    },
+    {
+      "id": "world-52",
       "title": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
       "title_en": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
       "title_source": "earliest_pick",
@@ -282,17 +445,17 @@
       ]
     },
     {
-      "id": "world-0",
+      "id": "world-5",
       "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
       "title_en": "US, Israel launch fresh strikes on Iran, Axios reporter says",
       "title_source": "earliest_pick",
       "title_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
       "category": "중동",
       "primary_source": "Reuters",
-      "excerpt": "The reported strikes came after Iranian state media reported explosions in the cities of Mashhad and Tehran early Saturday.",
-      "excerpt_en": "The reported strikes came after Iranian state media reported explosions in the cities of Mashhad and Tehran early Saturday.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/us-israel-launch-fresh-strikes-on-iran-as-explosions-reported-in-tehran-and-mashhad-report-101798844252922.html",
+      "excerpt": "The series of strikes have engulfed the Middle East in a new round of deadly conflict, and threaten deeper economic turbulence around the world.",
+      "excerpt_en": "The series of strikes have engulfed the Middle East in a new round of deadly conflict, and threaten deeper economic turbulence around the world.",
+      "excerpt_source": "Sydney Morning Herald",
+      "excerpt_url": "https://www.smh.com.au/world/middle-east/explosions-reported-in-iran-20270102-p61ppy.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "translation_status": "failed",
       "score": 77,
       "score_breakdown": {
@@ -308,24 +471,24 @@
       "syndicated_count": 0,
       "source_count": 3,
       "sources": [
-        "ABC News Australia",
         "Hindustan Times",
-        "Reuters"
+        "Reuters",
+        "Sydney Morning Herald"
       ],
       "first_published_at": "2027-01-01T22:48:41+09:00",
-      "latest_published_at": "2027-01-01T23:08:27+09:00",
+      "latest_published_at": "2027-01-02T01:44:57+09:00",
       "articles": [
         {
-          "title": "Live: US and Israel launch fresh strikes on Iran, Trump and IDF confirm",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
-          "published_at": "23:08"
+          "title": "US and Israel launch fresh strikes on Iran; Tehran retaliates with missiles, warns of 'heavy consequences': 10 key points",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-and-israel-launch-fresh-strikes-on-iran-tehran-retaliates-with-missiles-warns-of-heavy-consequences-10-key-points-101798852803327.html",
+          "published_at": "01:44"
         },
         {
-          "title": "US, Israel launch fresh strikes on Iran as explosions reported in Tehran and Mashhad: Report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-israel-launch-fresh-strikes-on-iran-as-explosions-reported-in-tehran-and-mashhad-report-101798844252922.html",
-          "published_at": "23:05"
+          "title": "US, Israel launch fresh strikes on Iran",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/middle-east/explosions-reported-in-iran-20270102-p61ppy.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "01:06"
         },
         {
           "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
@@ -336,61 +499,7 @@
       ]
     },
     {
-      "id": "world-128",
-      "title": "‘Beginning of the end for smoking’: UK’s new cigarette ban takes effect",
-      "title_en": "‘Beginning of the end for smoking’: UK’s new cigarette ban takes effect",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect",
-      "category": "유럽",
-      "primary_source": "SCMP",
-      "excerpt": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to ",
-      "excerpt_en": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to ",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
-      "translation_status": "failed",
-      "score": 77,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 58
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "ABC News Australia",
-        "France24",
-        "SCMP"
-      ],
-      "first_published_at": "2027-01-01T04:03:42+09:00",
-      "latest_published_at": "2027-01-01T22:43:14+09:00",
-      "articles": [
-        {
-          "title": "UK enacts groundbreaking law to create smoke-free generation",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2027-01-02/uk-generational-tobacco-cigarette-smoking-ban-explained/107551084",
-          "published_at": "22:43"
-        },
-        {
-          "title": "Uk enforces \"smoke-free generation\" law",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
-          "published_at": "16:48"
-        },
-        {
-          "title": "‘Beginning of the end for smoking’: UK’s new cigarette ban takes effect",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect",
-          "published_at": "04:03"
-        }
-      ]
-    },
-    {
-      "id": "world-16",
+      "id": "world-25",
       "title": "Pope Leo urges Mozambique to protect Christians after deadly attacks",
       "title_en": "Pope Leo urges Mozambique to protect Christians after deadly attacks",
       "title_source": "earliest_pick",
@@ -444,7 +553,7 @@
       ]
     },
     {
-      "id": "world-25",
+      "id": "world-32",
       "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
       "title_en": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
       "title_source": "earliest_pick",
@@ -498,7 +607,61 @@
       ]
     },
     {
-      "id": "world-120",
+      "id": "world-58",
+      "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+      "title_en": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/in-havana-s-bombed-shipyard-collapsed-roofs-and-crushed-appliances-are-scattered-across-the-scene-101798834565782.html",
+      "category": "미국",
+      "primary_source": "Hindustan Times",
+      "excerpt": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene AP News",
+      "excerpt_en": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene AP News",
+      "excerpt_source": "AP News",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZktGYUM1bVZ4R21jZFRqSUVtUG5oeXVUei1lNUZLbVBKRTJYYmpvWVZ0Mk12eGNoWDYzbVBKQWwtNktrRnVNSURQQTlTX0RjOWxzODJxV3JEQ1gyMkExTjlTZ012NHNRMUY3d1FyN3NVVVR4M2k3MTFYLTU2aGlvNElTMi1RN1o3dFBRdw?oc=5",
+      "translation_status": "failed",
+      "score": 76,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 57
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "ABC News",
+        "AP News",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2027-01-01T20:16:05+09:00",
+      "latest_published_at": "2027-01-01T23:06:00+09:00",
+      "articles": [
+        {
+          "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZktGYUM1bVZ4R21jZFRqSUVtUG5oeXVUei1lNUZLbVBKRTJYYmpvWVZ0Mk12eGNoWDYzbVBKQWwtNktrRnVNSURQQTlTX0RjOWxzODJxV3JEQ1gyMkExTjlTZ012NHNRMUY3d1FyN3NVVVR4M2k3MTFYLTU2aGlvNElTMi1RN1o3dFBRdw?oc=5",
+          "published_at": "23:06"
+        },
+        {
+          "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/havanas-bombed-shipyard-collapsed-roofs-crushed-appliances-scattered-139301428",
+          "published_at": "20:50"
+        },
+        {
+          "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/in-havana-s-bombed-shipyard-collapsed-roofs-and-crushed-appliances-are-scattered-across-the-scene-101798834565782.html",
+          "published_at": "20:16"
+        }
+      ]
+    },
+    {
+      "id": "world-115",
       "title": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
       "title_en": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
       "title_source": "earliest_pick",
@@ -552,17 +715,17 @@
       ]
     },
     {
-      "id": "world-233",
-      "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
-      "title_en": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+      "id": "world-122",
+      "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+      "title_en": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
       "title_source": "earliest_pick",
-      "title_url": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
-      "category": "기타",
-      "primary_source": "ABC News",
-      "excerpt": "Sparklers ignited acoustic foam on the ceiling of the bar, triggering a blaze that swept through the space within seconds",
-      "excerpt_en": "Sparklers ignited acoustic foam on the ceiling of the bar, triggering a blaze that swept through the space within seconds",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/europe/switzerland-bar-fire-ski-resort-le-constellation-b3111012.html",
+      "title_url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+      "category": "유럽",
+      "primary_source": "France24",
+      "excerpt": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year. Sw",
+      "excerpt_en": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year. Sw",
+      "excerpt_source": "France24",
+      "excerpt_url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
       "translation_status": "failed",
       "score": 72,
       "score_breakdown": {
@@ -578,11 +741,11 @@
       "syndicated_count": 0,
       "source_count": 3,
       "sources": [
-        "ABC News",
         "CBS News",
+        "France24",
         "The Independent"
       ],
-      "first_published_at": "2027-01-01T14:10:26+09:00",
+      "first_published_at": "2027-01-01T15:08:50+09:00",
       "latest_published_at": "2027-01-01T17:22:30+09:00",
       "articles": [
         {
@@ -598,15 +761,68 @@
           "published_at": "15:25"
         },
         {
-          "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
-          "published_at": "14:10"
+          "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+          "published_at": "15:08"
         }
       ]
     },
     {
-      "id": "world-27",
+      "id": "world-104",
+      "title": "Explosions reported in Iran’s Tehran and Mashhad amid fears of possible new US strikes: Report",
+      "title_en": "Explosions reported in Iran’s Tehran and Mashhad amid fears of possible new US strikes: Report",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/explosions-reported-in-iran-s-mashhad-amid-fears-of-possible-new-us-strikes-report-101798842832382.html",
+      "category": "중동",
+      "primary_source": "Hindustan Times",
+      "excerpt": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation.",
+      "excerpt_en": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation.",
+      "excerpt_source": "DW",
+      "excerpt_url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-xml-mrss",
+      "translation_status": "failed",
+      "score": 69,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 52
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "DW",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2027-01-01T22:39:16+09:00",
+      "latest_published_at": "2027-01-01T23:52:00+09:00",
+      "articles": [
+        {
+          "title": "US, Israel launch new strikes on Iran",
+          "source_name": "DW",
+          "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran/live-80333504?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "23:52"
+        },
+        {
+          "title": "US, Israel launch fresh strikes on Iran as explosions reported in Tehran and Mashhad: Report",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/us-israel-launch-fresh-strikes-on-iran-as-explosions-reported-in-tehran-and-mashhad-report-101798844252922.html",
+          "published_at": "23:05"
+        },
+        {
+          "title": "Explosions reported in Iran’s Tehran and Mashhad amid fears of possible new US strikes: Report",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/explosions-reported-in-iran-s-mashhad-amid-fears-of-possible-new-us-strikes-report-101798842832382.html",
+          "published_at": "22:39"
+        }
+      ]
+    },
+    {
+      "id": "world-34",
       "title": "China vows countermeasures over US law banning Chinese cars",
       "title_en": "China vows countermeasures over US law banning Chinese cars",
       "title_source": "earliest_pick",
@@ -618,14 +834,14 @@
       "excerpt_source": "CBS News",
       "excerpt_url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
       "translation_status": "failed",
-      "score": 69,
+      "score": 68,
       "score_breakdown": {
         "article_score": 18,
         "diversity_score": 15,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 52
+        "time_score": 2,
+        "raw75": 51
       },
       "area_value": 3,
       "article_count": 3,
@@ -660,71 +876,17 @@
       ]
     },
     {
-      "id": "world-60",
-      "title": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
-      "title_en": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
+      "id": "world-2",
+      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+      "title_en": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
       "title_source": "earliest_pick",
-      "title_url": "https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834?cmp=rss",
-      "category": "미국",
-      "primary_source": "CBC",
-      "excerpt": "The California Supreme Court on Thursday denied Governor Gavin Newsom’s request to commute hundreds of death sentences in the state, according to a letter to the governor from its top judge. Newsom sa",
-      "excerpt_en": "The California Supreme Court on Thursday denied Governor Gavin Newsom’s request to commute hundreds of death sentences in the state, according to a letter to the governor from its top judge. Newsom sa",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/united-states-canada/article/3380021/california-top-court-rejects-newsom-bid-commute-hundreds-death-sentences",
-      "translation_status": "failed",
-      "score": 67,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 50
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "AP News",
-        "CBC",
-        "SCMP"
-      ],
-      "first_published_at": "2027-01-01T03:26:50+09:00",
-      "latest_published_at": "2027-01-01T04:26:31+09:00",
-      "articles": [
-        {
-          "title": "California top court rejects Newsom bid to commute hundreds of death sentences",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3380021/california-top-court-rejects-newsom-bid-commute-hundreds-death-sentences",
-          "published_at": "04:26"
-        },
-        {
-          "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1ZYcUhzZk40dkpIUFktcEdXQkZza1RISE1UTnJKVjRXNGExYnE0ZlVMWmJEcVZtUHExOTE2eVJqZnhUS0lLMF9zRWdoQjVlbmNTZkVVY0dRLWYxNkZsTW5pSnFOMVR1bFlMSzRXN1NPRUQ5Nlg2eGZHTlpTU0VMcnlFRGdlVjBaSWwyUTBOVHl0WHdRdGhJbUpUblZ2MGh5NnlF?oc=5",
-          "published_at": "04:05"
-        },
-        {
-          "title": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
-          "source_name": "CBC",
-          "url": "https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834?cmp=rss",
-          "published_at": "03:26"
-        }
-      ]
-    },
-    {
-      "id": "world-8",
-      "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
-      "title_en": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
-      "category": "아시아",
-      "primary_source": "SCMP",
-      "excerpt": "Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on",
-      "excerpt_en": "Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
+      "title_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+      "category": "중동",
+      "primary_source": "Reuters",
+      "excerpt": "Appointed 10 months ago when his father and predecessor Ali Khamenei was killed by a missile on the first day of the war, Khamenei has not appeared in public since.",
+      "excerpt_en": "Appointed 10 months ago when his father and predecessor Ali Khamenei was killed by a missile on the first day of the war, Khamenei has not appeared in public since.",
+      "excerpt_source": "Sydney Morning Herald",
+      "excerpt_url": "https://www.smh.com.au/world/middle-east/us-israel-attacks-raise-question-over-fate-of-iran-s-new-supreme-leader-20270102-p61pqm.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "translation_status": "failed",
       "score": 63,
       "score_breakdown": {
@@ -741,37 +903,37 @@
       "source_count": 2,
       "sources": [
         "Reuters",
-        "SCMP"
+        "Sydney Morning Herald"
       ],
-      "first_published_at": "2027-01-01T17:57:19+09:00",
-      "latest_published_at": "2027-01-01T22:12:26+09:00",
+      "first_published_at": "2027-01-02T01:40:04+09:00",
+      "latest_published_at": "2027-01-02T01:56:22+09:00",
       "articles": [
         {
-          "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+          "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/middle-east/us-israel-attacks-raise-question-over-fate-of-iran-s-new-supreme-leader-20270102-p61pqm.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "01:56"
+        },
+        {
+          "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
           "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
-          "published_at": "22:12"
-        },
-        {
-          "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
-          "published_at": "17:57"
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+          "published_at": "01:40"
         }
       ]
     },
     {
-      "id": "world-50",
-      "title": "Gaza officials say Israeli strikes kill at least 18 including two children",
-      "title_en": "Gaza officials say Israeli strikes kill at least 18 including two children",
+      "id": "world-6",
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "title_en": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-101798834387276.html",
+      "title_url": "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186",
       "category": "중동",
-      "primary_source": "Hindustan Times",
-      "excerpt": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 AP News",
-      "excerpt_en": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 AP News",
-      "excerpt_source": "AP News",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
+      "primary_source": "Channel News Asia",
+      "excerpt": "US President Donald Trump said that the strikes on Iran were not finished \"by a long shot\".",
+      "excerpt_en": "US President Donald Trump said that the strikes on Iran were not finished \"by a long shot\".",
+      "excerpt_source": "Channel News Asia",
+      "excerpt_url": "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186",
       "translation_status": "failed",
       "score": 63,
       "score_breakdown": {
@@ -787,38 +949,38 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "AP News",
-        "Hindustan Times"
+        "Channel News Asia",
+        "Reuters"
       ],
-      "first_published_at": "2027-01-01T20:13:06+09:00",
-      "latest_published_at": "2027-01-01T22:08:00+09:00",
+      "first_published_at": "2027-01-01T22:48:00+09:00",
+      "latest_published_at": "2027-01-02T02:43:39+09:00",
       "articles": [
         {
-          "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
-          "published_at": "22:08"
+          "title": "US, Israel launch airstrikes against Iran in major escalation of conflict",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+          "published_at": "02:43"
         },
         {
-          "title": "Gaza officials say Israeli strikes kill at least 18 including two children",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-101798834387276.html",
-          "published_at": "20:13"
+          "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186",
+          "published_at": "22:48"
         }
       ]
     },
     {
-      "id": "world-254",
-      "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
-      "title_en": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+      "id": "world-284",
+      "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
+      "title_en": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/in-havana-s-bombed-shipyard-collapsed-roofs-and-crushed-appliances-are-scattered-across-the-scene-101798834565782.html",
-      "category": "미국",
-      "primary_source": "Hindustan Times",
-      "excerpt": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
-      "excerpt_en": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/in-havana-s-bombed-shipyard-collapsed-roofs-and-crushed-appliances-are-scattered-across-the-scene-101798834565782.html",
+      "title_url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+      "category": "아시아",
+      "primary_source": "Fox News",
+      "excerpt": "Cuba has been developing and testing a range of aerial and underwater drones, but it relies heavily on outside help, US spy chiefs said in a letter to Congress on Friday.",
+      "excerpt_en": "Cuba has been developing and testing a range of aerial and underwater drones, but it relies heavily on outside help, US spy chiefs said in a letter to Congress on Friday.",
+      "excerpt_source": "Sydney Morning Herald",
+      "excerpt_url": "https://www.smh.com.au/world/central-america/cuba-expanded-drone-program-after-venezuela-raid-us-congress-told-20270102-p61pqe.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "translation_status": "failed",
       "score": 63,
       "score_breakdown": {
@@ -834,28 +996,75 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "ABC News",
-        "Hindustan Times"
+        "Fox News",
+        "Sydney Morning Herald"
       ],
-      "first_published_at": "2027-01-01T20:16:05+09:00",
-      "latest_published_at": "2027-01-01T20:50:55+09:00",
+      "first_published_at": "2027-01-01T15:53:18+09:00",
+      "latest_published_at": "2027-01-02T02:30:00+09:00",
       "articles": [
         {
-          "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/havanas-bombed-shipyard-collapsed-roofs-crushed-appliances-scattered-139301428",
-          "published_at": "20:50"
+          "title": "Cuba expanded drone program after Venezuela raid, US Congress told",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/central-america/cuba-expanded-drone-program-after-venezuela-raid-us-congress-told-20270102-p61pqe.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "02:30"
         },
         {
-          "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/in-havana-s-bombed-shipyard-collapsed-roofs-and-crushed-appliances-are-scattered-across-the-scene-101798834565782.html",
-          "published_at": "20:16"
+          "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
+          "source_name": "Fox News",
+          "url": "https://www.foxnews.com/world/declassified-intelligence-reveals-cubas-aerial-maritime-drone-buildup-us-strikes",
+          "published_at": "15:53"
         }
       ]
     },
     {
-      "id": "world-4",
+      "id": "world-3",
+      "title": "Trump says US struck Iran in missile, aerial and drone attack",
+      "title_en": "Trump says US struck Iran in missile, aerial and drone attack",
+      "title_source": "earliest_pick",
+      "title_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+      "category": "중동",
+      "primary_source": "Reuters",
+      "excerpt": "In a statement, Trump said, \"This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack.\"",
+      "excerpt_en": "In a statement, Trump said, \"This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack.\"",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/trump-confirms-us-israeli-strikes-on-iran-says-attack-should-have-been-done-long-ago-101798846488801.html",
+      "translation_status": "failed",
+      "score": 61,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 46
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Hindustan Times",
+        "Reuters"
+      ],
+      "first_published_at": "2027-01-01T23:31:43+09:00",
+      "latest_published_at": "2027-01-01T23:40:32+09:00",
+      "articles": [
+        {
+          "title": "Trump confirms US-Israeli strikes on Iran, says attack 'should have been done long ago'",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-confirms-us-israeli-strikes-on-iran-says-attack-should-have-been-done-long-ago-101798846488801.html",
+          "published_at": "23:40"
+        },
+        {
+          "title": "Trump says US struck Iran in missile, aerial and drone attack",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+          "published_at": "23:31"
+        }
+      ]
+    },
+    {
+      "id": "world-13",
       "title": "Cuba says drones built at bombed military site were strictly for defense",
       "title_en": "Cuba says drones built at bombed military site were strictly for defense",
       "title_source": "earliest_pick",
@@ -902,17 +1111,17 @@
       ]
     },
     {
-      "id": "world-56",
-      "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
-      "title_en": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
+      "id": "world-15",
+      "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
+      "title_en": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
-      "category": "유럽",
-      "primary_source": "AP News",
-      "excerpt": "Russia and Ukraine have started a 48-hour ceasefire to mark New Year's and exchanged 700 prisoners of war",
-      "excerpt_en": "Russia and Ukraine have started a 48-hour ceasefire to mark New Year's and exchanged 700 prisoners of war",
-      "excerpt_source": "ABC News",
-      "excerpt_url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
+      "title_url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
+      "category": "아시아",
+      "primary_source": "SCMP",
+      "excerpt": "Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on",
+      "excerpt_en": "Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
       "translation_status": "failed",
       "score": 61,
       "score_breakdown": {
@@ -928,38 +1137,38 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "ABC News",
-        "AP News"
+        "Reuters",
+        "SCMP"
       ],
-      "first_published_at": "2027-01-01T07:13:00+09:00",
-      "latest_published_at": "2027-01-01T08:58:20+09:00",
+      "first_published_at": "2027-01-01T17:57:19+09:00",
+      "latest_published_at": "2027-01-01T22:12:26+09:00",
       "articles": [
         {
-          "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
-          "published_at": "08:58"
+          "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+          "published_at": "22:12"
         },
         {
-          "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
-          "published_at": "07:13"
+          "title": "Cuba and Nicaragua depending on China for drone systems, US intelligence says",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
+          "published_at": "17:57"
         }
       ]
     },
     {
-      "id": "world-66",
-      "title": "US planning commission approves Trump's DC golf course project despite public opposition",
-      "title_en": "US planning commission approves Trump's DC golf course project despite public opposition",
+      "id": "world-48",
+      "title": "Gaza officials say Israeli strikes kill at least 18 including two children",
+      "title_en": "Gaza officials say Israeli strikes kill at least 18 including two children",
       "title_source": "earliest_pick",
-      "title_url": "https://www.euronews.com/2027/01/01/us-planning-commission-approves-trumps-dc-golf-course-project-despite-public-opposition",
-      "category": "미국",
-      "primary_source": "Euronews",
-      "excerpt": "Trump's efforts to put his personal stamp on Washington have been met with multiple legal challenges, and groundbreaking for the 76-metre triumphal arch has been temporarily put on hold by two federal",
-      "excerpt_en": "Trump's efforts to put his personal stamp on Washington have been met with multiple legal challenges, and groundbreaking for the 76-metre triumphal arch has been temporarily put on hold by two federal",
-      "excerpt_source": "Euronews",
-      "excerpt_url": "https://www.euronews.com/2027/01/01/us-planning-commission-approves-trumps-dc-golf-course-project-despite-public-opposition",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-101798834387276.html",
+      "category": "중동",
+      "primary_source": "Hindustan Times",
+      "excerpt": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 AP News",
+      "excerpt_en": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 AP News",
+      "excerpt_source": "AP News",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
       "translation_status": "failed",
       "score": 61,
       "score_breakdown": {
@@ -976,74 +1185,74 @@
       "source_count": 2,
       "sources": [
         "AP News",
-        "Euronews"
+        "Hindustan Times"
       ],
-      "first_published_at": "2027-01-01T07:13:41+09:00",
-      "latest_published_at": "2027-01-01T12:16:00+09:00",
+      "first_published_at": "2027-01-01T20:13:06+09:00",
+      "latest_published_at": "2027-01-01T22:08:00+09:00",
       "articles": [
         {
-          "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+          "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
           "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWVXRlZpdmlpUi1waFpwd3ZQTWYwdjBFTFpEVjJyTlpvVXR4WExBakt3cWNyZzdtN2tONllQOE9aWUlCb3A5WFVQaUo3TFdaRU9hODlnbER1bVpHdmhzRlBLbmM3ZXlmLUtUSTRjSjVpTHkyVUJlSmxpZ1I2MzQ1N25yZzVicmNXN21zVW1tTVZud1VKS0hncVlXZFE?oc=5",
-          "published_at": "12:16"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
+          "published_at": "22:08"
         },
         {
-          "title": "US planning commission approves Trump's DC golf course project despite public opposition",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/2027/01/01/us-planning-commission-approves-trumps-dc-golf-course-project-despite-public-opposition",
-          "published_at": "07:13"
+          "title": "Gaza officials say Israeli strikes kill at least 18 including two children",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-101798834387276.html",
+          "published_at": "20:13"
         }
       ]
     },
     {
-      "id": "world-122",
-      "title": "Trump urges US probes under Cold War-era anti-communist law",
-      "title_en": "Trump urges US probes under Cold War-era anti-communist law",
+      "id": "world-82",
+      "title": "Explosions reported in Tel Aviv and Jerusalem",
+      "title_en": "Explosions reported in Tel Aviv and Jerusalem",
       "title_source": "earliest_pick",
-      "title_url": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law",
-      "category": "미국",
-      "primary_source": "SCMP",
-      "excerpt": "US President Donald Trump issued a memorandum on Thursday urging federal probes and enforcement actions under a rarely used Cold War-era law that had outlawed the Communist Party in the United States,",
-      "excerpt_en": "US President Donald Trump issued a memorandum on Thursday urging federal probes and enforcement actions under a rarely used Cold War-era law that had outlawed the Communist Party in the United States,",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law",
+      "title_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+      "category": "중동",
+      "primary_source": "Al Jazeera",
+      "excerpt": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+      "excerpt_en": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+      "excerpt_source": "Al Jazeera",
+      "excerpt_url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
       "translation_status": "failed",
-      "score": 60,
+      "score": 61,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 7,
-        "time_score": 1,
-        "raw75": 45
+        "time_score": 2,
+        "raw75": 46
       },
       "area_value": 2,
       "article_count": 2,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "DW",
-        "SCMP"
+        "Al Jazeera",
+        "New York Times"
       ],
-      "first_published_at": "2027-01-01T02:52:47+09:00",
-      "latest_published_at": "2027-01-01T06:10:00+09:00",
+      "first_published_at": "2027-01-02T00:24:43+09:00",
+      "latest_published_at": "2027-01-02T00:34:37+09:00",
       "articles": [
         {
-          "title": "Trump revives anti-communist Cold War law",
-          "source_name": "DW",
-          "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-xml-mrss",
-          "published_at": "06:10"
+          "title": "Tel Aviv, Jerusalem and other Israeli cities are under fire from Iranian missiles.",
+          "source_name": "New York Times",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/tel-aviv-jerusalem-and-other-israeli-cities-are-under-fire-from-iranian-missiles",
+          "published_at": "00:34"
         },
         {
-          "title": "Trump urges US probes under Cold War-era anti-communist law",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law",
-          "published_at": "02:52"
+          "title": "Explosions reported in Tel Aviv and Jerusalem",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+          "published_at": "00:24"
         }
       ]
     },
     {
-      "id": "world-22",
+      "id": "world-29",
       "title": "Deep snow, bad weather hamper rescue efforts after deadly avalanche in Kashmir",
       "title_en": "Deep snow, bad weather hamper rescue efforts after deadly avalanche in Kashmir",
       "title_source": "earliest_pick",
@@ -1090,7 +1299,7 @@
       ]
     },
     {
-      "id": "world-30",
+      "id": "world-42",
       "title": "Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi",
       "title_en": "Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi",
       "title_source": "earliest_pick",
@@ -1102,14 +1311,14 @@
       "excerpt_source": "Bangkok Post",
       "excerpt_url": "https://www.bangkokpost.com/world/3380406/four-dead-14-missing-after-flash-flood-in-indonesias-central-sulawesi",
       "translation_status": "failed",
-      "score": 57,
+      "score": 56,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 4,
-        "time_score": 2,
-        "raw75": 43
+        "time_score": 1,
+        "raw75": 42
       },
       "area_value": 2,
       "article_count": 2,
@@ -1137,7 +1346,7 @@
       ]
     },
     {
-      "id": "world-63",
+      "id": "world-64",
       "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
       "title_en": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
       "title_source": "earliest_pick",
@@ -1149,14 +1358,14 @@
       "excerpt_source": "ABC News",
       "excerpt_url": "https://abcnews.com/International/wireStory/flash-floods-hit-indonesias-sulawesi-island-leaving-4-139296098",
       "translation_status": "failed",
-      "score": 57,
+      "score": 56,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 4,
-        "time_score": 2,
-        "raw75": 43
+        "time_score": 1,
+        "raw75": 42
       },
       "area_value": 2,
       "article_count": 2,
@@ -1184,70 +1393,17 @@
       ]
     },
     {
-      "id": "world-295",
-      "title": "‘No American strikes in Iran tonight’: US military after blasts reported in Bandar Abbas, Qeshm",
-      "title_en": "‘No American strikes in Iran tonight’: US military after blasts reported in Bandar Abbas, Qeshm",
+      "id": "world-156",
+      "title": "'Americans should not travel': US upgrades UAE travel advisory to Level 4 amid Iran-related security threats",
+      "title_en": "'Americans should not travel': US upgrades UAE travel advisory to Level 4 amid Iran-related security threats",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/no-american-strikes-in-iran-tonight-us-military-after-blasts-reported-in-bandar-abbas-qeshm-101798768773237.html",
+      "title_url": "https://www.hindustantimes.com/world-news/americans-should-not-travel-us-upgrades-uae-travel-advisory-to-level-4-amid-iran-related-security-threats-101798848551648.html",
       "category": "중동",
       "primary_source": "Hindustan Times",
-      "excerpt": "Several explosions were reported in Bandar Abbas and on Qeshm Island in southern Iran, although authorities said the Bandar Abbas airport had not been hit.",
-      "excerpt_en": "Several explosions were reported in Bandar Abbas and on Qeshm Island in southern Iran, although authorities said the Bandar Abbas airport had not been hit.",
+      "excerpt": "In its advisory issued on Saturday, the US Mission cited an increased threat of armed attacks by Iran and Iranian-supported Houthi forces.",
+      "excerpt_en": "In its advisory issued on Saturday, the US Mission cited an increased threat of armed attacks by Iran and Iranian-supported Houthi forces.",
       "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/no-american-strikes-in-iran-tonight-us-military-after-blasts-reported-in-bandar-abbas-qeshm-101798768773237.html",
-      "translation_status": "failed",
-      "score": 57,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 10,
-        "major_score": 5,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 43
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Sydney Morning Herald"
-      ],
-      "first_published_at": "2027-01-01T02:52:47+09:00",
-      "latest_published_at": "2027-01-01T22:55:22+09:00",
-      "articles": [
-        {
-          "title": "Explosions reported in Iran amid escalating tensions",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/middle-east/explosions-reported-in-iran-20270102-p61ppy.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "22:55"
-        },
-        {
-          "title": "Explosions reported in Iran’s Tehran and Mashhad amid fears of possible new US strikes: Report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/explosions-reported-in-iran-s-mashhad-amid-fears-of-possible-new-us-strikes-report-101798842832382.html",
-          "published_at": "22:39"
-        },
-        {
-          "title": "‘No American strikes in Iran tonight’: US military after blasts reported in Bandar Abbas, Qeshm",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/no-american-strikes-in-iran-tonight-us-military-after-blasts-reported-in-bandar-abbas-qeshm-101798768773237.html",
-          "published_at": "02:52"
-        }
-      ]
-    },
-    {
-      "id": "world-159",
-      "title": "Israel attempted to assassinate Iran’s Supreme Leader Mojtaba Khamenei in Mashhad: Report",
-      "title_en": "Israel attempted to assassinate Iran’s Supreme Leader Mojtaba Khamenei in Mashhad: Report",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/israel-attempted-to-assassinate-iran-s-supreme-leader-mojtaba-khamenei-in-mashhad-report-101798845205041.html",
-      "category": "중동",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Israel reportedly attempted to assassinate Iran's Supreme Leader Mojtaba Khamenei in Mashhad, citing three sources.",
-      "excerpt_en": "Israel reportedly attempted to assassinate Iran's Supreme Leader Mojtaba Khamenei in Mashhad, citing three sources.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/israel-attempted-to-assassinate-iran-s-supreme-leader-mojtaba-khamenei-in-mashhad-report-101798845205041.html",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/americans-should-not-travel-us-upgrades-uae-travel-advisory-to-level-4-amid-iran-related-security-threats-101798848551648.html",
       "translation_status": "failed",
       "score": 56,
       "score_breakdown": {
@@ -1266,176 +1422,88 @@
         "Hindustan Times",
         "New York Times"
       ],
-      "first_published_at": "2027-01-01T23:16:49+09:00",
-      "latest_published_at": "2027-01-01T23:32:35+09:00",
+      "first_published_at": "2027-01-02T00:18:21+09:00",
+      "latest_published_at": "2027-01-02T01:48:57+09:00",
       "articles": [
         {
-          "title": "Early strikes appear to have targeted Iran’s supreme leader.",
+          "title": "The State Department raises the U.A.E. travel advisory to Level 4, ‘do not travel.’",
           "source_name": "New York Times",
-          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khameni-strikes-mashad",
-          "published_at": "23:32"
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/state-department-raises-uae-travel-advisory-to-level-4-do-not-travel",
+          "published_at": "01:48"
         },
         {
-          "title": "Israel attempted to assassinate Iran’s Supreme Leader Mojtaba Khamenei in Mashhad: Report",
+          "title": "'Americans should not travel': US upgrades UAE travel advisory to Level 4 amid Iran-related security threats",
           "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/israel-attempted-to-assassinate-iran-s-supreme-leader-mojtaba-khamenei-in-mashhad-report-101798845205041.html",
-          "published_at": "23:16"
+          "url": "https://www.hindustantimes.com/world-news/americans-should-not-travel-us-upgrades-uae-travel-advisory-to-level-4-amid-iran-related-security-threats-101798848551648.html",
+          "published_at": "00:18"
         }
       ]
     },
     {
-      "id": "world-213",
-      "title": "NYC box truck explosion: Videos show damage near Manhattan's East Village",
-      "title_en": "NYC box truck explosion: Videos show damage near Manhattan's East Village",
+      "id": "world-174",
+      "title": "Fresh blasts reported across Iran after Trump warns Tehran against 'misbehaving'",
+      "title_en": "Fresh blasts reported across Iran after Trump warns Tehran against 'misbehaving'",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/nyc-box-truck-explosion-videos-show-damage-near-manhattans-east-village-101798823224202.html",
-      "category": "미국",
-      "primary_source": "Hindustan Times",
-      "excerpt": "FDNY responds to reported box truck explosion in Manhattan as footage shows damage; cause and possible injuries remain unconfirmed.",
-      "excerpt_en": "FDNY responds to reported box truck explosion in Manhattan as footage shows damage; cause and possible injuries remain unconfirmed.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/nyc-box-truck-explosion-videos-show-damage-near-manhattans-east-village-101798823224202.html",
+      "title_url": "https://timesofindia.indiatimes.com/world/middle-east/fresh-blasts-reported-across-iran-after-trump-warns-tehran-against-misbehaving/articleshow/137236088.cms",
+      "category": "중동",
+      "primary_source": "Times of India",
+      "excerpt": "",
+      "excerpt_en": "",
+      "excerpt_source": null,
+      "excerpt_url": null,
       "translation_status": "failed",
       "score": 56,
       "score_breakdown": {
-        "article_score": 12,
+        "article_score": 18,
         "diversity_score": 10,
         "major_score": 10,
-        "breaking_score": 7,
+        "breaking_score": 1,
         "time_score": 3,
         "raw75": 42
       },
-      "area_value": 2,
-      "article_count": 2,
+      "area_value": 3,
+      "article_count": 3,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Hindustan Times",
-        "The Independent"
+        "New York Times",
+        "Times of India"
       ],
-      "first_published_at": "2027-01-01T17:11:01+09:00",
-      "latest_published_at": "2027-01-01T22:14:46+09:00",
+      "first_published_at": "2027-01-01T23:13:13+09:00",
+      "latest_published_at": "2027-01-02T03:22:28+09:00",
       "articles": [
         {
-          "title": "NYC explosion that injured several people caused by man cooking in box truck, police say",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/new-york-city-box-truck-explosion-cause-b3111195.html",
-          "published_at": "22:14"
+          "title": "Blasts are reported across Iran.",
+          "source_name": "New York Times",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-across-iran-according-to-state-media",
+          "published_at": "03:22"
         },
         {
-          "title": "NYC box truck explosion: Videos show damage near Manhattan's East Village",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/nyc-box-truck-explosion-videos-show-damage-near-manhattans-east-village-101798823224202.html",
-          "published_at": "17:11"
+          "title": "Blasts reported in Dubai.",
+          "source_name": "New York Times",
+          "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-reported-in-dubai",
+          "published_at": "00:36"
+        },
+        {
+          "title": "Fresh blasts reported across Iran after Trump warns Tehran against 'misbehaving'",
+          "source_name": "Times of India",
+          "url": "https://timesofindia.indiatimes.com/world/middle-east/fresh-blasts-reported-across-iran-after-trump-warns-tehran-against-misbehaving/articleshow/137236088.cms",
+          "published_at": "23:13"
         }
       ]
     },
     {
-      "id": "world-6",
-      "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
-      "title_en": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
+      "id": "world-7",
+      "title": "JetBlue flight lands in Florida with nose gear up",
+      "title_en": "JetBlue flight lands in Florida with nose gear up",
       "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/sport/sundowns-brazilian-forward-sales-dies-after-training-ground-injury-6746016",
+      "title_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkF5bHdoMXR0a2VpU0liYnYxaU84eElzdEVvRWVWT25rOXA4dHg0UlAyT241VnBPWTZ2S3FLZzlfcThnQTJZUS1CZC1Da2c4b1Z2OUkxUGEzbmZCQ0lpOVdUUjVfbEtiU3dvSmRhY0pvQVNjWjc2UVpYRHFJdHk2Y2lWRF9WbjhtTV9ZbFIzREVrTTdSNzV3eTZ4MkdjYk54VDFxSjZVT0VYZzlUNXc?oc=5",
       "category": "기타",
-      "primary_source": "Channel News Asia",
-      "excerpt": "Sundowns’ Brazilian forward Sales dies after training-ground injury Reuters",
-      "excerpt_en": "Sundowns’ Brazilian forward Sales dies after training-ground injury Reuters",
-      "excerpt_source": "Reuters",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5",
-      "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Channel News Asia",
-        "Reuters"
-      ],
-      "first_published_at": "2027-01-01T16:37:13+09:00",
-      "latest_published_at": "2027-01-01T22:24:37+09:00",
-      "articles": [
-        {
-          "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5",
-          "published_at": "22:24"
-        },
-        {
-          "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/sport/sundowns-brazilian-forward-sales-dies-after-training-ground-injury-6746016",
-          "published_at": "16:37"
-        }
-      ]
-    },
-    {
-      "id": "world-9",
-      "title": "Hungarians hold candlelit vigil for slain Roma girl",
-      "title_en": "Hungarians hold candlelit vigil for slain Roma girl",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/hungarians-hold-candlelit-vigil-for-slain-roma-girl-101798829233315.html",
-      "category": "기타",
-      "primary_source": "Hindustan Times",
-      "excerpt": "HUNGARY-ROMA/KILLING-VIGIL (TV/PIX):Hungarians hold candlelit vigil for slain Roma girl",
-      "excerpt_en": "HUNGARY-ROMA/KILLING-VIGIL (TV/PIX):Hungarians hold candlelit vigil for slain Roma girl",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/hungarians-hold-candlelit-vigil-for-slain-roma-girl-101798829233315.html",
-      "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2027-01-01T18:47:12+09:00",
-      "latest_published_at": "2027-01-01T23:10:12+09:00",
-      "articles": [
-        {
-          "title": "Hungarians hold candlelit vigil for slain Roma girl",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFpabjl2MWtKemRFMW5mZm5yMXdZUDR6NTlQYUQyRFpNeVFOdmZRaVMtLUxxX004Z2t4VTFPOGx5Ykpoa21pTnhwQkRvU1ZiT2ctLU1UOUs0V3pVTWpGaXRJcXMtYm5hMEg4S1NPWjhvMnJKenNSSG91dzN1REV4YmZ5MXRWQkc1Snk5WDdpa3FuTU0?oc=5",
-          "published_at": "23:10"
-        },
-        {
-          "title": "Hungarians hold candlelit vigil for slain Roma girl",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/hungarians-hold-candlelit-vigil-for-slain-roma-girl-101798829233315.html",
-          "published_at": "18:47"
-        }
-      ]
-    },
-    {
-      "id": "world-12",
-      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
-      "title_en": "US chip curbs on China set to become law, risking renewed trade tensions",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
-      "category": "아시아",
       "primary_source": "Reuters",
-      "excerpt": "The legislation would require companies to ⁠track chips to prevent smuggling and tighten restrictions on exports of chipmaking equipment to China by US allies.",
-      "excerpt_en": "The legislation would require companies to ⁠track chips to prevent smuggling and tighten restrictions on exports of chipmaking equipment to China by US allies.",
-      "excerpt_source": "Channel News Asia",
-      "excerpt_url": "https://www.channelnewsasia.com/world/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-6745901",
+      "excerpt": "Multiple passengers were taken to a hospital after a JetBlue flight landed in Fort Lauderdale in Florida without its front landing gear.",
+      "excerpt_en": "Multiple passengers were taken to a hospital after a JetBlue flight landed in Fort Lauderdale in Florida without its front landing gear.",
+      "excerpt_source": "Sydney Morning Herald",
+      "excerpt_url": "https://www.smh.com.au/world/jetblue-flight-lands-with-front-landing-gear-up-at-fort-lauderdale-airport-20270102-p61pra.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "translation_status": "failed",
       "score": 55,
       "score_breakdown": {
@@ -1451,28 +1519,28 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Channel News Asia",
-        "Reuters"
+        "Reuters",
+        "Sydney Morning Herald"
       ],
-      "first_published_at": "2027-01-01T20:49:00+09:00",
-      "latest_published_at": "2027-01-01T21:37:00+09:00",
+      "first_published_at": "2027-01-01T23:51:39+09:00",
+      "latest_published_at": "2027-01-02T03:16:19+09:00",
       "articles": [
         {
-          "title": "US chip curbs on China set to become law, risking renewed trade tensions",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-6745901",
-          "published_at": "21:37"
+          "title": "JetBlue flight lands with front landing gear up at Fort Lauderdale airport",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/jetblue-flight-lands-with-front-landing-gear-up-at-fort-lauderdale-airport-20270102-p61pra.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "03:16"
         },
         {
-          "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+          "title": "JetBlue flight lands in Florida with nose gear up",
           "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
-          "published_at": "20:49"
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkF5bHdoMXR0a2VpU0liYnYxaU84eElzdEVvRWVWT25rOXA4dHg0UlAyT241VnBPWTZ2S3FLZzlfcThnQTJZUS1CZC1Da2c4b1Z2OUkxUGEzbmZCQ0lpOVdUUjVfbEtiU3dvSmRhY0pvQVNjWjc2UVpYRHFJdHk2Y2lWRF9WbjhtTV9ZbFIzREVrTTdSNzV3eTZ4MkdjYk54VDFxSjZVT0VYZzlUNXc?oc=5",
+          "published_at": "23:51"
         }
       ]
     },
     {
-      "id": "world-70",
+      "id": "world-67",
       "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
       "title_en": "Cuba says drones targeted in US strikes were for 'defensive' use",
       "title_source": "earliest_pick",
@@ -1519,64 +1587,17 @@
       ]
     },
     {
-      "id": "world-92",
-      "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-      "title_en": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "id": "world-120",
+      "title": "Uk enforces \"smoke-free generation\" law",
+      "title_en": "Uk enforces \"smoke-free generation\" law",
       "title_source": "earliest_pick",
-      "title_url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-      "category": "미국",
-      "primary_source": "Al Jazeera",
-      "excerpt": "Former leftist president Nicolas Maduro and his wife Cilia Flores were abducted a year ago in a US commando raid that shocked the world.",
-      "excerpt_en": "Former leftist president Nicolas Maduro and his wife Cilia Flores were abducted a year ago in a US commando raid that shocked the world.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/venezuela-opposition-leader-machado-calls-for-january-23-protests-demanding-2027-presidential-election-101798836849227.html",
-      "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2027-01-01T19:15:02+09:00",
-      "latest_published_at": "2027-01-01T21:52:34+09:00",
-      "articles": [
-        {
-          "title": "Venezuela opposition leader Machado calls for January 23 protests demanding 2027 presidential election",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/venezuela-opposition-leader-machado-calls-for-january-23-protests-demanding-2027-presidential-election-101798836849227.html",
-          "published_at": "21:52"
-        },
-        {
-          "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
-          "published_at": "19:15"
-        }
-      ]
-    },
-    {
-      "id": "world-104",
-      "title": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
-      "title_en": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
-      "category": "미국",
-      "primary_source": "Euronews",
-      "excerpt": "Castro, who stepped down as president in 2018, remains influential on the island his family ruled for nearly six decades after the 1959 revolution, whose anniversary is marked every New Year's Day.",
-      "excerpt_en": "Castro, who stepped down as president in 2018, remains influential on the island his family ruled for nearly six decades after the 1959 revolution, whose anniversary is marked every New Year's Day.",
-      "excerpt_source": "Euronews",
-      "excerpt_url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+      "title_url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+      "category": "유럽",
+      "primary_source": "France24",
+      "excerpt": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to ",
+      "excerpt_en": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to ",
+      "excerpt_source": "France24",
+      "excerpt_url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
       "translation_status": "failed",
       "score": 55,
       "score_breakdown": {
@@ -1592,28 +1613,28 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Al Jazeera",
-        "Euronews"
+        "ABC News Australia",
+        "France24"
       ],
-      "first_published_at": "2027-01-01T09:03:58+09:00",
-      "latest_published_at": "2027-01-01T15:30:23+09:00",
+      "first_published_at": "2027-01-01T16:48:56+09:00",
+      "latest_published_at": "2027-01-01T22:43:14+09:00",
       "articles": [
         {
-          "title": "Cuba’s Castro makes first address since US attack",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
-          "published_at": "15:30"
+          "title": "UK enacts groundbreaking law to create smoke-free generation",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2027-01-02/uk-generational-tobacco-cigarette-smoking-ban-explained/107551084",
+          "published_at": "22:43"
         },
         {
-          "title": "Raúl Castro says Cuba can 'overcome all obstacles' in first remarks since US attack",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
-          "published_at": "09:03"
+          "title": "Uk enforces \"smoke-free generation\" law",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+          "published_at": "16:48"
         }
       ]
     },
     {
-      "id": "world-134",
+      "id": "world-126",
       "title": "7 members of same family among 20 killed in Israeli strikes across Gaza: health officials",
       "title_en": "7 members of same family among 20 killed in Israeli strikes across Gaza: health officials",
       "title_source": "earliest_pick",
@@ -1660,7 +1681,7 @@
       ]
     },
     {
-      "id": "world-209",
+      "id": "world-231",
       "title": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike",
       "title_en": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike",
       "title_source": "earliest_pick",
@@ -1707,111 +1728,17 @@
       ]
     },
     {
-      "id": "world-214",
-      "title": "Human composting is coming to California",
-      "title_en": "Human composting is coming to California",
+      "id": "world-234",
+      "title": "NYC box truck explosion: Videos show damage near Manhattan's East Village",
+      "title_en": "NYC box truck explosion: Videos show damage near Manhattan's East Village",
       "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/california-human-composting-law-gavin-newsom-b3111150.html",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/nyc-box-truck-explosion-videos-show-damage-near-manhattans-east-village-101798823224202.html",
       "category": "미국",
-      "primary_source": "The Independent",
-      "excerpt": "Generative AI models can produce persuasive reviews in seconds. They can add enthusiasm, everyday language and even spelling mistakes. The familiar signs of a human voice no longer guarantee that it i",
-      "excerpt_en": "Generative AI models can produce persuasive reviews in seconds. They can add enthusiasm, everyday language and even spelling mistakes. The familiar signs of a human voice no longer guarantee that it i",
-      "excerpt_source": "ABC News Australia",
-      "excerpt_url": "https://www.abc.net.au/news/2027-01-02/bots-are-writing-5-star-reviews-how-to-spot-the-fakes/107547752",
-      "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "ABC News Australia",
-        "The Independent"
-      ],
-      "first_published_at": "2027-01-01T22:04:38+09:00",
-      "latest_published_at": "2027-01-01T23:00:00+09:00",
-      "articles": [
-        {
-          "title": "Fake reviews can sound more human than human. Here's how to spot them",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2027-01-02/bots-are-writing-5-star-reviews-how-to-spot-the-fakes/107547752",
-          "published_at": "23:00"
-        },
-        {
-          "title": "Human composting is coming to California",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/california-human-composting-law-gavin-newsom-b3111150.html",
-          "published_at": "22:04"
-        }
-      ]
-    },
-    {
-      "id": "world-219",
-      "title": "Rose Bowl postponed for first time ever as severe storm batters California",
-      "title_en": "Rose Bowl postponed for first time ever as severe storm batters California",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/rose-bowl-game-postponed-moved-saturday-california-b3111164.html",
-      "category": "미국",
-      "primary_source": "The Independent",
-      "excerpt": "One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California.",
-      "excerpt_en": "One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California.",
-      "excerpt_source": "ABC News Australia",
-      "excerpt_url": "https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014",
-      "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "ABC News Australia",
-        "The Independent"
-      ],
-      "first_published_at": "2027-01-01T20:32:13+09:00",
-      "latest_published_at": "2027-01-01T21:23:30+09:00",
-      "articles": [
-        {
-          "title": "Rainstorm postpones California's Rose Bowl game",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014",
-          "published_at": "21:23"
-        },
-        {
-          "title": "Rose Bowl postponed for first time ever as severe storm batters California",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/rose-bowl-game-postponed-moved-saturday-california-b3111164.html",
-          "published_at": "20:32"
-        }
-      ]
-    },
-    {
-      "id": "world-246",
-      "title": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
-      "title_en": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
-      "category": "중동",
-      "primary_source": "Euronews",
-      "excerpt": "Trump says “nothing imminent” is planned for new strikes on Iran amid new mystery explosions on New Year’s night, while US media says he is considering new strikes.",
-      "excerpt_en": "Trump says “nothing imminent” is planned for new strikes on Iran amid new mystery explosions on New Year’s night, while US media says he is considering new strikes.",
-      "excerpt_source": "Euronews",
-      "excerpt_url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+      "primary_source": "Hindustan Times",
+      "excerpt": "FDNY responds to reported box truck explosion in Manhattan as footage shows damage; cause and possible injuries remain unconfirmed.",
+      "excerpt_en": "FDNY responds to reported box truck explosion in Manhattan as footage shows damage; cause and possible injuries remain unconfirmed.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/nyc-box-truck-explosion-videos-show-damage-near-manhattans-east-village-101798823224202.html",
       "translation_status": "failed",
       "score": 55,
       "score_breakdown": {
@@ -1827,28 +1754,28 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Channel News Asia",
-        "Euronews"
+        "Hindustan Times",
+        "The Independent"
       ],
-      "first_published_at": "2027-01-01T12:12:48+09:00",
-      "latest_published_at": "2027-01-01T19:54:00+09:00",
+      "first_published_at": "2027-01-01T17:11:01+09:00",
+      "latest_published_at": "2027-01-01T22:14:46+09:00",
       "articles": [
         {
-          "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks-6746091",
-          "published_at": "19:54"
+          "title": "NYC explosion that injured several people caused by man cooking in box truck, police say",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/new-york-city-box-truck-explosion-cause-b3111195.html",
+          "published_at": "22:14"
         },
         {
-          "title": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
-          "published_at": "12:12"
+          "title": "NYC box truck explosion: Videos show damage near Manhattan's East Village",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/nyc-box-truck-explosion-videos-show-damage-near-manhattans-east-village-101798823224202.html",
+          "published_at": "17:11"
         }
       ]
     },
     {
-      "id": "world-3",
+      "id": "world-11",
       "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
       "title_en": "Incoming US House speaker Jeffries urges AI pause, FT reports",
       "title_source": "earliest_pick",
@@ -1895,7 +1822,148 @@
       ]
     },
     {
-      "id": "world-13",
+      "id": "world-16",
+      "title": "Hungarians hold candlelit vigil for slain Roma girl",
+      "title_en": "Hungarians hold candlelit vigil for slain Roma girl",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/hungarians-hold-candlelit-vigil-for-slain-roma-girl-101798829233315.html",
+      "category": "기타",
+      "primary_source": "Hindustan Times",
+      "excerpt": "HUNGARY-ROMA/KILLING-VIGIL (TV/PIX):Hungarians hold candlelit vigil for slain Roma girl",
+      "excerpt_en": "HUNGARY-ROMA/KILLING-VIGIL (TV/PIX):Hungarians hold candlelit vigil for slain Roma girl",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/hungarians-hold-candlelit-vigil-for-slain-roma-girl-101798829233315.html",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Hindustan Times",
+        "Reuters"
+      ],
+      "first_published_at": "2027-01-01T18:47:12+09:00",
+      "latest_published_at": "2027-01-01T23:10:12+09:00",
+      "articles": [
+        {
+          "title": "Hungarians hold candlelit vigil for slain Roma girl",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFpabjl2MWtKemRFMW5mZm5yMXdZUDR6NTlQYUQyRFpNeVFOdmZRaVMtLUxxX004Z2t4VTFPOGx5Ykpoa21pTnhwQkRvU1ZiT2ctLU1UOUs0V3pVTWpGaXRJcXMtYm5hMEg4S1NPWjhvMnJKenNSSG91dzN1REV4YmZ5MXRWQkc1Snk5WDdpa3FuTU0?oc=5",
+          "published_at": "23:10"
+        },
+        {
+          "title": "Hungarians hold candlelit vigil for slain Roma girl",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/hungarians-hold-candlelit-vigil-for-slain-roma-girl-101798829233315.html",
+          "published_at": "18:47"
+        }
+      ]
+    },
+    {
+      "id": "world-18",
+      "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
+      "title_en": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.channelnewsasia.com/sport/sundowns-brazilian-forward-sales-dies-after-training-ground-injury-6746016",
+      "category": "기타",
+      "primary_source": "Channel News Asia",
+      "excerpt": "Sundowns’ Brazilian forward Sales dies after training-ground injury Reuters",
+      "excerpt_en": "Sundowns’ Brazilian forward Sales dies after training-ground injury Reuters",
+      "excerpt_source": "Reuters",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Channel News Asia",
+        "Reuters"
+      ],
+      "first_published_at": "2027-01-01T16:37:13+09:00",
+      "latest_published_at": "2027-01-01T22:24:37+09:00",
+      "articles": [
+        {
+          "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5",
+          "published_at": "22:24"
+        },
+        {
+          "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/sport/sundowns-brazilian-forward-sales-dies-after-training-ground-injury-6746016",
+          "published_at": "16:37"
+        }
+      ]
+    },
+    {
+      "id": "world-20",
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "title_en": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.channelnewsasia.com/world/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-6745901",
+      "category": "아시아",
+      "primary_source": "Channel News Asia",
+      "excerpt": "The legislation would require companies to ⁠track chips to prevent smuggling and tighten restrictions on exports of chipmaking equipment to China by US allies.",
+      "excerpt_en": "The legislation would require companies to ⁠track chips to prevent smuggling and tighten restrictions on exports of chipmaking equipment to China by US allies.",
+      "excerpt_source": "Channel News Asia",
+      "excerpt_url": "https://www.channelnewsasia.com/world/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-6745901",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Channel News Asia",
+        "Reuters"
+      ],
+      "first_published_at": "2027-01-01T21:37:00+09:00",
+      "latest_published_at": "2027-01-01T22:45:17+09:00",
+      "articles": [
+        {
+          "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+          "source_name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+          "published_at": "22:45"
+        },
+        {
+          "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-6745901",
+          "published_at": "21:37"
+        }
+      ]
+    },
+    {
+      "id": "world-21",
       "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
       "title_en": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
       "title_source": "earliest_pick",
@@ -1942,7 +2010,7 @@
       ]
     },
     {
-      "id": "world-54",
+      "id": "world-51",
       "title": "New Year in the Netherlands started on a calmer note this year after fireworks ban",
       "title_en": "New Year in the Netherlands started on a calmer note this year after fireworks ban",
       "title_source": "earliest_pick",
@@ -1971,7 +2039,7 @@
         "ABC News",
         "AP News"
       ],
-      "first_published_at": "2027-01-01T14:51:00+09:00",
+      "first_published_at": "2027-01-01T14:54:13+09:00",
       "latest_published_at": "2027-01-01T17:15:32+09:00",
       "articles": [
         {
@@ -1984,18 +2052,65 @@
           "title": "New Year in the Netherlands started on a calmer note this year after fireworks ban",
           "source_name": "AP News",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1NhVFV6X0d3SHVtYXQ5VTc0ZkRLTlJwdlRYUjVpRW10bTkyUURLM2J0TUtsQVN5dnBROFduTS1EeWpsUWtMeUZPV2lJR3VTYXctUVQxd2xIdUZfS2J4YmFzYXlJekpDb0YyOG5uUkMxcEdfTDJ1X3dSNjN1OVNiNHQxd0ZSRFRWdFJXMHB0R1ViMG85b3lRLXpR?oc=5",
-          "published_at": "14:51"
+          "published_at": "14:54"
         }
       ]
     },
     {
-      "id": "world-55",
-      "title": "Exiting governor commutes life prison sentence of ‘Making a Murderer’ subject Brendan Dassey",
-      "title_en": "Exiting governor commutes life prison sentence of ‘Making a Murderer’ subject Brendan Dassey",
+      "id": "world-53",
+      "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+      "title_en": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODA3T0NMeURZYjFjcGxTUk51YVBzMmZ5NXhQZXl4dWFQdUpaNU5jUHdJZmZZb21YZ3ZiT2g3dFotNldZcHpEUXVyVW9GUllMNlY0SXN5dHdCR3dCQ1JfdmVZT21oN1BMN2Z4UGhuTTdZU2taNmhEWEhEczAyLUs0cm54NlhxTTRHa2ducldSRVkybl9VVXFhenNIeFE?oc=5",
-      "category": "기타",
+      "title_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdkk1MUlLT3RkajZqOEtBWlFSb2VZUmdackJjVldrMEV2Ti1oM2c4Z2xKRnU0RDZXQVFudElWdXJQeUZQTkNFQUdQUVlNY0ZwNWM5amM0S1Q2X24xU0JEVEFtbXZfV0t6THoxdVNBOGZnQ2ZUa0pmaUloQ0Y5b1EtX1daMUVWd2FKRm04a3dwT0d6RGF0bUxvaQ?oc=5",
+      "category": "중동",
       "primary_source": "AP News",
+      "excerpt": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran AP News",
+      "excerpt_en": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran AP News",
+      "excerpt_source": "AP News",
+      "excerpt_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdkk1MUlLT3RkajZqOEtBWlFSb2VZUmdackJjVldrMEV2Ti1oM2c4Z2xKRnU0RDZXQVFudElWdXJQeUZQTkNFQUdQUVlNY0ZwNWM5amM0S1Q2X24xU0JEVEFtbXZfV0t6THoxdVNBOGZnQ2ZUa0pmaUloQ0Y5b1EtX1daMUVWd2FKRm04a3dwT0d6RGF0bUxvaQ?oc=5",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "AP News",
+        "The Independent"
+      ],
+      "first_published_at": "2027-01-01T18:49:00+09:00",
+      "latest_published_at": "2027-01-01T21:32:02+09:00",
+      "articles": [
+        {
+          "title": "Mike Waltz takes over as White House press secretary after tumultuous week for Trump",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/mike-waltz-press-secretary-trump-cuba-strikes-b3111186.html",
+          "published_at": "21:32"
+        },
+        {
+          "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdkk1MUlLT3RkajZqOEtBWlFSb2VZUmdackJjVldrMEV2Ti1oM2c4Z2xKRnU0RDZXQVFudElWdXJQeUZQTkNFQUdQUVlNY0ZwNWM5amM0S1Q2X24xU0JEVEFtbXZfV0t6THoxdVNBOGZnQ2ZUa0pmaUloQ0Y5b1EtX1daMUVWd2FKRm04a3dwT0d6RGF0bUxvaQ?oc=5",
+          "published_at": "18:49"
+        }
+      ]
+    },
+    {
+      "id": "world-54",
+      "title": "Governor commutes life sentence for man in Netflix’s Making a Murderer series",
+      "title_en": "Governor commutes life sentence for man in Netflix’s Making a Murderer series",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.independent.co.uk/news/world/americas/crime/brendan-dassey-commutation-making-a-murderer-release-date-b3111169.html",
+      "category": "기타",
+      "primary_source": "The Independent",
       "excerpt": "Wisconsin Gov. Tony Evers announced the commutation despite fierce opposition from the victim’s family",
       "excerpt_en": "Wisconsin Gov. Tony Evers announced the commutation despite fierce opposition from the victim’s family",
       "excerpt_source": "The Independent",
@@ -2018,72 +2133,25 @@
         "AP News",
         "The Independent"
       ],
-      "first_published_at": "2027-01-01T19:08:53+09:00",
-      "latest_published_at": "2027-01-01T20:36:01+09:00",
+      "first_published_at": "2027-01-01T20:36:01+09:00",
+      "latest_published_at": "2027-01-01T20:43:00+09:00",
       "articles": [
+        {
+          "title": "Exiting governor commutes life prison sentence of ‘Making a Murderer’ subject Brendan Dassey",
+          "source_name": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODA3T0NMeURZYjFjcGxTUk51YVBzMmZ5NXhQZXl4dWFQdUpaNU5jUHdJZmZZb21YZ3ZiT2g3dFotNldZcHpEUXVyVW9GUllMNlY0SXN5dHdCR3dCQ1JfdmVZT21oN1BMN2Z4UGhuTTdZU2taNmhEWEhEczAyLUs0cm54NlhxTTRHa2ducldSRVkybl9VVXFhenNIeFE?oc=5",
+          "published_at": "20:43"
+        },
         {
           "title": "Governor commutes life sentence for man in Netflix’s Making a Murderer series",
           "source_name": "The Independent",
           "url": "https://www.independent.co.uk/news/world/americas/crime/brendan-dassey-commutation-making-a-murderer-release-date-b3111169.html",
           "published_at": "20:36"
-        },
-        {
-          "title": "Exiting governor commutes life prison sentence of ‘Making a Murderer’ subject Brendan Dassey",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODA3T0NMeURZYjFjcGxTUk51YVBzMmZ5NXhQZXl4dWFQdUpaNU5jUHdJZmZZb21YZ3ZiT2g3dFotNldZcHpEUXVyVW9GUllMNlY0SXN5dHdCR3dCQ1JfdmVZT21oN1BMN2Z4UGhuTTdZU2taNmhEWEhEczAyLUs0cm54NlhxTTRHa2ducldSRVkybl9VVXFhenNIeFE?oc=5",
-          "published_at": "19:08"
         }
       ]
     },
     {
-      "id": "world-58",
-      "title": "Trump raises tariffs on cars from Canada to 35% in latest protectionist move",
-      "title_en": "Trump raises tariffs on cars from Canada to 35% in latest protectionist move",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/trump-canadian-auto-tariff-news-35-b3110994.html",
-      "category": "미국",
-      "primary_source": "The Independent",
-      "excerpt": "The duty will take effect a week after the Commerce Department publishes a Federal Register notice",
-      "excerpt_en": "The duty will take effect a week after the Commerce Department publishes a Federal Register notice",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/americas/trump-canadian-auto-tariff-news-35-b3110994.html",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "AP News",
-        "The Independent"
-      ],
-      "first_published_at": "2027-01-01T10:06:08+09:00",
-      "latest_published_at": "2027-01-01T12:18:00+09:00",
-      "articles": [
-        {
-          "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
-          "published_at": "12:18"
-        },
-        {
-          "title": "Trump raises tariffs on cars from Canada to 35% in latest protectionist move",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/trump-canadian-auto-tariff-news-35-b3110994.html",
-          "published_at": "10:06"
-        }
-      ]
-    },
-    {
-      "id": "world-62",
+      "id": "world-63",
       "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
       "title_en": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
       "title_source": "earliest_pick",
@@ -2130,17 +2198,17 @@
       ]
     },
     {
-      "id": "world-105",
-      "title": "Tens of thousands join Gaza rally in Istanbul",
-      "title_en": "Tens of thousands join Gaza rally in Istanbul",
+      "id": "world-97",
+      "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "title_en": "Venezuelan opposition leader Machado calls for protests demanding elections",
       "title_source": "earliest_pick",
-      "title_url": "https://www.bangkokpost.com/world/3380415/tens-of-thousands-join-gaza-rally-in-istanbul",
-      "category": "중동",
-      "primary_source": "Bangkok Post",
-      "excerpt": "ISTANBUL - Tens of thousands joined an annual New Year's Day rally for Gaza that began at daybreak in Istanbul on Friday, calling to end violence in the war-torn Palestinian territory.",
-      "excerpt_en": "ISTANBUL - Tens of thousands joined an annual New Year's Day rally for Gaza that began at daybreak in Istanbul on Friday, calling to end violence in the war-torn Palestinian territory.",
-      "excerpt_source": "Bangkok Post",
-      "excerpt_url": "https://www.bangkokpost.com/world/3380415/tens-of-thousands-join-gaza-rally-in-istanbul",
+      "title_url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+      "category": "미국",
+      "primary_source": "Al Jazeera",
+      "excerpt": "Former leftist president Nicolas Maduro and his wife Cilia Flores were abducted a year ago in a US commando raid that shocked the world.",
+      "excerpt_en": "Former leftist president Nicolas Maduro and his wife Cilia Flores were abducted a year ago in a US commando raid that shocked the world.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/venezuela-opposition-leader-machado-calls-for-january-23-protests-demanding-2027-presidential-election-101798836849227.html",
       "translation_status": "failed",
       "score": 53,
       "score_breakdown": {
@@ -2157,37 +2225,37 @@
       "source_count": 2,
       "sources": [
         "Al Jazeera",
-        "Bangkok Post"
+        "Hindustan Times"
       ],
-      "first_published_at": "2027-01-01T10:45:00+09:00",
-      "latest_published_at": "2027-01-01T15:14:24+09:00",
+      "first_published_at": "2027-01-01T19:15:02+09:00",
+      "latest_published_at": "2027-01-01T21:52:34+09:00",
       "articles": [
         {
-          "title": "Tens of thousands rally in Istanbul in support of Palestine",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
-          "published_at": "15:14"
+          "title": "Venezuela opposition leader Machado calls for January 23 protests demanding 2027 presidential election",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/venezuela-opposition-leader-machado-calls-for-january-23-protests-demanding-2027-presidential-election-101798836849227.html",
+          "published_at": "21:52"
         },
         {
-          "title": "Tens of thousands join Gaza rally in Istanbul",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3380415/tens-of-thousands-join-gaza-rally-in-istanbul",
-          "published_at": "10:45"
+          "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss",
+          "published_at": "19:15"
         }
       ]
     },
     {
       "id": "world-235",
-      "title": "Embarrassing two-word Trump tweet returns to haunt Rubio",
-      "title_en": "Embarrassing two-word Trump tweet returns to haunt Rubio",
+      "title": "Human composting is coming to California",
+      "title_en": "Human composting is coming to California",
       "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/us-politics/marco-rubio-trump-insult-tweet-b3111041.html",
+      "title_url": "https://www.independent.co.uk/news/world/americas/california-human-composting-law-gavin-newsom-b3111150.html",
       "category": "미국",
       "primary_source": "The Independent",
-      "excerpt": "Secretary of State Marco Rubio presented with unwelcome reminder of bitter rivalry that once existed between himself and President Donald Trump when they were competitors for the 2016 GOP presidential",
-      "excerpt_en": "Secretary of State Marco Rubio presented with unwelcome reminder of bitter rivalry that once existed between himself and President Donald Trump when they were competitors for the 2016 GOP presidential",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/americas/us-politics/marco-rubio-trump-insult-tweet-b3111041.html",
+      "excerpt": "Generative AI models can produce persuasive reviews in seconds. They can add enthusiasm, everyday language and even spelling mistakes. The familiar signs of a human voice no longer guarantee that it i",
+      "excerpt_en": "Generative AI models can produce persuasive reviews in seconds. They can add enthusiasm, everyday language and even spelling mistakes. The familiar signs of a human voice no longer guarantee that it i",
+      "excerpt_source": "ABC News Australia",
+      "excerpt_url": "https://www.abc.net.au/news/2027-01-02/bots-are-writing-5-star-reviews-how-to-spot-the-fakes/107547752",
       "translation_status": "failed",
       "score": 53,
       "score_breakdown": {
@@ -2206,25 +2274,72 @@
         "ABC News Australia",
         "The Independent"
       ],
-      "first_published_at": "2027-01-01T13:22:07+09:00",
-      "latest_published_at": "2027-01-01T18:49:16+09:00",
+      "first_published_at": "2027-01-01T22:04:38+09:00",
+      "latest_published_at": "2027-01-01T23:00:00+09:00",
       "articles": [
         {
-          "title": "Rubio wanted to take Cuba long before Trump became president",
+          "title": "Fake reviews can sound more human than human. Here's how to spot them",
           "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2027-01-02/rubio-career-aspiration-of-regime-change/107548574",
-          "published_at": "18:49"
+          "url": "https://www.abc.net.au/news/2027-01-02/bots-are-writing-5-star-reviews-how-to-spot-the-fakes/107547752",
+          "published_at": "23:00"
         },
         {
-          "title": "Embarrassing two-word Trump tweet returns to haunt Rubio",
+          "title": "Human composting is coming to California",
           "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/marco-rubio-trump-insult-tweet-b3111041.html",
-          "published_at": "13:22"
+          "url": "https://www.independent.co.uk/news/world/americas/california-human-composting-law-gavin-newsom-b3111150.html",
+          "published_at": "22:04"
         }
       ]
     },
     {
-      "id": "world-260",
+      "id": "world-239",
+      "title": "Rose Bowl postponed for first time ever as severe storm batters California",
+      "title_en": "Rose Bowl postponed for first time ever as severe storm batters California",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.independent.co.uk/news/world/americas/rose-bowl-game-postponed-moved-saturday-california-b3111164.html",
+      "category": "미국",
+      "primary_source": "The Independent",
+      "excerpt": "One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California.",
+      "excerpt_en": "One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California.",
+      "excerpt_source": "ABC News Australia",
+      "excerpt_url": "https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014",
+      "translation_status": "failed",
+      "score": 53,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 40
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "ABC News Australia",
+        "The Independent"
+      ],
+      "first_published_at": "2027-01-01T20:32:13+09:00",
+      "latest_published_at": "2027-01-01T21:23:30+09:00",
+      "articles": [
+        {
+          "title": "Rainstorm postpones California's Rose Bowl game",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014",
+          "published_at": "21:23"
+        },
+        {
+          "title": "Rose Bowl postponed for first time ever as severe storm batters California",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/rose-bowl-game-postponed-moved-saturday-california-b3111164.html",
+          "published_at": "20:32"
+        }
+      ]
+    },
+    {
+      "id": "world-275",
       "title": "In wreckage of site bombed by US, Cuba says drones were 'defensive'",
       "title_en": "In wreckage of site bombed by US, Cuba says drones were 'defensive'",
       "title_source": "earliest_pick",
@@ -2271,7 +2386,7 @@
       ]
     },
     {
-      "id": "world-266",
+      "id": "world-281",
       "title": "UK bans sale of cigarettes and tobacco products to anyone born after 2008",
       "title_en": "UK bans sale of cigarettes and tobacco products to anyone born after 2008",
       "title_source": "earliest_pick",
@@ -2318,212 +2433,24 @@
       ]
     },
     {
-      "id": "world-274",
-      "title": "Preview 2027: As clock ticks louder, an inflection year on climate",
-      "title_en": "Preview 2027: As clock ticks louder, an inflection year on climate",
+      "id": "world-312",
+      "title": "Wildcats breed in English countryside for first time since 19th century",
+      "title_en": "Wildcats breed in English countryside for first time since 19th century",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/preview-2027-as-clock-ticks-louder-an-inflection-year-on-climate-101798771274276.html",
-      "category": "기타",
-      "primary_source": "Hindustan Times",
-      "excerpt": "From the courts to international summits, the fight over climate action got more pronounced in 2026. Here are two of the key venues that will try to harness this anger to drive climate advocacy over t",
-      "excerpt_en": "From the courts to international summits, the fight over climate action got more pronounced in 2026. Here are two of the key venues that will try to harness this anger to drive climate advocacy over t",
-      "excerpt_source": "CBC",
-      "excerpt_url": "https://www.cbc.ca/news/science/climate-law-negotiations-fossil-fuels-9.7477423?cmp=rss",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "CBC",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2027-01-01T02:46:53+09:00",
-      "latest_published_at": "2027-01-01T09:00:00+09:00",
-      "articles": [
-        {
-          "title": "There’s growing anger after a year of climate setbacks. That could be a good thing for 2027",
-          "source_name": "CBC",
-          "url": "https://www.cbc.ca/news/science/climate-law-negotiations-fossil-fuels-9.7477423?cmp=rss",
-          "published_at": "09:00"
-        },
-        {
-          "title": "Preview 2027: As clock ticks louder, an inflection year on climate",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/preview-2027-as-clock-ticks-louder-an-inflection-year-on-climate-101798771274276.html",
-          "published_at": "02:46"
-        }
-      ]
-    },
-    {
-      "id": "world-38",
-      "title": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
-      "title_en": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace",
-      "category": "유럽",
-      "primary_source": "Euronews",
-      "excerpt": "New Year celebrations across Europe were marked by dazzling fireworks and light shows in the night skies, as crowds gathered at famous landmarks in Paris, Madrid, Rome, London and Berlin to welcome 20",
-      "excerpt_en": "New Year celebrations across Europe were marked by dazzling fireworks and light shows in the night skies, as crowds gathered at famous landmarks in Paris, Madrid, Rome, London and Berlin to welcome 20",
-      "excerpt_source": "Euronews",
-      "excerpt_url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace",
+      "title_url": "https://www.smh.com.au/world/europe/wildcats-breed-in-english-countryside-for-first-time-since-19th-century-20270101-p61plf.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "category": "중동",
+      "primary_source": "Sydney Morning Herald",
+      "excerpt": "Wildcat kittens were this year born in Somerset for the first time in more than 100 years as part of a rewilding campaign.",
+      "excerpt_en": "Wildcat kittens were this year born in Somerset for the first time in more than 100 years as part of a rewilding campaign.",
+      "excerpt_source": "Sydney Morning Herald",
+      "excerpt_url": "https://www.smh.com.au/world/europe/wildcats-breed-in-english-countryside-for-first-time-since-19th-century-20270101-p61plf.html?ref=rss&utm_medium=rss&utm_source=rss_world",
       "translation_status": "failed",
       "score": 52,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Euronews",
-        "Reuters"
-      ],
-      "first_published_at": "2027-01-01T05:05:56+09:00",
-      "latest_published_at": "2027-01-01T07:58:53+09:00",
-      "articles": [
-        {
-          "title": "World welcomes 2027 with fireworks and hopes for peace",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
-          "published_at": "07:58"
-        },
-        {
-          "title": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace",
-          "published_at": "05:05"
-        }
-      ]
-    },
-    {
-      "id": "world-61",
-      "title": "Markets are closed in Asia, set to reopen next week for the new year",
-      "title_en": "Markets are closed in Asia, set to reopen next week for the new year",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/donald-trump-asia-tokyo-japan-south-korea-b3110916.html",
-      "category": "아시아",
-      "primary_source": "The Independent",
-      "excerpt": "Market trading is closed across Asia, including in Japan, China and South Korea, for the New Year’s Day holiday",
-      "excerpt_en": "Market trading is closed across Asia, including in Japan, China and South Korea, for the New Year’s Day holiday",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/americas/donald-trump-asia-tokyo-japan-south-korea-b3110916.html",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "AP News",
-        "The Independent"
-      ],
-      "first_published_at": "2027-01-01T03:02:36+09:00",
-      "latest_published_at": "2027-01-01T08:11:00+09:00",
-      "articles": [
-        {
-          "title": "Global markets are closed, set to reopen next week for the new year",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnl2WVBpSmNpTlBqRVhjRl9pZDdGZ25wWjJ4cWR1Rnc1Y0U3UjV2WjVobWNOQ3lqTHE3bnc4SGpjZjNpRGhHTWQxanBRU0pRcW9TeGxsdzlQYWlsWHp5Y2NReUtja2c2aWVlVWpCWWJQaGU4dWNTWW9janFzTXBqTTBiSlYzVng2R296NGZibkdSMWpQYzNFU3dwdVVpM1QtV003QzlGRQ?oc=5",
-          "published_at": "08:11"
-        },
-        {
-          "title": "Markets are closed in Asia, set to reopen next week for the new year",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/donald-trump-asia-tokyo-japan-south-korea-b3110916.html",
-          "published_at": "03:02"
-        }
-      ]
-    },
-    {
-      "id": "world-210",
-      "title": "‘Entirely unjustified’: Canada PM Carney hits out at Trump over 35% tariffs on cars, auto parts",
-      "title_en": "‘Entirely unjustified’: Canada PM Carney hits out at Trump over 35% tariffs on cars, auto parts",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/entirely-unjustified-canada-pm-carney-hits-out-at-trump-over-35-tariffs-on-cars-auto-parts-101798771970792.html",
-      "category": "미국",
-      "primary_source": "Hindustan Times",
-      "excerpt": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour.",
-      "excerpt_en": "US President Donald Trump has raised tariffs on cars imported from Canada in the latest round of a trade war the White House had launched against its neighbour.",
-      "excerpt_source": "Sky News",
-      "excerpt_url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Sky News"
-      ],
-      "first_published_at": "2027-01-01T04:58:05+09:00",
-      "latest_published_at": "2027-01-01T07:28:00+09:00",
-      "articles": [
-        {
-          "title": "Trump reignites trade war by raising tariffs on Canadian cars and auto parts",
-          "source_name": "Sky News",
-          "url": "https://news.sky.com/story/donald-trump-reignites-trade-war-by-raising-tariffs-on-canadian-cars-and-auto-parts-13629038",
-          "published_at": "07:28"
-        },
-        {
-          "title": "‘Entirely unjustified’: Canada PM Carney hits out at Trump over 35% tariffs on cars, auto parts",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/entirely-unjustified-canada-pm-carney-hits-out-at-trump-over-35-tariffs-on-cars-auto-parts-101798771970792.html",
-          "published_at": "04:58"
-        }
-      ]
-    },
-    {
-      "id": "world-261",
-      "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
-      "title_en": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-      "category": "아시아",
-      "primary_source": "CBS News",
-      "excerpt": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing deadly avalanches.",
-      "excerpt_en": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing deadly avalanches.",
-      "excerpt_source": "CBS News",
-      "excerpt_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 10,
-        "breaking_score": 4,
+        "major_score": 5,
+        "breaking_score": 9,
         "time_score": 3,
         "raw75": 39
       },
@@ -2532,28 +2459,28 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "CBS News",
-        "Channel News Asia"
+        "Hindustan Times",
+        "Sydney Morning Herald"
       ],
-      "first_published_at": "2027-01-01T16:45:03+09:00",
-      "latest_published_at": "2027-01-01T20:51:00+09:00",
+      "first_published_at": "2027-01-01T08:30:00+09:00",
+      "latest_published_at": "2027-01-02T02:40:56+09:00",
       "articles": [
         {
-          "title": "India Kashmir avalanche death toll rises to 72, and 10 missing",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/asia/india-kashmir-avalanche-death-toll-rises-72-and-10-missing-6746121",
-          "published_at": "20:51"
+          "title": "US strikes Iran with ‘Mother of All Bombs’ for the first time in ongoing conflict: Report",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/us-strikes-iran-with-mother-of-all-bombs-for-first-time-in-nearly-a-decade-report-101798856885272.html",
+          "published_at": "02:40"
         },
         {
-          "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-          "published_at": "16:45"
+          "title": "Wildcats breed in English countryside for first time since 19th century",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/europe/wildcats-breed-in-english-countryside-for-first-time-since-19th-century-20270101-p61plf.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "08:30"
         }
       ]
     },
     {
-      "id": "world-135",
+      "id": "world-127",
       "title": "New Year starts in California with more drenching rains and blizzard conditions in mountains",
       "title_en": "New Year starts in California with more drenching rains and blizzard conditions in mountains",
       "title_source": "earliest_pick",
@@ -2596,6 +2523,53 @@
           "source_name": "CBC",
           "url": "https://www.cbc.ca/news/world/storms-california-tornado-9.7478860?cmp=rss",
           "published_at": "09:49"
+        }
+      ]
+    },
+    {
+      "id": "world-276",
+      "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+      "title_en": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+      "category": "아시아",
+      "primary_source": "CBS News",
+      "excerpt": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing deadly avalanches.",
+      "excerpt_en": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing deadly avalanches.",
+      "excerpt_source": "CBS News",
+      "excerpt_url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+      "translation_status": "failed",
+      "score": 51,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 10,
+        "breaking_score": 4,
+        "time_score": 2,
+        "raw75": 38
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "CBS News",
+        "Channel News Asia"
+      ],
+      "first_published_at": "2027-01-01T16:45:03+09:00",
+      "latest_published_at": "2027-01-01T20:51:00+09:00",
+      "articles": [
+        {
+          "title": "India Kashmir avalanche death toll rises to 72, and 10 missing",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/asia/india-kashmir-avalanche-death-toll-rises-72-and-10-missing-6746121",
+          "published_at": "20:51"
+        },
+        {
+          "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+          "published_at": "16:45"
         }
       ]
     }
