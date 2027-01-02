@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-02",
-  "batch_time": "18:00",
+  "date": "2027-01-03",
+  "batch_time": "00:00",
   "timezone": "Asia/Seoul",
   "batch_slots": [
     "00:00",
@@ -8,17 +8,103 @@
     "12:00",
     "18:00"
   ],
-  "updated_at": "2027-01-02T19:58:23.243604+09:00",
+  "updated_at": "2027-01-03T02:20:32.018405+09:00",
   "score_version": "world-0.1",
   "clustering_method": "tfidf_word1-2gram_greedy_centroid(en)",
   "translation_engine": "deep-translator(google)",
   "view_mode": "world",
   "source_count_total": 26,
-  "article_count_total": 479,
-  "cluster_count_total": 392,
+  "article_count_total": 466,
+  "cluster_count_total": 389,
   "clusters": [
     {
-      "id": "world-18",
+      "id": "world-138",
+      "title": "US strikes Iran with ‘Mother of All Bombs’ for the first time in ongoing conflict: Report",
+      "title_en": "US strikes Iran with ‘Mother of All Bombs’ for the first time in ongoing conflict: Report",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.hindustantimes.com/world-news/us-news/us-strikes-iran-with-mother-of-all-bombs-for-first-time-in-nearly-a-decade-report-101798856885272.html",
+      "category": "중동",
+      "primary_source": "Hindustan Times",
+      "excerpt": "The US dropped the most powerful non-nuclear bomb in its arsenal – a nearly 10-tonne bomb nicknamed the “mother of all bombs”, or Moab – on an Iranian island in a fresh wave of strikes against Iran on",
+      "excerpt_en": "The US dropped the most powerful non-nuclear bomb in its arsenal – a nearly 10-tonne bomb nicknamed the “mother of all bombs”, or Moab – on an Iranian island in a fresh wave of strikes against Iran on",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/china/military/article/3380128/what-mother-all-bombs-us-unleashes-massive-weapon-over-iranian-island",
+      "translation_status": "failed",
+      "score": 96,
+      "score_breakdown": {
+        "article_score": 25,
+        "diversity_score": 20,
+        "major_score": 15,
+        "breaking_score": 9,
+        "time_score": 3,
+        "raw75": 72
+      },
+      "area_value": 8,
+      "article_count": 8,
+      "syndicated_count": 0,
+      "source_count": 5,
+      "sources": [
+        "Arab News",
+        "Euronews",
+        "Hindustan Times",
+        "SCMP",
+        "Sydney Morning Herald"
+      ],
+      "first_published_at": "2027-01-02T02:40:56+09:00",
+      "latest_published_at": "2027-01-02T15:36:38+09:00",
+      "articles": [
+        {
+          "title": "US drops ‘Mother of All Bombs’ on Iranian island",
+          "source_name": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/us-drops-mother-of-all-bombs-on-iranian-island-3018545",
+          "published_at": "15:36"
+        },
+        {
+          "title": "What is the ‘mother of all bombs’? US unleashes massive weapon over Iranian island",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/china/military/article/3380128/what-mother-all-bombs-us-unleashes-massive-weapon-over-iranian-island",
+          "published_at": "12:08"
+        },
+        {
+          "title": "Iran vows crushing response to US-Israel strikes: ‘Mother of All Bombs will not bring you closer to your goal’",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/iran-president-pezeshkian-vows-crushing-response-to-us-israel-strikes-mother-of-all-bombs-will-not-bring-you-closer-to-your-goal-101798889945340.html",
+          "published_at": "11:51"
+        },
+        {
+          "title": "US releases footage of 'mother of all bombs' strike on Iranian island",
+          "source_name": "Euronews",
+          "url": "https://www.euronews.com/2027/01/02/us-releases-footage-of-mother-of-all-bombs-strike-on-iranian-island",
+          "published_at": "11:22"
+        },
+        {
+          "title": "‘Mother of All Bombs’, Tomahawks and more feature in videos of US strikes on Iran",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/mother-of-all-bombs-tomahawks-and-more-feature-in-videos-of-us-strikes-on-iran-101798866694504.html",
+          "published_at": "05:50"
+        },
+        {
+          "title": "A look at the ‘mother of all bombs’ that the US military says it used against Iran",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/middle-east/a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used-against-iran-20270102-p61prg.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "05:19"
+        },
+        {
+          "title": "US drops 'mother of all bombs' on Iran",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/us-drops-mother-of-all-bombs-on-iran-20270102-p61prd.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "03:46"
+        },
+        {
+          "title": "US strikes Iran with ‘Mother of All Bombs’ for the first time in ongoing conflict: Report",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/us-strikes-iran-with-mother-of-all-bombs-for-first-time-in-nearly-a-decade-report-101798856885272.html",
+          "published_at": "02:40"
+        }
+      ]
+    },
+    {
+      "id": "world-38",
       "title": "Israel attempted to assassinate Iran’s Supreme Leader Mojtaba Khamenei in Mashhad: Report",
       "title_en": "Israel attempted to assassinate Iran’s Supreme Leader Mojtaba Khamenei in Mashhad: Report",
       "title_source": "earliest_pick",
@@ -39,30 +125,24 @@
         "time_score": 3,
         "raw75": 67
       },
-      "area_value": 5,
-      "article_count": 5,
+      "area_value": 4,
+      "article_count": 4,
       "syndicated_count": 0,
       "source_count": 4,
       "sources": [
         "Fox News",
         "Hindustan Times",
-        "Reuters",
+        "NPR",
         "The Independent"
       ],
       "first_published_at": "2027-01-01T23:16:49+09:00",
-      "latest_published_at": "2027-01-02T08:31:36+09:00",
+      "latest_published_at": "2027-01-02T15:07:59+09:00",
       "articles": [
         {
-          "title": "Israel claims Mojtaba Khamenei could have been killed in building it ‘flattened’: Report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/mojtaba-khamenei-could-have-been-killed-in-building-flattened-by-israel-report-101798878139991.html",
-          "published_at": "08:31"
-        },
-        {
-          "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
-          "published_at": "04:55"
+          "title": "Photos: See the aftermath of U.S.-Israel strikes",
+          "source_name": "NPR",
+          "url": "https://www.npr.org/sections/the-picture-show/2027/01/02/nx-s1-6099738/photos-see-the-aftermath-of-u-s-israel-strikes",
+          "published_at": "15:07"
         },
         {
           "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
@@ -85,347 +165,29 @@
       ]
     },
     {
-      "id": "world-40",
-      "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
-      "title_en": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
-      "category": "유럽",
-      "primary_source": "Sky News",
-      "excerpt": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48",
-      "excerpt_en": "Ukraine and Russia have accused each other of violating a US-mediated New Year ceasefire, casting further doubt over the fragile truce. Kyiv says Russian attacks have killed six civilians since the 48",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-      "translation_status": "failed",
-      "score": 89,
-      "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 20,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 67
-      },
-      "area_value": 5,
-      "article_count": 5,
-      "syndicated_count": 0,
-      "source_count": 4,
-      "sources": [
-        "France24",
-        "Reuters",
-        "Sky News",
-        "The Independent"
-      ],
-      "first_published_at": "2027-01-01T15:20:00+09:00",
-      "latest_published_at": "2027-01-02T08:54:12+09:00",
-      "articles": [
-        {
-          "title": "Ukraine-Russia war latest: Putin’s forces strike ‘ship carrying military cargo’ in Black Sea after New Year truce ends",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-frontline-gains-ceasefire-b3110927.html",
-          "published_at": "08:54"
-        },
-        {
-          "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
-          "published_at": "22:42"
-        },
-        {
-          "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
-          "published_at": "21:59"
-        },
-        {
-          "title": "Russia, Ukraine accuse each other of ceasefire violations",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
-          "published_at": "16:50"
-        },
-        {
-          "title": "Ukraine and Russia accuse each other of thousands of New Year truce violations",
-          "source_name": "Sky News",
-          "url": "https://news.sky.com/story/ukraine-and-russia-accuse-each-other-of-thousands-of-new-year-truce-violations-13629101",
-          "published_at": "15:20"
-        }
-      ]
-    },
-    {
-      "id": "world-84",
-      "title": "Colombia military kills 29 in strike on drug trafficking group: president",
-      "title_en": "Colombia military kills 29 in strike on drug trafficking group: president",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/colombia-military-kills-29-in-strike-on-drug-trafficking-group-president-101798832619524.html",
-      "category": "미국",
-      "primary_source": "Hindustan Times",
-      "excerpt": "A military air strike on a drug trafficking group in northern Colombia on Friday killed at least 31 people, President Abelardo de la Espriella said, while an attack blamed on ELN guerrillas left two c",
-      "excerpt_en": "A military air strike on a drug trafficking group in northern Colombia on Friday killed at least 31 people, President Abelardo de la Espriella said, while an attack blamed on ELN guerrillas left two c",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/americas/article/3380115/33-dead-colombia-military-air-strike-hits-traffickers-rebels-bomb-base",
-      "translation_status": "failed",
-      "score": 89,
-      "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 20,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 67
-      },
-      "area_value": 5,
-      "article_count": 5,
-      "syndicated_count": 0,
-      "source_count": 5,
-      "sources": [
-        "Al Jazeera",
-        "Bangkok Post",
-        "Euronews",
-        "Hindustan Times",
-        "SCMP"
-      ],
-      "first_published_at": "2027-01-01T19:43:39+09:00",
-      "latest_published_at": "2027-01-02T09:48:13+09:00",
-      "articles": [
-        {
-          "title": "Colombia’s president says strike on drug trafficking group kills 31",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
-          "published_at": "09:48"
-        },
-        {
-          "title": "31 killed in Colombian military strike on drug-trafficking group",
-          "source_name": "Euronews",
-          "url": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group",
-          "published_at": "07:02"
-        },
-        {
-          "title": "33 dead in Colombia as military air strike hits traffickers, rebels bomb base",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3380115/33-dead-colombia-military-air-strike-hits-traffickers-rebels-bomb-base",
-          "published_at": "06:45"
-        },
-        {
-          "title": "Colombian military kills 29 in strike on drug traffickers",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3380580/colombian-military-kills-29-in-strike-on-drug-traffickers",
-          "published_at": "19:45"
-        },
-        {
-          "title": "Colombia military kills 29 in strike on drug trafficking group: president",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/colombia-military-kills-29-in-strike-on-drug-trafficking-group-president-101798832619524.html",
-          "published_at": "19:43"
-        }
-      ]
-    },
-    {
-      "id": "world-108",
-      "title": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
-      "title_en": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520",
-      "category": "중동",
-      "primary_source": "NBC News",
-      "excerpt": "The United States and Israel launched multiple strikes against Iran, a U.S. official confirmed to NBC News. It comes after explosions were reported across the Islamic Republic. NBC News' Yamiche Alcin",
-      "excerpt_en": "The United States and Israel launched multiple strikes against Iran, a U.S. official confirmed to NBC News. It comes after explosions were reported across the Islamic Republic. NBC News' Yamiche Alcin",
-      "excerpt_source": "NBC News",
-      "excerpt_url": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520",
-      "translation_status": "failed",
-      "score": 88,
-      "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 20,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 66
-      },
-      "area_value": 5,
-      "article_count": 5,
-      "syndicated_count": 0,
-      "source_count": 5,
-      "sources": [
-        "ABC News Australia",
-        "France24",
-        "Hindustan Times",
-        "NBC News",
-        "NPR"
-      ],
-      "first_published_at": "2027-01-01T23:35:16+09:00",
-      "latest_published_at": "2027-01-02T07:45:04+09:00",
-      "articles": [
-        {
-          "title": "US-Israel military action against Iran: From Trump’s announcements, MOAB strike to Iran’s retaliation on the Middle East",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/usisrael-military-action-against-iran-from-trump-s-announcements-moab-strike-to-iran-s-retaliation-on-the-middle-east-101798872339944.html",
-          "published_at": "07:45"
-        },
-        {
-          "title": "What we know about the latest US-Israel strikes against Iran",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172",
-          "published_at": "02:50"
-        },
-        {
-          "title": "US and Israel relaunch campaign against Iran and target key leaders",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
-          "published_at": "02:29"
-        },
-        {
-          "title": "The U.S. and Israel have launched new strikes against Iran",
-          "source_name": "NPR",
-          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
-          "published_at": "23:48"
-        },
-        {
-          "title": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
-          "source_name": "NBC News",
-          "url": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520",
-          "published_at": "23:35"
-        }
-      ]
-    },
-    {
-      "id": "world-139",
-      "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
-      "title_en": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
-      "title_source": "earliest_pick",
-      "title_url": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
-      "category": "유럽",
-      "primary_source": "ABC News",
-      "excerpt": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year. Sw",
-      "excerpt_en": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year. Sw",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-      "translation_status": "failed",
-      "score": 83,
-      "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 20,
-        "major_score": 15,
-        "breaking_score": 4,
-        "time_score": 1,
-        "raw75": 62
-      },
-      "area_value": 4,
-      "article_count": 4,
-      "syndicated_count": 0,
-      "source_count": 4,
-      "sources": [
-        "ABC News",
-        "CBS News",
-        "France24",
-        "The Independent"
-      ],
-      "first_published_at": "2027-01-01T14:10:26+09:00",
-      "latest_published_at": "2027-01-01T17:22:30+09:00",
-      "articles": [
-        {
-          "title": "Mourners mark 1 year since deadly Swiss nightclub fire killed 41 people",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/swiss-nightclub-fire-one-year-crans-montana-investigation/",
-          "published_at": "17:22"
-        },
-        {
-          "title": "Mourners mark anniversary of deadly nightclub fire at Swiss ski resort",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/europe/switzerland-bar-fire-ski-resort-le-constellation-b3111012.html",
-          "published_at": "15:25"
-        },
-        {
-          "title": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-          "published_at": "15:08"
-        },
-        {
-          "title": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
-          "published_at": "14:10"
-        }
-      ]
-    },
-    {
-      "id": "world-65",
-      "title": "A look at the ‘mother of all bombs’ that the US military says it used against Iran",
-      "title_en": "A look at the ‘mother of all bombs’ that the US military says it used against Iran",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/world/us-iran-war-mother-all-bombs-gbu-43-massive-ordnance-6746551",
-      "category": "중동",
-      "primary_source": "Channel News Asia",
-      "excerpt": "The 21,000-pound GBU-43 Massive Ordnance Air Blast munition is considered to be the most powerful non-nuclear bomb in the US military arsenal.",
-      "excerpt_en": "The 21,000-pound GBU-43 Massive Ordnance Air Blast munition is considered to be the most powerful non-nuclear bomb in the US military arsenal.",
-      "excerpt_source": "Channel News Asia",
-      "excerpt_url": "https://www.channelnewsasia.com/world/us-iran-war-mother-all-bombs-gbu-43-massive-ordnance-6746551",
-      "translation_status": "failed",
-      "score": 80,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 9,
-        "time_score": 3,
-        "raw75": 60
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "BBC",
-        "Channel News Asia",
-        "The Independent"
-      ],
-      "first_published_at": "2027-01-02T06:13:00+09:00",
-      "latest_published_at": "2027-01-02T10:33:21+09:00",
-      "articles": [
-        {
-          "title": "Use of ‘mother of all bombs’ marks turning point in Iran war",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/middle-east/us-bombs-iran-gbu43-b3111264.html",
-          "published_at": "10:33"
-        },
-        {
-          "title": "What we know about US and Israel's latest strikes on Iran",
-          "source_name": "BBC",
-          "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-          "published_at": "09:33"
-        },
-        {
-          "title": "A look at the ‘mother of all bombs’ that the US military says it used against Iran",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/us-iran-war-mother-all-bombs-gbu-43-massive-ordnance-6746551",
-          "published_at": "06:13"
-        }
-      ]
-    },
-    {
-      "id": "world-241",
+      "id": "world-194",
       "title": "UK pulls diplomatic staff from Iran as Trump ‘weighs major new strikes’",
       "title_en": "UK pulls diplomatic staff from Iran as Trump ‘weighs major new strikes’",
       "title_source": "earliest_pick",
       "title_url": "https://www.independent.co.uk/news/world/middle-east/trump-iran-uk-diplomatic-staff-strikes-b3111152.html",
       "category": "중동",
       "primary_source": "The Independent",
-      "excerpt": "Donald Trump ordered new strikes on Iran days after hosting Israeli Prime Minister Gadi Eisenkot, who warned chemical weapons use would exact a price.",
-      "excerpt_en": "Donald Trump ordered new strikes on Iran days after hosting Israeli Prime Minister Gadi Eisenkot, who warned chemical weapons use would exact a price.",
-      "excerpt_source": "Fox News",
-      "excerpt_url": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran",
+      "excerpt": "Netanyahu said that he supported the fresh US-Israel strikes on Iran and called on the new Israeli Prime Minister Gadi Eisenkot to topple the Iranian regime.",
+      "excerpt_en": "Netanyahu said that he supported the fresh US-Israel strikes on Iran and called on the new Israeli Prime Minister Gadi Eisenkot to topple the Iranian regime.",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/israels-benjamin-netanyahu-backs-gadi-eisenkot-on-iran-attack-101798905759404.html",
       "translation_status": "failed",
-      "score": 79,
+      "score": 85,
       "score_breakdown": {
-        "article_score": 18,
+        "article_score": 22,
         "diversity_score": 15,
         "major_score": 15,
         "breaking_score": 9,
-        "time_score": 2,
-        "raw75": 59
+        "time_score": 3,
+        "raw75": 64
       },
-      "area_value": 3,
-      "article_count": 3,
+      "area_value": 4,
+      "article_count": 4,
       "syndicated_count": 0,
       "source_count": 3,
       "sources": [
@@ -434,8 +196,14 @@
         "The Independent"
       ],
       "first_published_at": "2027-01-01T22:21:46+09:00",
-      "latest_published_at": "2027-01-02T01:08:10+09:00",
+      "latest_published_at": "2027-01-02T16:15:06+09:00",
       "articles": [
+        {
+          "title": "Israel's Benjamin Netanyahu backs Gadi Eisenkot on Iran attack",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/israels-benjamin-netanyahu-backs-gadi-eisenkot-on-iran-attack-101798905759404.html",
+          "published_at": "16:15"
+        },
         {
           "title": "Israel PM says US concluded Iran diplomacy had ‘run its course’ as joint strikes target nuclear capabilities",
           "source_name": "Hindustan Times",
@@ -457,17 +225,101 @@
       ]
     },
     {
-      "id": "world-281",
-      "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
-      "title_en": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+      "id": "world-187",
+      "title": "US-Iran war news LIVE: Iran says it ‘targeted and pounded’ Akrotiri airbase in Cyprus as regional tensions flare",
+      "title_en": "US-Iran war news LIVE: Iran says it ‘targeted and pounded’ Akrotiri airbase in Cyprus as regional tensions flare",
       "title_source": "earliest_pick",
-      "title_url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+      "title_url": "https://www.hindustantimes.com/world-news/us-iran-israel-war-live-updates-uae-jordan-dubai-news-jordan-saudi-trump-eisenkot-mojtaba-khamenei-strikes-attack-alert-101798850952853.html",
       "category": "중동",
-      "primary_source": "Fox News",
-      "excerpt": "TEHRAN - Saeed Jalili, Iran’s former chief nuclear negotiator who also stood as a presidential candidate on three occasions, was killed on Saturday in US-Israeli airstrikes against Iran, state televis",
-      "excerpt_en": "TEHRAN - Saeed Jalili, Iran’s former chief nuclear negotiator who also stood as a presidential candidate on three occasions, was killed on Saturday in US-Israeli airstrikes against Iran, state televis",
-      "excerpt_source": "Bangkok Post",
-      "excerpt_url": "https://www.bangkokpost.com/world/3380620/iran-says-former-top-nuclear-negotiator-killed",
+      "primary_source": "Hindustan Times",
+      "excerpt": "Iran war news LIVE: Amid speculations about Iran Supreme Leader Mojtaba Khamenei's fate after renewed US-Iran flare-up, Iran foreign minister Abbas Araghchi has said he is confident that Khamenei is f",
+      "excerpt_en": "Iran war news LIVE: Amid speculations about Iran Supreme Leader Mojtaba Khamenei's fate after renewed US-Iran flare-up, Iran foreign minister Abbas Araghchi has said he is confident that Khamenei is f",
+      "excerpt_source": "Hindustan Times",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-iran-israel-war-live-updates-uae-jordan-dubai-news-jordan-saudi-trump-eisenkot-mojtaba-khamenei-strikes-attack-alert-101798850952853.html",
+      "translation_status": "failed",
+      "score": 80,
+      "score_breakdown": {
+        "article_score": 25,
+        "diversity_score": 15,
+        "major_score": 10,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 60
+      },
+      "area_value": 8,
+      "article_count": 8,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "Hindustan Times",
+        "Sydney Morning Herald",
+        "The Independent"
+      ],
+      "first_published_at": "2027-01-02T01:05:39+09:00",
+      "latest_published_at": "2027-01-02T16:21:15+09:00",
+      "articles": [
+        {
+          "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+          "source_name": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/world/middle-east/us-israel-attacks-raise-question-over-fate-of-iran-s-new-supreme-leader-20270102-p61pqm.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+          "published_at": "16:21"
+        },
+        {
+          "title": "US says ‘nothing to add’ amid suspense over Mojtaba Khamenei’s status after fresh strikes on Iran",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-says-nothing-to-add-amid-suspense-over-mojtaba-khamenei-status-after-fresh-strikes-on-iran-101798888485543.html",
+          "published_at": "15:40"
+        },
+        {
+          "title": "Trump mum on Mojtaba Khamenei as mystery looms over Iran’s Supreme Leader’s condition",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/donald-trump-mum-on-mojtaba-khamenei-as-mystery-looms-over-iran-s-supreme-leader-s-condition-101798899686543.html",
+          "published_at": "15:03"
+        },
+        {
+          "title": "Iran's secretive security group will take charge if Mojtaba Khamenei is confirmed dead: Report",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/irans-secretive-security-group-will-take-charge-if-mojtaba-khamenei-is-confirmed-dead-report-101798895626956.html",
+          "published_at": "13:41"
+        },
+        {
+          "title": "Mojtaba Khamenei: Iran’s supreme leader targeted by Trump after vanishing for a year",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/iran-mojtaba-khamenei-supreme-leader-ayatollah-b3111265.html",
+          "published_at": "13:04"
+        },
+        {
+          "title": "Israel claims Mojtaba Khamenei could have been killed in building it ‘flattened’: Report",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/mojtaba-khamenei-could-have-been-killed-in-building-flattened-by-israel-report-101798878139991.html",
+          "published_at": "08:31"
+        },
+        {
+          "title": "‘70-30 chance’ US strikes on Iran killed Supreme Leader Mojtaba Khamenei, Trump says",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/7030-chance-us-strikes-on-iran-killed-supreme-leader-mojtaba-khamenei-donald-trump-says-101798859156027.html",
+          "published_at": "03:11"
+        },
+        {
+          "title": "US-Iran war news LIVE: Iran says it ‘targeted and pounded’ Akrotiri airbase in Cyprus as regional tensions flare",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-iran-israel-war-live-updates-uae-jordan-dubai-news-jordan-saudi-trump-eisenkot-mojtaba-khamenei-strikes-attack-alert-101798850952853.html",
+          "published_at": "01:05"
+        }
+      ]
+    },
+    {
+      "id": "world-224",
+      "title": "Iran ex-nuclear negotiator Saeed Jalili killed in US-Israel strikes: state media",
+      "title_en": "Iran ex-nuclear negotiator Saeed Jalili killed in US-Israel strikes: state media",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.arabnews.com/middle-east/iran-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes-state-media-3018547",
+      "category": "중동",
+      "primary_source": "Arab News",
+      "excerpt": "TEHRAN: Iran’s former chief nuclear negotiator and presidential candidate Saeed Jalili was killed in US and Israeli strikes on Saturday, state media reported. The IRNA state news agency said Jalili, w",
+      "excerpt_en": "TEHRAN: Iran’s former chief nuclear negotiator and presidential candidate Saeed Jalili was killed in US and Israeli strikes on Saturday, state media reported. The IRNA state news agency said Jalili, w",
+      "excerpt_source": "Arab News",
+      "excerpt_url": "https://www.arabnews.com/middle-east/iran-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes-state-media-3018547",
       "translation_status": "failed",
       "score": 79,
       "score_breakdown": {
@@ -483,45 +335,45 @@
       "syndicated_count": 0,
       "source_count": 3,
       "sources": [
-        "Bangkok Post",
-        "Fox News",
-        "Hindustan Times"
+        "Arab News",
+        "Channel News Asia",
+        "Fox News"
       ],
-      "first_published_at": "2027-01-02T04:16:13+09:00",
-      "latest_published_at": "2027-01-02T07:34:21+09:00",
+      "first_published_at": "2027-01-02T02:44:29+09:00",
+      "latest_published_at": "2027-01-02T12:59:00+09:00",
       "articles": [
         {
-          "title": "Saeed Jalili, Ali Bagheri Kani: Key faces of Iran’s nuclear negotiations killed in US-Iran strikes",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/saeed-jalili-ali-bagheri-kani-key-faces-of-iran-s-nuclear-negotiators-killed-in-strikes-101798874765415.html",
-          "published_at": "07:34"
-        },
-        {
-          "title": "Iran says former top nuclear negotiator killed",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3380620/iran-says-former-top-nuclear-negotiator-killed",
-          "published_at": "04:45"
+          "title": "Trump says huge new attacks aim to destroy Iran's military",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/world/us-israel-strikes-iran-leader-killed-6746776",
+          "published_at": "12:59"
         },
         {
           "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
           "source_name": "Fox News",
           "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
           "published_at": "04:16"
+        },
+        {
+          "title": "Iran ex-nuclear negotiator Saeed Jalili killed in US-Israel strikes: state media",
+          "source_name": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/iran-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes-state-media-3018547",
+          "published_at": "02:44"
         }
       ]
     },
     {
-      "id": "world-53",
-      "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
-      "title_en": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+      "id": "world-57",
+      "title": "Mike Waltz takes over as White House press secretary after tumultuous week for Trump",
+      "title_en": "Mike Waltz takes over as White House press secretary after tumultuous week for Trump",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdkk1MUlLT3RkajZqOEtBWlFSb2VZUmdackJjVldrMEV2Ti1oM2c4Z2xKRnU0RDZXQVFudElWdXJQeUZQTkNFQUdQUVlNY0ZwNWM5amM0S1Q2X24xU0JEVEFtbXZfV0t6THoxdVNBOGZnQ2ZUa0pmaUloQ0Y5b1EtX1daMUVWd2FKRm04a3dwT0d6RGF0bUxvaQ?oc=5",
+      "title_url": "https://www.independent.co.uk/news/world/americas/us-politics/mike-waltz-press-secretary-trump-cuba-strikes-b3111186.html",
       "category": "중동",
-      "primary_source": "AP News",
-      "excerpt": "The White House and new Press Secretary Mike Waltz claimed US intelligence showed ongoing IRGC assassination plots have been accelerating in scope and scale.",
-      "excerpt_en": "The White House and new Press Secretary Mike Waltz claimed US intelligence showed ongoing IRGC assassination plots have been accelerating in scope and scale.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/donald-trump-jd-vance-marco-rubio-pete-hegseth-us-releases-list-of-irans-assassination-targets-as-conflict-resumes-101798876446532.html",
+      "primary_source": "The Independent",
+      "excerpt": "US forces have experienced no casualties in the latest wave of fighting with Iran, new White House Press Secretary Mike Waltz told a press briefing on Saturday.",
+      "excerpt_en": "US forces have experienced no casualties in the latest wave of fighting with Iran, new White House Press Secretary Mike Waltz told a press briefing on Saturday.",
+      "excerpt_source": "France24",
+      "excerpt_url": "https://www.france24.com/en/press-secretary-mike-waltz-says-us-suffered-no-casualties-in-iran-attacks",
       "translation_status": "failed",
       "score": 77,
       "score_breakdown": {
@@ -537,13 +389,19 @@
       "syndicated_count": 0,
       "source_count": 3,
       "sources": [
-        "AP News",
+        "France24",
         "Hindustan Times",
         "The Independent"
       ],
-      "first_published_at": "2027-01-01T18:49:00+09:00",
-      "latest_published_at": "2027-01-02T08:22:41+09:00",
+      "first_published_at": "2027-01-01T21:32:02+09:00",
+      "latest_published_at": "2027-01-02T16:11:16+09:00",
       "articles": [
+        {
+          "title": "Press Secretary Mike Waltz says US suffered no casualties in Iran attacks",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/press-secretary-mike-waltz-says-us-suffered-no-casualties-in-iran-attacks",
+          "published_at": "16:11"
+        },
         {
           "title": "Trump, Vance, Rubio, Hegseth: US releases list of Iran's assassination targets after fresh strikes against Tehran",
           "source_name": "Hindustan Times",
@@ -555,148 +413,28 @@
           "source_name": "The Independent",
           "url": "https://www.independent.co.uk/news/world/americas/us-politics/mike-waltz-press-secretary-trump-cuba-strikes-b3111186.html",
           "published_at": "21:32"
-        },
-        {
-          "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdkk1MUlLT3RkajZqOEtBWlFSb2VZUmdackJjVldrMEV2Ti1oM2c4Z2xKRnU0RDZXQVFudElWdXJQeUZQTkNFQUdQUVlNY0ZwNWM5amM0S1Q2X24xU0JEVEFtbXZfV0t6THoxdVNBOGZnQ2ZUa0pmaUloQ0Y5b1EtX1daMUVWd2FKRm04a3dwT0d6RGF0bUxvaQ?oc=5",
-          "published_at": "18:49"
         }
       ]
     },
     {
-      "id": "world-57",
-      "title": "Watch: US drops 'mother of all Bombs' on island used by IRG",
-      "title_en": "Watch: US drops 'mother of all Bombs' on island used by IRG",
+      "id": "world-2",
+      "title": "Use of ‘mother of all bombs’ marks turning point in Iran war",
+      "title_en": "Use of ‘mother of all bombs’ marks turning point in Iran war",
       "title_source": "earliest_pick",
-      "title_url": "https://timesofindia.indiatimes.com/world/us/us-drops-mother-of-all-bombs-on-island-used-by-irgc-in-fresh-strikes-on-iran/articleshow/137237389.cms",
+      "title_url": "https://www.independent.co.uk/news/world/middle-east/us-bombs-iran-gbu43-b3111264.html",
       "category": "중동",
-      "primary_source": "Times of India",
-      "excerpt": "The MOAB's only previously confirmed deployment was in April 2017, when the US military dropped it on ISIS targets in Afghanistan.",
-      "excerpt_en": "The MOAB's only previously confirmed deployment was in April 2017, when the US military dropped it on ISIS targets in Afghanistan.",
-      "excerpt_source": "Times of India",
-      "excerpt_url": "https://timesofindia.indiatimes.com/world/us/us-drops-mother-of-all-bombs-on-island-used-by-irgc-in-fresh-strikes-on-iran/articleshow/137237389.cms",
-      "translation_status": "failed",
-      "score": 77,
-      "score_breakdown": {
-        "article_score": 22,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 4,
-        "time_score": 2,
-        "raw75": 58
-      },
-      "area_value": 4,
-      "article_count": 4,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "AP News",
-        "Sydney Morning Herald",
-        "Times of India"
-      ],
-      "first_published_at": "2027-01-02T02:42:19+09:00",
-      "latest_published_at": "2027-01-02T05:19:08+09:00",
-      "articles": [
-        {
-          "title": "A look at the ‘mother of all bombs’ that the US military says it used against Iran",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/middle-east/a-look-at-the-mother-of-all-bombs-that-the-us-military-says-it-used-against-iran-20270102-p61prg.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "05:19"
-        },
-        {
-          "title": "A look at the ‘mother of all bombs’ that the US military says it used against Iran",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPck5CRW9VaWFlZTJuUmRQSDMydFJ2MHc2X080LU9TTnNheHhkeXZXVklGTUNvWHNNdzRhb2R4LVN6emJRNUZBTEZReGlsWmJXeVpCWHk5ZXZ3UWJOQXRON3VoclVPX3lGU0loQUlRU2pNTmZRQVM3WDg4aUdvX3U3bTNQUmxwTmxJMlIyOFVhZjBsRW43NzRkMEZB?oc=5",
-          "published_at": "04:29"
-        },
-        {
-          "title": "US drops 'mother of all bombs' on Iran",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/us-drops-mother-of-all-bombs-on-iran-20270102-p61prd.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "03:46"
-        },
-        {
-          "title": "Watch: US drops 'mother of all Bombs' on island used by IRG",
-          "source_name": "Times of India",
-          "url": "https://timesofindia.indiatimes.com/world/us/us-drops-mother-of-all-bombs-on-island-used-by-irgc-in-fresh-strikes-on-iran/articleshow/137237389.cms",
-          "published_at": "02:42"
-        }
-      ]
-    },
-    {
-      "id": "world-52",
-      "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
-      "title_en": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/in-havana-s-bombed-shipyard-collapsed-roofs-and-crushed-appliances-are-scattered-across-the-scene-101798834565782.html",
-      "category": "미국",
-      "primary_source": "Hindustan Times",
-      "excerpt": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene AP News",
-      "excerpt_en": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene AP News",
-      "excerpt_source": "AP News",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZktGYUM1bVZ4R21jZFRqSUVtUG5oeXVUei1lNUZLbVBKRTJYYmpvWVZ0Mk12eGNoWDYzbVBKQWwtNktrRnVNSURQQTlTX0RjOWxzODJxV3JEQ1gyMkExTjlTZ012NHNRMUY3d1FyN3NVVVR4M2k3MTFYLTU2aGlvNElTMi1RN1o3dFBRdw?oc=5",
-      "translation_status": "failed",
-      "score": 76,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 57
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "ABC News",
-        "AP News",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2027-01-01T20:16:05+09:00",
-      "latest_published_at": "2027-01-01T23:06:00+09:00",
-      "articles": [
-        {
-          "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZktGYUM1bVZ4R21jZFRqSUVtUG5oeXVUei1lNUZLbVBKRTJYYmpvWVZ0Mk12eGNoWDYzbVBKQWwtNktrRnVNSURQQTlTX0RjOWxzODJxV3JEQ1gyMkExTjlTZ012NHNRMUY3d1FyN3NVVVR4M2k3MTFYLTU2aGlvNElTMi1RN1o3dFBRdw?oc=5",
-          "published_at": "23:06"
-        },
-        {
-          "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/havanas-bombed-shipyard-collapsed-roofs-crushed-appliances-scattered-139301428",
-          "published_at": "20:50"
-        },
-        {
-          "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/in-havana-s-bombed-shipyard-collapsed-roofs-and-crushed-appliances-are-scattered-across-the-scene-101798834565782.html",
-          "published_at": "20:16"
-        }
-      ]
-    },
-    {
-      "id": "world-267",
-      "title": "Indian Kashmir avalanches' death toll at 43, at least 26 missing",
-      "title_en": "Indian Kashmir avalanches' death toll at 43, at least 26 missing",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.bangkokpost.com/world/3380430/indian-kashmir-avalanches-death-toll-at-43-at-least-26-missing",
-      "category": "아시아",
-      "primary_source": "Bangkok Post",
-      "excerpt": "SRINAGAR (INDIA) - Indian rescuers searched for survivors on Friday after some of the heaviest snowfall in decades triggered avalanches that buried two remote Kashmir mountain villages, killing at lea",
-      "excerpt_en": "SRINAGAR (INDIA) - Indian rescuers searched for survivors on Friday after some of the heaviest snowfall in decades triggered avalanches that buried two remote Kashmir mountain villages, killing at lea",
-      "excerpt_source": "Bangkok Post",
-      "excerpt_url": "https://www.bangkokpost.com/world/3380430/indian-kashmir-avalanches-death-toll-at-43-at-least-26-missing",
+      "primary_source": "The Independent",
+      "excerpt": "The GBU-43 Massive Ordinance Air Blast is one of the most powerful non-nuclear weapons in the US arsenal. The US used it against Iranian positions on Farsi Island, marking its first combat deployment ",
+      "excerpt_en": "The GBU-43 Massive Ordinance Air Blast is one of the most powerful non-nuclear weapons in the US arsenal. The US used it against Iranian positions on Farsi Island, marking its first combat deployment ",
+      "excerpt_source": "DW",
+      "excerpt_url": "https://www.dw.com/en/us-strikes-in-iran-what-to-know-about-the-mother-of-all-bombs/a-80336094?maca=en-rss-en-all-1573-xml-mrss",
       "translation_status": "failed",
       "score": 73,
       "score_breakdown": {
         "article_score": 18,
         "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 4,
+        "major_score": 10,
+        "breaking_score": 9,
         "time_score": 3,
         "raw75": 55
       },
@@ -705,45 +443,45 @@
       "syndicated_count": 0,
       "source_count": 3,
       "sources": [
-        "ABC News",
-        "Bangkok Post",
-        "CBS News"
+        "BBC",
+        "DW",
+        "The Independent"
       ],
-      "first_published_at": "2027-01-01T16:45:00+09:00",
-      "latest_published_at": "2027-01-02T10:36:42+09:00",
+      "first_published_at": "2027-01-02T12:53:10+09:00",
+      "latest_published_at": "2027-01-02T16:59:00+09:00",
       "articles": [
         {
-          "title": "Kashmir avalanches death toll rises to 72, several still missing",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/kashmir-avalanches-death-toll-rises-72-missing-139310236",
-          "published_at": "10:36"
+          "title": "US strikes in Iran: What to know about the 'Mother of All Bombs'",
+          "source_name": "DW",
+          "url": "https://www.dw.com/en/us-strikes-in-iran-what-to-know-about-the-mother-of-all-bombs/a-80336094?maca=en-rss-en-all-1573-xml-mrss",
+          "published_at": "16:59"
         },
         {
-          "title": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-          "published_at": "16:45"
+          "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+          "source_name": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+          "published_at": "15:20"
         },
         {
-          "title": "Indian Kashmir avalanches' death toll at 43, at least 26 missing",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3380430/indian-kashmir-avalanches-death-toll-at-43-at-least-26-missing",
-          "published_at": "16:45"
+          "title": "Use of ‘mother of all bombs’ marks turning point in Iran war",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/us-bombs-iran-gbu43-b3111264.html",
+          "published_at": "12:53"
         }
       ]
     },
     {
-      "id": "world-111",
-      "title": "Explosions reported in Iran’s Tehran and Mashhad amid fears of possible new US strikes: Report",
-      "title_en": "Explosions reported in Iran’s Tehran and Mashhad amid fears of possible new US strikes: Report",
+      "id": "world-232",
+      "title": "Georgina Rodriguez jets through winter, from New York to Riyadh",
+      "title_en": "Georgina Rodriguez jets through winter, from New York to Riyadh",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/explosions-reported-in-iran-s-mashhad-amid-fears-of-possible-new-us-strikes-report-101798842832382.html",
+      "title_url": "https://www.arabnews.com/lifestyle/georgina-rodriguez-jets-through-winter-from-new-york-to-riyadh-3018556",
       "category": "중동",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW ha",
-      "excerpt_en": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW ha",
-      "excerpt_source": "DW",
-      "excerpt_url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran-as-tehran-retaliates/live-80333504?maca=en-rss-en-all-1573-xml-mrss",
+      "primary_source": "Arab News",
+      "excerpt": "DUBAI: Argentine model Georgina Rodriguez has spent a busy winter jetting between countries, with appearances in New York and Dubai before she started the new year in Riyadh. The Riyadh-based star, wh",
+      "excerpt_en": "DUBAI: Argentine model Georgina Rodriguez has spent a busy winter jetting between countries, with appearances in New York and Dubai before she started the new year in Riyadh. The Riyadh-based star, wh",
+      "excerpt_source": "Arab News",
+      "excerpt_url": "https://www.arabnews.com/lifestyle/georgina-rodriguez-jets-through-winter-from-new-york-to-riyadh-3018556",
       "translation_status": "failed",
       "score": 71,
       "score_breakdown": {
@@ -759,53 +497,215 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "DW",
-        "Hindustan Times"
+        "Arab News",
+        "Channel News Asia"
       ],
-      "first_published_at": "2027-01-01T22:39:16+09:00",
-      "latest_published_at": "2027-01-02T10:40:00+09:00",
+      "first_published_at": "2027-01-02T11:58:54+09:00",
+      "latest_published_at": "2027-01-02T16:59:49+09:00",
       "articles": [
         {
-          "title": "US, Israel launch new strikes on Iran as Tehran retaliates",
-          "source_name": "DW",
-          "url": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran-as-tehran-retaliates/live-80333504?maca=en-rss-en-all-1573-xml-mrss",
-          "published_at": "10:40"
+          "title": "Saudi League postpones two games amid US-Iran hostilities",
+          "source_name": "Arab News",
+          "url": "https://www.arabnews.com/football/saudi-league-postpones-two-games-amid-us-iran-hostilities-3018593",
+          "published_at": "16:59"
         },
         {
-          "title": "US, Israel launch fresh strikes on Iran as explosions reported in Tehran and Mashhad: Report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-israel-launch-fresh-strikes-on-iran-as-explosions-reported-in-tehran-and-mashhad-report-101798844252922.html",
-          "published_at": "23:05"
+          "title": "Saudi League postpones two games amid US-Iran hostilities",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/sport/saudi-league-postpones-two-games-amid-us-iran-hostilities-6746991",
+          "published_at": "16:35"
         },
         {
-          "title": "Explosions reported in Iran’s Tehran and Mashhad amid fears of possible new US strikes: Report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/explosions-reported-in-iran-s-mashhad-amid-fears-of-possible-new-us-strikes-report-101798842832382.html",
-          "published_at": "22:39"
+          "title": "Georgina Rodriguez jets through winter, from New York to Riyadh",
+          "source_name": "Arab News",
+          "url": "https://www.arabnews.com/lifestyle/georgina-rodriguez-jets-through-winter-from-new-york-to-riyadh-3018556",
+          "published_at": "11:58"
         }
       ]
     },
     {
-      "id": "world-125",
-      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-      "title_en": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "id": "world-158",
+      "title": "9 killed in Bangladesh clashes after Hasina’s failed bid to return",
+      "title_en": "9 killed in Bangladesh clashes after Hasina’s failed bid to return",
       "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186",
-      "category": "중동",
-      "primary_source": "Channel News Asia",
-      "excerpt": "Israel and the United States launched joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old war that has upended the global economy. Peter O’Bri",
-      "excerpt_en": "Israel and the United States launched joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old war that has upended the global economy. Peter O’Bri",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/us-and-israel-target-iran-s-leadership-in-overnight-strikes",
+      "title_url": "https://www.scmp.com/news/asia/south-asia/article/3380105/6-killed-bangladesh-clashes-after-hasinas-failed-bid-return",
+      "category": "아시아",
+      "primary_source": "SCMP",
+      "excerpt": "Security officials in central Bangladesh opened fire on the supporters of deposed prime minister Sheikh Hasina, leaving at least nine people dead and 25 others injured, the country’s police chief said",
+      "excerpt_en": "Security officials in central Bangladesh opened fire on the supporters of deposed prime minister Sheikh Hasina, leaving at least nine people dead and 25 others injured, the country’s police chief said",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/asia/south-asia/article/3380105/6-killed-bangladesh-clashes-after-hasinas-failed-bid-return",
       "translation_status": "failed",
-      "score": 71,
+      "score": 69,
       "score_breakdown": {
         "article_score": 18,
         "diversity_score": 15,
         "major_score": 10,
         "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 52
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "Arab News",
+        "Hindustan Times",
+        "SCMP"
+      ],
+      "first_published_at": "2027-01-02T04:19:59+09:00",
+      "latest_published_at": "2027-01-02T08:23:22+09:00",
+      "articles": [
+        {
+          "title": "9 killed, 25 hurt in latest violence in Bangladesh after ex-premier’s failed bid to end exile",
+          "source_name": "Arab News",
+          "url": "https://www.arabnews.com/world/9-killed-25-hurt-in-latest-violence-in-bangladesh-after-ex-premiers-failed-bid-to-end-exile-3018557",
+          "published_at": "08:23"
+        },
+        {
+          "title": "6 killed, 20 injured in fresh Bangladesh violence triggered after Hasina's failed return bid",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/6-killed-20-injured-in-fresh-bangladesh-violence-triggered-after-hasinas-failed-return-bid-101798873807351.html",
+          "published_at": "07:40"
+        },
+        {
+          "title": "9 killed in Bangladesh clashes after Hasina’s failed bid to return",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3380105/6-killed-bangladesh-clashes-after-hasinas-failed-bid-return",
+          "published_at": "04:19"
+        }
+      ]
+    },
+    {
+      "id": "world-36",
+      "title": "Struggling Ipswich turn to Benitez as Spaniard makes Premier League return",
+      "title_en": "Struggling Ipswich turn to Benitez as Spaniard makes Premier League return",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.channelnewsasia.com/sport/struggling-ipswich-turn-benitez-spaniard-makes-premier-league-return-6746756",
+      "category": "기타",
+      "primary_source": "Channel News Asia",
+      "excerpt": "IPSWICH: Ipswich have hired former Real Madrid and Liverpool coach Rafa Benítez as manager in a bid to escape the Premier League’s relegation zone. The 66-year-old Spaniard was expected to attend the ",
+      "excerpt_en": "IPSWICH: Ipswich have hired former Real Madrid and Liverpool coach Rafa Benítez as manager in a bid to escape the Premier League’s relegation zone. The 66-year-old Spaniard was expected to attend the ",
+      "excerpt_source": "Arab News",
+      "excerpt_url": "https://www.arabnews.com/football/rafa-benítez-hired-as-manager-of-ipswich-with-premier-league-club-in-relegation-battle-3018581",
+      "translation_status": "failed",
+      "score": 68,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 51
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "Al Jazeera",
+        "Arab News",
+        "Channel News Asia"
+      ],
+      "first_published_at": "2027-01-02T11:31:40+09:00",
+      "latest_published_at": "2027-01-02T14:09:02+09:00",
+      "articles": [
+        {
+          "title": "Rafa Benítez hired as manager of Ipswich with Premier League club in relegation battle",
+          "source_name": "Arab News",
+          "url": "https://www.arabnews.com/football/rafa-benítez-hired-as-manager-of-ipswich-with-premier-league-club-in-relegation-battle-3018581",
+          "published_at": "14:09"
+        },
+        {
+          "title": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
+          "published_at": "12:39"
+        },
+        {
+          "title": "Struggling Ipswich turn to Benitez as Spaniard makes Premier League return",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/sport/struggling-ipswich-turn-benitez-spaniard-makes-premier-league-return-6746756",
+          "published_at": "11:31"
+        }
+      ]
+    },
+    {
+      "id": "world-220",
+      "title": "Democrats to introduce Trump impeachment articles on January 3 over Iran war, Rep. Khanna says",
+      "title_en": "Democrats to introduce Trump impeachment articles on January 3 over Iran war, Rep. Khanna says",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.arabnews.com/world/democrats-to-introduce-trump-impeachment-articles-on-january-3-over-iran-war-rep-khanna-says-3018537",
+      "category": "중동",
+      "primary_source": "Arab News",
+      "excerpt": "Democrats, led by Representatives Ro Khanna and Angela Gonzales-Torres, plan to introduce articles of impeachment against President Trump on January 3 due to the Iran conflict.",
+      "excerpt_en": "Democrats, led by Representatives Ro Khanna and Angela Gonzales-Torres, plan to introduce articles of impeachment against President Trump on January 3 due to the Iran conflict.",
+      "excerpt_source": "Arab News",
+      "excerpt_url": "https://www.arabnews.com/world/democrats-to-introduce-trump-impeachment-articles-on-january-3-over-iran-war-rep-khanna-says-3018537",
+      "translation_status": "failed",
+      "score": 68,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 2,
+        "raw75": 51
+      },
+      "area_value": 3,
+      "article_count": 3,
+      "syndicated_count": 0,
+      "source_count": 3,
+      "sources": [
+        "Arab News",
+        "Hindustan Times",
+        "NBC News"
+      ],
+      "first_published_at": "2027-01-02T01:07:50+09:00",
+      "latest_published_at": "2027-01-02T04:00:43+09:00",
+      "articles": [
+        {
+          "title": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
+          "source_name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428",
+          "published_at": "04:00"
+        },
+        {
+          "title": "Trump faces impeachment push as Democrats move to block further US military action in Iran: ‘We have no choice’",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/trump-faces-impeachment-push-as-democrats-move-to-block-further-us-military-action-in-iran-we-have-no-choice-101798855876793.html",
+          "published_at": "02:27"
+        },
+        {
+          "title": "Democrats to introduce Trump impeachment articles on January 3 over Iran war, Rep. Khanna says",
+          "source_name": "Arab News",
+          "url": "https://www.arabnews.com/world/democrats-to-introduce-trump-impeachment-articles-on-january-3-over-iran-war-rep-khanna-says-3018537",
+          "published_at": "01:07"
+        }
+      ]
+    },
+    {
+      "id": "world-175",
+      "title": "Avalanches kill at least 72 in remote part of Kashmir",
+      "title_en": "Avalanches kill at least 72 in remote part of Kashmir",
+      "title_source": "earliest_pick",
+      "title_url": "https://news.sky.com/story/at-least-72-people-die-in-avalanches-in-remote-part-of-kashmir-officials-say-13629319",
+      "category": "아시아",
+      "primary_source": "Sky News",
+      "excerpt": "Police, army personnel and Indian Air Force teams are searching for survivors after avalanches killed at least 72 people in several villages in Indian-controlled Kashmir",
+      "excerpt_en": "Police, army personnel and Indian Air Force teams are searching for survivors after avalanches killed at least 72 people in several villages in Indian-controlled Kashmir",
+      "excerpt_source": "ABC News",
+      "excerpt_url": "https://abcnews.com/International/wireStory/kashmir-avalanches-death-toll-rises-72-missing-139310236",
+      "translation_status": "failed",
+      "score": 67,
+      "score_breakdown": {
+        "article_score": 18,
+        "diversity_score": 15,
+        "major_score": 10,
+        "breaking_score": 4,
         "time_score": 3,
-        "raw75": 53
+        "raw75": 50
       },
       "area_value": 3,
       "article_count": 3,
@@ -813,199 +713,44 @@
       "source_count": 3,
       "sources": [
         "ABC News",
-        "Channel News Asia",
-        "France24"
+        "Fox News",
+        "Sky News"
       ],
-      "first_published_at": "2027-01-01T22:48:00+09:00",
-      "latest_published_at": "2027-01-02T10:32:58+09:00",
+      "first_published_at": "2027-01-02T10:15:00+09:00",
+      "latest_published_at": "2027-01-02T14:34:29+09:00",
       "articles": [
         {
-          "title": "Middle East: US and Israel target Iran's leadership in overnight strikes",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/us-and-israel-target-iran-s-leadership-in-overnight-strikes",
-          "published_at": "10:32"
-        },
-        {
-          "title": "President Trump says US and Israel have launched joint campaign against Iran",
+          "title": "Kashmir avalanches death toll rises to 72, several still missing",
           "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
-          "published_at": "00:08"
+          "url": "https://abcnews.com/International/wireStory/kashmir-avalanches-death-toll-rises-72-missing-139310236",
+          "published_at": "14:34"
         },
         {
-          "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-          "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186",
-          "published_at": "22:48"
+          "title": "Rescuers brave freezing cold in third day of searching after Kashmir avalanches kill 72",
+          "source_name": "Fox News",
+          "url": "https://www.foxnews.com/world/rescuers-brave-freezing-cold-third-day-searching-after-kashmir-avalanches-kill-72",
+          "published_at": "13:17"
+        },
+        {
+          "title": "Avalanches kill at least 72 in remote part of Kashmir",
+          "source_name": "Sky News",
+          "url": "https://news.sky.com/story/at-least-72-people-die-in-avalanches-in-remote-part-of-kashmir-officials-say-13629319",
+          "published_at": "10:15"
         }
       ]
     },
     {
-      "id": "world-218",
-      "title": "In wreckage of site bombed by US, Cuba says drones were 'defensive'",
-      "title_en": "In wreckage of site bombed by US, Cuba says drones were 'defensive'",
+      "id": "world-244",
+      "title": "Striker's death another blow overshadowing breakthrough success for African champions Sundowns",
+      "title_en": "Striker's death another blow overshadowing breakthrough success for African champions Sundowns",
       "title_source": "earliest_pick",
-      "title_url": "https://www.bangkokpost.com/world/3380432/in-wreckage-of-site-bombed-by-us-cuba-says-drones-were-defensive",
-      "category": "미국",
-      "primary_source": "Bangkok Post",
-      "excerpt": "Cuba’s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted the devices were purely defensive. The head ",
-      "excerpt_en": "Cuba’s military acknowledged on Friday that scores of air and naval drones were being developed at the Havana shipyard bombed by US warplanes, but insisted the devices were purely defensive. The head ",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones",
-      "translation_status": "failed",
-      "score": 68,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 51
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "Bangkok Post",
-        "CBS News",
-        "SCMP"
-      ],
-      "first_published_at": "2027-01-01T17:45:00+09:00",
-      "latest_published_at": "2027-01-02T03:55:26+09:00",
-      "articles": [
-        {
-          "title": "Cuba rejects US threat claims over bombed Havana shipyard drones",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones",
-          "published_at": "03:55"
-        },
-        {
-          "title": "Cuba says drones at military site bombed by U.S. were defensive",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/",
-          "published_at": "18:11"
-        },
-        {
-          "title": "In wreckage of site bombed by US, Cuba says drones were 'defensive'",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3380432/in-wreckage-of-site-bombed-by-us-cuba-says-drones-were-defensive",
-          "published_at": "17:45"
-        }
-      ]
-    },
-    {
-      "id": "world-246",
-      "title": "Billionaires gather on Caribbean island for £390bn New Year’s Eve party",
-      "title_en": "Billionaires gather on Caribbean island for £390bn New Year’s Eve party",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/billionaires-new-years-eve-party-st-barts-superyachts-b3110571.html",
-      "category": "유럽",
-      "primary_source": "The Independent",
-      "excerpt": "The wellbeing of players, coaches and referees, following an abusive moment in the NBL on New Year's Eve, is the main focus for the league's CEO.",
-      "excerpt_en": "The wellbeing of players, coaches and referees, following an abusive moment in the NBL on New Year's Eve, is the main focus for the league's CEO.",
-      "excerpt_source": "ABC News Australia",
-      "excerpt_url": "https://www.abc.net.au/news/2027-01-02/nbl-cel-david-stevenson-cairns-taipans-coach-adam-forde/107551294",
-      "translation_status": "failed",
-      "score": 68,
-      "score_breakdown": {
-        "article_score": 18,
-        "diversity_score": 15,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 51
-      },
-      "area_value": 3,
-      "article_count": 3,
-      "syndicated_count": 0,
-      "source_count": 3,
-      "sources": [
-        "ABC News Australia",
-        "Sydney Morning Herald",
-        "The Independent"
-      ],
-      "first_published_at": "2027-01-01T19:55:18+09:00",
-      "latest_published_at": "2027-01-02T04:01:47+09:00",
-      "articles": [
-        {
-          "title": "NBL focused on wellbeing after foul-mouthed tirade at ref on New Year's Eve",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2027-01-02/nbl-cel-david-stevenson-cairns-taipans-coach-adam-forde/107551294",
-          "published_at": "04:01"
-        },
-        {
-          "title": "Nigel Farage married in secret New Year’s Eve wedding",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/europe/farage-married-in-secret-new-years-wedding-20270102-p61pq1.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "00:00"
-        },
-        {
-          "title": "Billionaires gather on Caribbean island for £390bn New Year’s Eve party",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/billionaires-new-years-eve-party-st-barts-superyachts-b3110571.html",
-          "published_at": "19:55"
-        }
-      ]
-    },
-    {
-      "id": "world-89",
-      "title": "US strikes Iran with ‘Mother of All Bombs’ for the first time in ongoing conflict: Report",
-      "title_en": "US strikes Iran with ‘Mother of All Bombs’ for the first time in ongoing conflict: Report",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/us-strikes-iran-with-mother-of-all-bombs-for-first-time-in-nearly-a-decade-report-101798856885272.html",
-      "category": "중동",
-      "primary_source": "Hindustan Times",
-      "excerpt": "The United States reportedly deployed its largest non-nuclear bomb against Iran for the first time.",
-      "excerpt_en": "The United States reportedly deployed its largest non-nuclear bomb against Iran for the first time.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/us-strikes-iran-with-mother-of-all-bombs-for-first-time-in-nearly-a-decade-report-101798856885272.html",
-      "translation_status": "failed",
-      "score": 65,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 9,
-        "time_score": 3,
-        "raw75": 49
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Al Jazeera",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2027-01-02T02:40:56+09:00",
-      "latest_published_at": "2027-01-02T08:48:47+09:00",
-      "articles": [
-        {
-          "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
-          "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
-          "published_at": "08:48"
-        },
-        {
-          "title": "US strikes Iran with ‘Mother of All Bombs’ for the first time in ongoing conflict: Report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-strikes-iran-with-mother-of-all-bombs-for-first-time-in-nearly-a-decade-report-101798856885272.html",
-          "published_at": "02:40"
-        }
-      ]
-    },
-    {
-      "id": "world-0",
-      "title": "US embassy in Riyadh hit as Iran ups retaliation following fresh strikes by Trump, Israel",
-      "title_en": "US embassy in Riyadh hit as Iran ups retaliation following fresh strikes by Trump, Israel",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/us-embassy-in-riyadh-hit-as-iran-ups-retaliation-following-fresh-strikes-by-trump-israel-101798878828484.html",
-      "category": "중동",
-      "primary_source": "Hindustan Times",
-      "excerpt": "The US embassy in Riyadh was reportedly hit in an attack as Iran vowed retaliation after President Donald Trump, with Israel, resumed strikes against Tehran.",
-      "excerpt_en": "The US embassy in Riyadh was reportedly hit in an attack as Iran vowed retaliation after President Donald Trump, with Israel, resumed strikes against Tehran.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/us-embassy-in-riyadh-hit-as-iran-ups-retaliation-following-fresh-strikes-by-trump-israel-101798878828484.html",
+      "title_url": "https://www.channelnewsasia.com/sport/strikers-death-another-blow-overshadowing-breakthrough-success-african-champions-sundowns-6746766",
+      "category": "기타",
+      "primary_source": "Channel News Asia",
+      "excerpt": "CAPE TOWN: South African club Mamelodi Sundowns are dealing with another shock after the death of their Brazilian striker Arthur Sales, in a year of success on the field which has been overshadowed by",
+      "excerpt_en": "CAPE TOWN: South African club Mamelodi Sundowns are dealing with another shock after the death of their Brazilian striker Arthur Sales, in a year of success on the field which has been overshadowed by",
+      "excerpt_source": "Arab News",
+      "excerpt_url": "https://www.arabnews.com/football/strikers-death-another-blow-overshadowing-breakthrough-success-for-african-champions-sundowns-3018585",
       "translation_status": "failed",
       "score": 63,
       "score_breakdown": {
@@ -1021,461 +766,226 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Hindustan Times",
-        "Reuters"
+        "Arab News",
+        "Channel News Asia"
       ],
-      "first_published_at": "2027-01-02T08:49:45+09:00",
-      "latest_published_at": "2027-01-02T09:12:07+09:00",
+      "first_published_at": "2027-01-02T12:02:29+09:00",
+      "latest_published_at": "2027-01-02T15:02:18+09:00",
       "articles": [
         {
-          "title": "US Embassy in Riyadh is hit, no casualties, WSJ reports",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM1o1cVY2dWktYnpiZUptaTFISWtUZU5kMEtEOWNWTWx1ZEhtQkJHRHFuTXNLdTgxTWJxbEdDRjd2YnFjcjk2T3lzV1l0bFZ1bmZXTkxxVEp6YTNrYjNQTldrQ0ZJU3N4VVEwV2taWEhNeFc3dWxMRlNmUTh0ekJRSWJDMnhxRlAwRmZ0cmhxMkVnR0Z3czJGR19yaHcxX1BGclNOT2l4WQ?oc=5",
-          "published_at": "09:12"
+          "title": "Striker’s death another blow overshadowing breakthrough success for African champions Sundowns",
+          "source_name": "Arab News",
+          "url": "https://www.arabnews.com/football/strikers-death-another-blow-overshadowing-breakthrough-success-for-african-champions-sundowns-3018585",
+          "published_at": "15:02"
         },
         {
-          "title": "US embassy in Riyadh hit as Iran ups retaliation following fresh strikes by Trump, Israel",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/us-embassy-in-riyadh-hit-as-iran-ups-retaliation-following-fresh-strikes-by-trump-israel-101798878828484.html",
-          "published_at": "08:49"
+          "title": "Striker's death another blow overshadowing breakthrough success for African champions Sundowns",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/sport/strikers-death-another-blow-overshadowing-breakthrough-success-african-champions-sundowns-6746766",
+          "published_at": "12:02"
         }
       ]
     },
     {
-      "id": "world-9",
-      "title": "CNA Now: US-Iran strikes - Middle East on edge as conflict escalates",
-      "title_en": "CNA Now: US-Iran strikes - Middle East on edge as conflict escalates",
+      "id": "world-69",
+      "title": "Iran says nearly 100 killed, over 380 injured in renewed US-Israeli strikes",
+      "title_en": "Iran says nearly 100 killed, over 380 injured in renewed US-Israeli strikes",
       "title_source": "earliest_pick",
-      "title_url": "https://www.channelnewsasia.com/world/us-iran-strikes-middle-east-live-6746586",
+      "title_url": "https://www.hindustantimes.com/world-news/iran-says-nearly-100-killed-over-380-injured-in-renewed-us-israeli-strikes-101798891263788.html",
+      "category": "중동",
+      "primary_source": "Hindustan Times",
+      "excerpt": "Iran's health ministry said on Saturday that renewed US-Israeli strikes had so far killed 97 people and wounded hundreds of others. In a post on X, ministry spokesman Hossein Kermanpour gave a toll of",
+      "excerpt_en": "Iran's health ministry said on Saturday that renewed US-Israeli strikes had so far killed 97 people and wounded hundreds of others. In a post on X, ministry spokesman Hossein Kermanpour gave a toll of",
+      "excerpt_source": "France24",
+      "excerpt_url": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
+      "translation_status": "failed",
+      "score": 61,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 46
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "France24",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2027-01-02T12:09:54+09:00",
+      "latest_published_at": "2027-01-02T12:34:56+09:00",
+      "articles": [
+        {
+          "title": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
+          "published_at": "12:34"
+        },
+        {
+          "title": "Iran says nearly 100 killed, over 380 injured in renewed US-Israeli strikes",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/iran-says-nearly-100-killed-over-380-injured-in-renewed-us-israeli-strikes-101798891263788.html",
+          "published_at": "12:09"
+        }
+      ]
+    },
+    {
+      "id": "world-148",
+      "title": "33 dead in Colombia as military air strike hits traffickers, rebels bomb base",
+      "title_en": "33 dead in Colombia as military air strike hits traffickers, rebels bomb base",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.scmp.com/news/world/americas/article/3380115/33-dead-colombia-military-air-strike-hits-traffickers-rebels-bomb-base",
+      "category": "미국",
+      "primary_source": "SCMP",
+      "excerpt": "A military air strike on a drug trafficking group in northern Colombia on Friday killed at least 31 people, President Abelardo de la Espriella said, while an attack blamed on ELN guerrillas left two c",
+      "excerpt_en": "A military air strike on a drug trafficking group in northern Colombia on Friday killed at least 31 people, President Abelardo de la Espriella said, while an attack blamed on ELN guerrillas left two c",
+      "excerpt_source": "SCMP",
+      "excerpt_url": "https://www.scmp.com/news/world/americas/article/3380115/33-dead-colombia-military-air-strike-hits-traffickers-rebels-bomb-base",
+      "translation_status": "failed",
+      "score": 61,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 7,
+        "time_score": 2,
+        "raw75": 46
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Euronews",
+        "SCMP"
+      ],
+      "first_published_at": "2027-01-02T06:45:36+09:00",
+      "latest_published_at": "2027-01-02T07:02:46+09:00",
+      "articles": [
+        {
+          "title": "31 killed in Colombian military strike on drug-trafficking group",
+          "source_name": "Euronews",
+          "url": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group",
+          "published_at": "07:02"
+        },
+        {
+          "title": "33 dead in Colombia as military air strike hits traffickers, rebels bomb base",
+          "source_name": "SCMP",
+          "url": "https://www.scmp.com/news/world/americas/article/3380115/33-dead-colombia-military-air-strike-hits-traffickers-rebels-bomb-base",
+          "published_at": "06:45"
+        }
+      ]
+    },
+    {
+      "id": "world-251",
+      "title": "Middle East ports order vessels to leave after Iran threats",
+      "title_en": "Middle East ports order vessels to leave after Iran threats",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.channelnewsasia.com/world/us-iran-war-middle-east-ports-oil-6746771",
       "category": "중동",
       "primary_source": "Channel News Asia",
-      "excerpt": "Renewed US-Israeli strikes on Iran have reignited a nearly year-old war, with Tehran launching retaliatory missile and drone attacks across the Middle East.",
-      "excerpt_en": "Renewed US-Israeli strikes on Iran have reignited a nearly year-old war, with Tehran launching retaliatory missile and drone attacks across the Middle East.",
-      "excerpt_source": "Channel News Asia",
-      "excerpt_url": "https://www.channelnewsasia.com/world/us-iran-strikes-middle-east-live-6746586",
+      "excerpt": "DUBAI: Major ports in the Middle East have ordered vessels to leave as Iran threatened to attack tankers and energy infrastructure across the Gulf following US-Israeli strikes that reignited the 10-mo",
+      "excerpt_en": "DUBAI: Major ports in the Middle East have ordered vessels to leave as Iran threatened to attack tankers and energy infrastructure across the Gulf following US-Israeli strikes that reignited the 10-mo",
+      "excerpt_source": "Arab News",
+      "excerpt_url": "https://www.arabnews.com/middle-east/middle-east-ports-order-vessels-to-leave-after-iran-threats-3018577",
       "translation_status": "failed",
-      "score": 63,
+      "score": 61,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 47
+        "time_score": 2,
+        "raw75": 46
       },
       "area_value": 2,
       "article_count": 2,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Channel News Asia",
-        "Reuters"
+        "Arab News",
+        "Channel News Asia"
       ],
-      "first_published_at": "2027-01-02T07:35:15+09:00",
-      "latest_published_at": "2027-01-02T08:23:25+09:00",
+      "first_published_at": "2027-01-02T12:33:00+09:00",
+      "latest_published_at": "2027-01-02T13:18:59+09:00",
       "articles": [
         {
-          "title": "Air travel disrupted across Middle East after renewed US-Iran hostilities",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
-          "published_at": "08:23"
+          "title": "Middle East ports order vessels to leave after Iran threats",
+          "source_name": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/middle-east-ports-order-vessels-to-leave-after-iran-threats-3018577",
+          "published_at": "13:18"
         },
         {
-          "title": "CNA Now: US-Iran strikes - Middle East on edge as conflict escalates",
+          "title": "Middle East ports order vessels to leave after Iran threats",
           "source_name": "Channel News Asia",
-          "url": "https://www.channelnewsasia.com/world/us-iran-strikes-middle-east-live-6746586",
-          "published_at": "07:35"
+          "url": "https://www.channelnewsasia.com/world/us-iran-war-middle-east-ports-oil-6746771",
+          "published_at": "12:33"
         }
       ]
     },
     {
-      "id": "world-13",
-      "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
-      "title_en": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+      "id": "world-178",
+      "title": "Iraq military says 28 killed, 120 wounded in fresh US-Israel strikes across country",
+      "title_en": "Iraq military says 28 killed, 120 wounded in fresh US-Israel strikes across country",
       "title_source": "earliest_pick",
-      "title_url": "https://www.smh.com.au/world/middle-east/us-israel-attacks-raise-question-over-fate-of-iran-s-new-supreme-leader-20270102-p61pqm.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "category": "중동",
-      "primary_source": "Sydney Morning Herald",
-      "excerpt": "Appointed 10 months ago when his father and predecessor Ali Khamenei was killed by a missile on the first day of the war, Mojtaba Khamenei has not appeared in public since.",
-      "excerpt_en": "Appointed 10 months ago when his father and predecessor Ali Khamenei was killed by a missile on the first day of the war, Mojtaba Khamenei has not appeared in public since.",
-      "excerpt_source": "Sydney Morning Herald",
-      "excerpt_url": "https://www.smh.com.au/world/middle-east/us-israel-attacks-raise-question-over-fate-of-iran-s-new-supreme-leader-20270102-p61pqm.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-      "translation_status": "failed",
-      "score": 63,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 47
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Reuters",
-        "Sydney Morning Herald"
-      ],
-      "first_published_at": "2027-01-02T01:56:22+09:00",
-      "latest_published_at": "2027-01-02T08:23:20+09:00",
-      "articles": [
-        {
-          "title": "US-Israeli attacks raise question over fate of Iran’s new supreme leader",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
-          "published_at": "08:23"
-        },
-        {
-          "title": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
-          "source_name": "Sydney Morning Herald",
-          "url": "https://www.smh.com.au/world/middle-east/us-israel-attacks-raise-question-over-fate-of-iran-s-new-supreme-leader-20270102-p61pqm.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-          "published_at": "01:56"
-        }
-      ]
-    },
-    {
-      "id": "world-21",
-      "title": "US and Israel launch heavy bombardment of Iran",
-      "title_en": "US and Israel launch heavy bombardment of Iran",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.bangkokpost.com/world/3380599/us-and-israel-launch-heavy-bombardment-of-iran",
-      "category": "중동",
-      "primary_source": "Bangkok Post",
-      "excerpt": "The United States and Israel have launched ​new airstrikes across Iran that included a targeted attack on its supreme leader, sparking a wave of warnings of ‌missile attacks across the region in a maj",
-      "excerpt_en": "The United States and Israel have launched ​new airstrikes across Iran that included a targeted attack on its supreme leader, sparking a wave of warnings of ‌missile attacks across the region in a maj",
-      "excerpt_source": "Bangkok Post",
-      "excerpt_url": "https://www.bangkokpost.com/world/3380599/us-and-israel-launch-heavy-bombardment-of-iran",
-      "translation_status": "failed",
-      "score": 63,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 47
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Bangkok Post",
-        "Reuters"
-      ],
-      "first_published_at": "2027-01-02T02:45:00+09:00",
-      "latest_published_at": "2027-01-02T10:09:07+09:00",
-      "articles": [
-        {
-          "title": "US, Israel strike Iran in major escalation of 10-month-old war",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-          "published_at": "10:09"
-        },
-        {
-          "title": "US and Israel launch heavy bombardment of Iran",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3380599/us-and-israel-launch-heavy-bombardment-of-iran",
-          "published_at": "02:45"
-        }
-      ]
-    },
-    {
-      "id": "world-59",
-      "title": "US and Israel target Iran’s leadership in overnight strikes relaunching unpopular war",
-      "title_en": "US and Israel target Iran’s leadership in overnight strikes relaunching unpopular war",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5",
-      "category": "중동",
-      "primary_source": "AP News",
-      "excerpt": "US and Israel target Iran’s leadership in overnight strikes relaunching unpopular war AP News",
-      "excerpt_en": "US and Israel target Iran’s leadership in overnight strikes relaunching unpopular war AP News",
-      "excerpt_source": "AP News",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5",
-      "translation_status": "failed",
-      "score": 63,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 47
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "AP News",
-        "France24"
-      ],
-      "first_published_at": "2027-01-02T09:44:00+09:00",
-      "latest_published_at": "2027-01-02T10:16:56+09:00",
-      "articles": [
-        {
-          "title": "US and Israel target Iran's leadership in overnight strikes relaunching war",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/us-and-israel-target-iran-s-leadership-in-overnight-strikes-relaunching-war",
-          "published_at": "10:16"
-        },
-        {
-          "title": "US and Israel target Iran’s leadership in overnight strikes relaunching unpopular war",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5",
-          "published_at": "09:44"
-        }
-      ]
-    },
-    {
-      "id": "world-17",
-      "title": "Trump says US struck Iran in missile, aerial and drone attack",
-      "title_en": "Trump says US struck Iran in missile, aerial and drone attack",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
-      "category": "중동",
-      "primary_source": "Reuters",
-      "excerpt": "In a statement, Trump said, \"This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack.\"",
-      "excerpt_en": "In a statement, Trump said, \"This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack.\"",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/trump-confirms-us-israeli-strikes-on-iran-says-attack-should-have-been-done-long-ago-101798846488801.html",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2027-01-01T23:31:43+09:00",
-      "latest_published_at": "2027-01-01T23:40:32+09:00",
-      "articles": [
-        {
-          "title": "Trump confirms US-Israeli strikes on Iran, says attack 'should have been done long ago'",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-confirms-us-israeli-strikes-on-iran-says-attack-should-have-been-done-long-ago-101798846488801.html",
-          "published_at": "23:40"
-        },
-        {
-          "title": "Trump says US struck Iran in missile, aerial and drone attack",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
-          "published_at": "23:31"
-        }
-      ]
-    },
-    {
-      "id": "world-19",
-      "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
-      "title_en": "US, Israel launch fresh strikes on Iran, Axios reporter says",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
-      "category": "중동",
-      "primary_source": "Reuters",
-      "excerpt": "US President Donald Trump confirmed that American forces had joined Israel in launching fresh strikes against Iran.",
-      "excerpt_en": "US President Donald Trump confirmed that American forces had joined Israel in launching fresh strikes against Iran.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-and-israel-launch-fresh-strikes-on-iran-tehran-retaliates-with-missiles-warns-of-heavy-consequences-10-key-points-101798852803327.html",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2027-01-01T22:48:41+09:00",
-      "latest_published_at": "2027-01-02T01:44:57+09:00",
-      "articles": [
-        {
-          "title": "US and Israel launch fresh strikes on Iran; Tehran retaliates with missiles, warns of 'heavy consequences': 10 key points",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-and-israel-launch-fresh-strikes-on-iran-tehran-retaliates-with-missiles-warns-of-heavy-consequences-10-key-points-101798852803327.html",
-          "published_at": "01:44"
-        },
-        {
-          "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
-          "published_at": "22:48"
-        }
-      ]
-    },
-    {
-      "id": "world-27",
-      "title": "Cuba says drones built at bombed military site were strictly for defense",
-      "title_en": "Cuba says drones built at bombed military site were strictly for defense",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense-101798820385929.html",
-      "category": "미국",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Trump said the strikes were meant to eliminate Cuba's \"offensive drone and missile program\" and that the site was building and testing attack drones.",
-      "excerpt_en": "Trump said the strikes were meant to eliminate Cuba's \"offensive drone and missile program\" and that the site was building and testing attack drones.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense-101798820385929.html",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2027-01-01T16:22:47+09:00",
-      "latest_published_at": "2027-01-01T20:16:02+09:00",
-      "articles": [
-        {
-          "title": "Cuba says drones built at bombed military site were strictly for defense",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
-          "published_at": "20:16"
-        },
-        {
-          "title": "Cuba says drones built at bombed military site were strictly for defense",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense-101798820385929.html",
-          "published_at": "16:22"
-        }
-      ]
-    },
-    {
-      "id": "world-29",
-      "title": "Cuba and Nicaragua depend on China for drone systems, US intelligence says",
-      "title_en": "Cuba and Nicaragua depend on China for drone systems, US intelligence says",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
-      "category": "아시아",
-      "primary_source": "SCMP",
-      "excerpt": "Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on",
-      "excerpt_en": "Cuba is relying heavily on China to develop military drone systems, part of an effort to defend against potential US military action, according to a declassified US intelligence assessment released on",
-      "excerpt_source": "SCMP",
-      "excerpt_url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
-      "translation_status": "failed",
-      "score": 61,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Reuters",
-        "SCMP"
-      ],
-      "first_published_at": "2027-01-01T17:57:19+09:00",
-      "latest_published_at": "2027-01-01T22:12:26+09:00",
-      "articles": [
-        {
-          "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
-          "published_at": "22:12"
-        },
-        {
-          "title": "Cuba and Nicaragua depend on China for drone systems, US intelligence says",
-          "source_name": "SCMP",
-          "url": "https://www.scmp.com/news/world/americas/article/3380098/cuba-and-nicaragua-depending-china-drone-systems-us-intelligence-says",
-          "published_at": "17:57"
-        }
-      ]
-    },
-    {
-      "id": "world-49",
-      "title": "Gaza officials say Israeli strikes kill at least 18 including two children",
-      "title_en": "Gaza officials say Israeli strikes kill at least 18 including two children",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-101798834387276.html",
+      "title_url": "https://www.hindustantimes.com/world-news/iraq-military-says-28-killed-120-wounded-in-fresh-us-israel-strikes-across-country-101798888420495.html",
       "category": "중동",
       "primary_source": "Hindustan Times",
-      "excerpt": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 AP News",
-      "excerpt_en": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 AP News",
-      "excerpt_source": "AP News",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
+      "excerpt": "Trump holding press conference after US and Israel launched new joint strikes against Iran, targeting top officials as well as military and nuclear sites",
+      "excerpt_en": "Trump holding press conference after US and Israel launched new joint strikes against Iran, targeting top officials as well as military and nuclear sites",
+      "excerpt_source": "The Independent",
+      "excerpt_url": "https://www.independent.co.uk/news/world/middle-east/iran-us-war-live-trump-israel-strikes-dubai-qatar-news-b3111245.html",
       "translation_status": "failed",
-      "score": 61,
+      "score": 59,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 46
+        "major_score": 10,
+        "breaking_score": 9,
+        "time_score": 3,
+        "raw75": 44
       },
       "area_value": 2,
       "article_count": 2,
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "AP News",
-        "Hindustan Times"
+        "Hindustan Times",
+        "The Independent"
       ],
-      "first_published_at": "2027-01-01T20:13:06+09:00",
-      "latest_published_at": "2027-01-01T22:08:00+09:00",
+      "first_published_at": "2027-01-02T11:22:59+09:00",
+      "latest_published_at": "2027-01-02T16:35:00+09:00",
       "articles": [
         {
-          "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
-          "published_at": "22:08"
+          "title": "Iran-US war latest: Trump says Tehran regime is ‘evil’ in rambling speech to justify new strikes",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/middle-east/iran-us-war-live-trump-israel-strikes-dubai-qatar-news-b3111245.html",
+          "published_at": "16:35"
         },
         {
-          "title": "Gaza officials say Israeli strikes kill at least 18 including two children",
+          "title": "Iraq military says 28 killed, 120 wounded in fresh US-Israel strikes across country",
           "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children-101798834387276.html",
-          "published_at": "20:13"
+          "url": "https://www.hindustantimes.com/world-news/iraq-military-says-28-killed-120-wounded-in-fresh-us-israel-strikes-across-country-101798888420495.html",
+          "published_at": "11:22"
         }
       ]
     },
     {
-      "id": "world-159",
-      "title": "US-Israeli attacks on Iran: latest developments",
-      "title_en": "US-Israeli attacks on Iran: latest developments",
+      "id": "world-23",
+      "title": "Iran attacks school for students with disabilities, other civilian sites and US embassy in Doha",
+      "title_en": "Iran attacks school for students with disabilities, other civilian sites and US embassy in Doha",
       "title_source": "earliest_pick",
-      "title_url": "https://www.bangkokpost.com/world/3380614/usisraeli-attacks-on-iran-latest-developments",
+      "title_url": "https://www.euronews.com/2027/01/02/iran-attacks-school-for-students-with-disabilities-in-doha",
       "category": "중동",
-      "primary_source": "Bangkok Post",
-      "excerpt": "The United States and Israel launched a major new round of strikes across Iran on Saturday, drawing immediate retaliation from Tehran. Here are the latest developments:",
-      "excerpt_en": "The United States and Israel launched a major new round of strikes across Iran on Saturday, drawing immediate retaliation from Tehran. Here are the latest developments:",
-      "excerpt_source": "Bangkok Post",
-      "excerpt_url": "https://www.bangkokpost.com/world/3380614/usisraeli-attacks-on-iran-latest-developments",
+      "primary_source": "Euronews",
+      "excerpt": "Qatar condemned “in strongest terms” an Iranian drone attack on a school in Doha, calling the targeting of civilian infrastructure as “a dangerous pattern.” Iran also attacked a logistics facility and",
+      "excerpt_en": "Qatar condemned “in strongest terms” an Iranian drone attack on a school in Doha, calling the targeting of civilian infrastructure as “a dangerous pattern.” Iran also attacked a logistics facility and",
+      "excerpt_source": "Euronews",
+      "excerpt_url": "https://www.euronews.com/2027/01/02/iran-attacks-school-for-students-with-disabilities-in-doha",
       "translation_status": "failed",
       "score": 56,
       "score_breakdown": {
@@ -1491,28 +1001,263 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "Bangkok Post",
-        "New York Times"
+        "Al Jazeera",
+        "Euronews"
       ],
-      "first_published_at": "2027-01-02T07:15:00+09:00",
-      "latest_published_at": "2027-01-02T10:37:01+09:00",
+      "first_published_at": "2027-01-02T14:34:51+09:00",
+      "latest_published_at": "2027-01-02T15:14:25+09:00",
       "articles": [
         {
-          "title": "Here’s the latest.",
-          "source_name": "New York Times",
-          "url": "https://www.nytimes.com/live/2027/01/02/world/iran-war-trump-strikes/heres-the-latest",
-          "published_at": "10:37"
+          "title": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
+          "published_at": "15:14"
         },
         {
-          "title": "US-Israeli attacks on Iran: latest developments",
-          "source_name": "Bangkok Post",
-          "url": "https://www.bangkokpost.com/world/3380614/usisraeli-attacks-on-iran-latest-developments",
-          "published_at": "07:15"
+          "title": "Iran attacks school for students with disabilities, other civilian sites and US embassy in Doha",
+          "source_name": "Euronews",
+          "url": "https://www.euronews.com/2027/01/02/iran-attacks-school-for-students-with-disabilities-in-doha",
+          "published_at": "14:34"
         }
       ]
     },
     {
-      "id": "world-239",
+      "id": "world-28",
+      "title": "Trump says military strikes on Iran will continue until ‘total victory’",
+      "title_en": "Trump says military strikes on Iran will continue until ‘total victory’",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+      "category": "중동",
+      "primary_source": "Al Jazeera",
+      "excerpt": "President Trump said declassified intelligence shows he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit across Iran.",
+      "excerpt_en": "President Trump said declassified intelligence shows he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit across Iran.",
+      "excerpt_source": "CBS News",
+      "excerpt_url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+      "translation_status": "failed",
+      "score": 56,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 10,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 42
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "CBS News"
+      ],
+      "first_published_at": "2027-01-02T14:43:40+09:00",
+      "latest_published_at": "2027-01-02T16:59:39+09:00",
+      "articles": [
+        {
+          "title": "Trump says strikes in Iran will continue until \"total victory\"",
+          "source_name": "CBS News",
+          "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+          "published_at": "16:59"
+        },
+        {
+          "title": "Trump says military strikes on Iran will continue until ‘total victory’",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/trump-touts-scale-of-iran-strikes-during-mar-a-lago-press-conference?traffic_source=rss",
+          "published_at": "14:43"
+        }
+      ]
+    },
+    {
+      "id": "world-29",
+      "title": "US embassies in Riyadh, Doha and Baghdad targeted in Iranian drone attacks",
+      "title_en": "US embassies in Riyadh, Doha and Baghdad targeted in Iranian drone attacks",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.arabnews.com/saudi-arabia/us-embassies-in-riyadh-doha-and-baghdad-targeted-in-iranian-drone-attacks-3018571",
+      "category": "중동",
+      "primary_source": "Arab News",
+      "excerpt": "The US Embassy in Riyadh was attacked by two drones originating from Iran, as confirmed by the Ministry of Defense spokesman Major General Staff Turki Al-Maliki. The incident occurred on January 02, 2",
+      "excerpt_en": "The US Embassy in Riyadh was attacked by two drones originating from Iran, as confirmed by the Ministry of Defense spokesman Major General Staff Turki Al-Maliki. The incident occurred on January 02, 2",
+      "excerpt_source": "Arab News",
+      "excerpt_url": "https://www.arabnews.com/saudi-arabia/us-embassies-in-riyadh-doha-and-baghdad-targeted-in-iranian-drone-attacks-3018571",
+      "translation_status": "failed",
+      "score": 56,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 10,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 42
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "Arab News"
+      ],
+      "first_published_at": "2027-01-02T11:47:56+09:00",
+      "latest_published_at": "2027-01-02T14:35:18+09:00",
+      "articles": [
+        {
+          "title": "Iraq’s US embassy targeted in Iranian drone attacks",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+          "published_at": "14:35"
+        },
+        {
+          "title": "US embassies in Riyadh, Doha and Baghdad targeted in Iranian drone attacks",
+          "source_name": "Arab News",
+          "url": "https://www.arabnews.com/saudi-arabia/us-embassies-in-riyadh-doha-and-baghdad-targeted-in-iranian-drone-attacks-3018571",
+          "published_at": "11:47"
+        }
+      ]
+    },
+    {
+      "id": "world-31",
+      "title": "Iraq counts dead and wounded as US-Israeli strikes hit Karbala religious sites",
+      "title_en": "Iraq counts dead and wounded as US-Israeli strikes hit Karbala religious sites",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.euronews.com/video/2027/01/02/iraq-counts-dead-and-wounded-as-us-israeli-strikes-hit-karbala-religious-sites",
+      "category": "중동",
+      "primary_source": "Euronews",
+      "excerpt": "On Saturday 2 January 2027, rescue workers cleared rubble from damaged buildings and a destroyed Shia religious centre in Karbala following strikes amid renewed US-Israeli attacks on Iran. Across Iraq",
+      "excerpt_en": "On Saturday 2 January 2027, rescue workers cleared rubble from damaged buildings and a destroyed Shia religious centre in Karbala following strikes amid renewed US-Israeli attacks on Iran. Across Iraq",
+      "excerpt_source": "Euronews",
+      "excerpt_url": "https://www.euronews.com/video/2027/01/02/iraq-counts-dead-and-wounded-as-us-israeli-strikes-hit-karbala-religious-sites",
+      "translation_status": "failed",
+      "score": 56,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 10,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 42
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Al Jazeera",
+        "Euronews"
+      ],
+      "first_published_at": "2027-01-02T12:01:26+09:00",
+      "latest_published_at": "2027-01-02T14:25:09+09:00",
+      "articles": [
+        {
+          "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
+          "source_name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss",
+          "published_at": "14:25"
+        },
+        {
+          "title": "Iraq counts dead and wounded as US-Israeli strikes hit Karbala religious sites",
+          "source_name": "Euronews",
+          "url": "https://www.euronews.com/video/2027/01/02/iraq-counts-dead-and-wounded-as-us-israeli-strikes-hit-karbala-religious-sites",
+          "published_at": "12:01"
+        }
+      ]
+    },
+    {
+      "id": "world-59",
+      "title": "President Trump says US and Israel have launched joint campaign against Iran",
+      "title_en": "President Trump says US and Israel have launched joint campaign against Iran",
+      "title_source": "earliest_pick",
+      "title_url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
+      "category": "중동",
+      "primary_source": "ABC News",
+      "excerpt": "President Donald Trump says the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict",
+      "excerpt_en": "President Donald Trump says the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict",
+      "excerpt_source": "ABC News",
+      "excerpt_url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
+      "translation_status": "failed",
+      "score": 56,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 10,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 42
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "ABC News",
+        "France24"
+      ],
+      "first_published_at": "2027-01-02T00:08:13+09:00",
+      "latest_published_at": "2027-01-02T15:53:33+09:00",
+      "articles": [
+        {
+          "title": "Director of US National Intelligence Jay Clayton speaks on Iran",
+          "source_name": "France24",
+          "url": "https://www.france24.com/en/director-of-us-national-intelligence-jay-clayton-speaks-on-iran",
+          "published_at": "15:53"
+        },
+        {
+          "title": "President Trump says US and Israel have launched joint campaign against Iran",
+          "source_name": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
+          "published_at": "00:08"
+        }
+      ]
+    },
+    {
+      "id": "world-296",
+      "title": "What we know about the latest US-Israel strikes against Iran",
+      "title_en": "What we know about the latest US-Israel strikes against Iran",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172",
+      "category": "중동",
+      "primary_source": "ABC News Australia",
+      "excerpt": "The US and Israel have launched fresh strikes against Iran in a major resumption of hostilities, following months of deadlocked talks and a lull in fighting.",
+      "excerpt_en": "The US and Israel have launched fresh strikes against Iran in a major resumption of hostilities, following months of deadlocked talks and a lull in fighting.",
+      "excerpt_source": "ABC News Australia",
+      "excerpt_url": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172",
+      "translation_status": "failed",
+      "score": 56,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 10,
+        "breaking_score": 7,
+        "time_score": 3,
+        "raw75": 42
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "ABC News Australia",
+        "Hindustan Times"
+      ],
+      "first_published_at": "2027-01-02T02:50:49+09:00",
+      "latest_published_at": "2027-01-02T14:30:30+09:00",
+      "articles": [
+        {
+          "title": "‘Doing what other presidents should have done’: Trump says ‘America fighting back’ after fresh US-Israel strikes on Iran",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/doing-what-other-presidents-should-have-done-trump-says-america-fighting-back-after-fresh-us-israel-strikes-on-iran-101798897630277.html",
+          "published_at": "14:30"
+        },
+        {
+          "title": "What we know about the latest US-Israel strikes against Iran",
+          "source_name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172",
+          "published_at": "02:50"
+        }
+      ]
+    },
+    {
+      "id": "world-192",
       "title": "US and Israel resume strikes on Iran",
       "title_en": "US and Israel resume strikes on Iran",
       "title_source": "earliest_pick",
@@ -1524,14 +1269,14 @@
       "excerpt_source": "The Independent",
       "excerpt_url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-war-israel-strikes-statement-b3111250.html",
       "translation_status": "failed",
-      "score": 56,
+      "score": 55,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 10,
         "breaking_score": 7,
-        "time_score": 3,
-        "raw75": 42
+        "time_score": 2,
+        "raw75": 41
       },
       "area_value": 2,
       "article_count": 2,
@@ -1559,111 +1304,17 @@
       ]
     },
     {
-      "id": "world-1",
-      "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
-      "title_en": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+      "id": "world-195",
+      "title": "NYC explosion that injured several people caused by man cooking in box truck, police say",
+      "title_en": "NYC explosion that injured several people caused by man cooking in box truck, police say",
       "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
-      "category": "중동",
-      "primary_source": "Reuters",
-      "excerpt": "The US military advised against transit through the strait, saying it could not guarantee the safety of vessels or crews, according to Bloomberg.",
-      "excerpt_en": "The US military advised against transit through the strait, saying it could not guarantee the safety of vessels or crews, according to Bloomberg.",
+      "title_url": "https://www.independent.co.uk/news/world/americas/new-york-city-box-truck-explosion-cause-b3111195.html",
+      "category": "기타",
+      "primary_source": "The Independent",
+      "excerpt": "A NYC homeless man faces reckless endangerment charges after an East Village truck explosion injured eight people, with investigators suspecting a propane tank.",
+      "excerpt_en": "A NYC homeless man faces reckless endangerment charges after an East Village truck explosion injured eight people, with investigators suspecting a propane tank.",
       "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-suspends-hormuz-transit-support-for-shipping-companies-as-west-asia-conflict-rages-again-report-101798879495367.html",
-      "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2027-01-02T08:22:12+09:00",
-      "latest_published_at": "2027-01-02T08:54:51+09:00",
-      "articles": [
-        {
-          "title": "US suspends Hormuz transit support for shipping companies as West Asia conflict rages again: Report",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-suspends-hormuz-transit-support-for-shipping-companies-as-west-asia-conflict-rages-again-report-101798879495367.html",
-          "published_at": "08:54"
-        },
-        {
-          "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5",
-          "published_at": "08:22"
-        }
-      ]
-    },
-    {
-      "id": "world-14",
-      "title": "Taiwan vice president visited Austria in rare 'cultural diplomacy' trip",
-      "title_en": "Taiwan vice president visited Austria in rare 'cultural diplomacy' trip",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc?oc=5",
-      "category": "아시아",
-      "primary_source": "Reuters",
-      "excerpt": "Vice President Hsiao Bi-khim described the trip as \"cultural diplomacy\" after she returned to Taipei on Saturday. Beijing often reacts sharply to any meetings between Taiwanese leaders and foreign off",
-      "excerpt_en": "Vice President Hsiao Bi-khim described the trip as \"cultural diplomacy\" after she returned to Taipei on Saturday. Beijing often reacts sharply to any meetings between Taiwanese leaders and foreign off",
-      "excerpt_source": "DW",
-      "excerpt_url": "https://www.dw.com/en/taiwan-s-vice-president-visits-austria-amid-china-tensions/a-80334913?maca=en-rss-en-all-1573-xml-mrss",
-      "translation_status": "failed",
-      "score": 55,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 3,
-        "raw75": 41
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "DW",
-        "Reuters"
-      ],
-      "first_published_at": "2027-01-02T08:40:32+09:00",
-      "latest_published_at": "2027-01-02T10:51:00+09:00",
-      "articles": [
-        {
-          "title": "Taiwan's vice president visits Austria amid China tensions",
-          "source_name": "DW",
-          "url": "https://www.dw.com/en/taiwan-s-vice-president-visits-austria-amid-china-tensions/a-80334913?maca=en-rss-en-all-1573-xml-mrss",
-          "published_at": "10:51"
-        },
-        {
-          "title": "Taiwan vice president visited Austria in rare 'cultural diplomacy' trip",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc?oc=5",
-          "published_at": "08:40"
-        }
-      ]
-    },
-    {
-      "id": "world-137",
-      "title": "Uk enforces \"smoke-free generation\" law",
-      "title_en": "Uk enforces \"smoke-free generation\" law",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
-      "category": "유럽",
-      "primary_source": "France24",
-      "excerpt": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to ",
-      "excerpt_en": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to ",
-      "excerpt_source": "France24",
-      "excerpt_url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
+      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/homeless-man-charged-with-reckless-endangerment-after-nyc-truck-explosion-injures-8-in-east-village-101798890279310.html",
       "translation_status": "failed",
       "score": 55,
       "score_breakdown": {
@@ -1679,28 +1330,122 @@
       "syndicated_count": 0,
       "source_count": 2,
       "sources": [
-        "ABC News Australia",
-        "France24"
+        "Hindustan Times",
+        "The Independent"
       ],
-      "first_published_at": "2027-01-01T16:48:56+09:00",
-      "latest_published_at": "2027-01-01T22:43:14+09:00",
+      "first_published_at": "2027-01-01T22:14:46+09:00",
+      "latest_published_at": "2027-01-02T12:06:49+09:00",
       "articles": [
         {
-          "title": "UK enacts groundbreaking law to create smoke-free generation",
-          "source_name": "ABC News Australia",
-          "url": "https://www.abc.net.au/news/2027-01-02/uk-generational-tobacco-cigarette-smoking-ban-explained/107551084",
-          "published_at": "22:43"
+          "title": "Homeless man charged with reckless endangerment after NYC truck explosion injures 8 in East Village",
+          "source_name": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/homeless-man-charged-with-reckless-endangerment-after-nyc-truck-explosion-injures-8-in-east-village-101798890279310.html",
+          "published_at": "12:06"
         },
         {
-          "title": "Uk enforces \"smoke-free generation\" law",
-          "source_name": "France24",
-          "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
-          "published_at": "16:48"
+          "title": "NYC explosion that injured several people caused by man cooking in box truck, police say",
+          "source_name": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/new-york-city-box-truck-explosion-cause-b3111195.html",
+          "published_at": "22:14"
         }
       ]
     },
     {
-      "id": "world-169",
+      "id": "world-230",
+      "title": "Waiting till 35 for a home of your own can make it harder to feel like an adult",
+      "title_en": "Waiting till 35 for a home of your own can make it harder to feel like an adult",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.channelnewsasia.com/cna-insider/mental-health-matters/emotional-challenges-living-parents-own-home-6740821",
+      "category": "기타",
+      "primary_source": "Channel News Asia",
+      "excerpt": "Ali, my friend January 1st will never be the same again for those who loved you. One could say \"those who knew and loved you,\" but it was impossible to know you without loving you. Your kindness, your",
+      "excerpt_en": "Ali, my friend January 1st will never be the same again for those who loved you. One could say \"those who knew and loved you,\" but it was impossible to know you without loving you. Your kindness, your",
+      "excerpt_source": "Arab News",
+      "excerpt_url": "https://www.arabnews.com/media/obituary-ali-itani-3018594",
+      "translation_status": "failed",
+      "score": 55,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 41
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Arab News",
+        "Channel News Asia"
+      ],
+      "first_published_at": "2027-01-02T13:30:00+09:00",
+      "latest_published_at": "2027-01-02T17:12:17+09:00",
+      "articles": [
+        {
+          "title": "Obituary: Ali Itani",
+          "source_name": "Arab News",
+          "url": "https://www.arabnews.com/media/obituary-ali-itani-3018594",
+          "published_at": "17:12"
+        },
+        {
+          "title": "Waiting till 35 for a home of your own can make it harder to feel like an adult",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/cna-insider/mental-health-matters/emotional-challenges-living-parents-own-home-6740821",
+          "published_at": "13:30"
+        }
+      ]
+    },
+    {
+      "id": "world-234",
+      "title": "Brighton end Manchester Utd revival with thumping home win to move second",
+      "title_en": "Brighton end Manchester Utd revival with thumping home win to move second",
+      "title_source": "earliest_pick",
+      "title_url": "https://www.channelnewsasia.com/sport/brighton-end-manchester-utd-revival-thumping-home-win-move-second-6746891",
+      "category": "기타",
+      "primary_source": "Channel News Asia",
+      "excerpt": "BRIGHTON: Mauricio Pochettino urged calm after Manchester United’s mini-revival came to a shuddering halt in a 4-2 defeat at Brighton on Saturday. The Red Devils, bottom at Christmas, had pulled thems",
+      "excerpt_en": "BRIGHTON: Mauricio Pochettino urged calm after Manchester United’s mini-revival came to a shuddering halt in a 4-2 defeat at Brighton on Saturday. The Red Devils, bottom at Christmas, had pulled thems",
+      "excerpt_source": "Arab News",
+      "excerpt_url": "https://www.arabnews.com/football/pochettino-urges-calm-after-brighton-end-man-utd-revival-3018592",
+      "translation_status": "failed",
+      "score": 55,
+      "score_breakdown": {
+        "article_score": 12,
+        "diversity_score": 10,
+        "major_score": 15,
+        "breaking_score": 1,
+        "time_score": 3,
+        "raw75": 41
+      },
+      "area_value": 2,
+      "article_count": 2,
+      "syndicated_count": 0,
+      "source_count": 2,
+      "sources": [
+        "Arab News",
+        "Channel News Asia"
+      ],
+      "first_published_at": "2027-01-02T14:52:38+09:00",
+      "latest_published_at": "2027-01-02T16:47:42+09:00",
+      "articles": [
+        {
+          "title": "Pochettino urges calm after Brighton end Man Utd revival",
+          "source_name": "Arab News",
+          "url": "https://www.arabnews.com/football/pochettino-urges-calm-after-brighton-end-man-utd-revival-3018592",
+          "published_at": "16:47"
+        },
+        {
+          "title": "Brighton end Manchester Utd revival with thumping home win to move second",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/sport/brighton-end-manchester-utd-revival-thumping-home-win-move-second-6746891",
+          "published_at": "14:52"
+        }
+      ]
+    },
+    {
+      "id": "world-109",
       "title": "'Americans should not travel': US upgrades UAE travel advisory to Level 4 amid Iran-related security threats",
       "title_en": "'Americans should not travel': US upgrades UAE travel advisory to Level 4 amid Iran-related security threats",
       "title_source": "earliest_pick",
@@ -1712,14 +1457,14 @@
       "excerpt_source": "Hindustan Times",
       "excerpt_url": "https://www.hindustantimes.com/world-news/americans-should-not-travel-us-upgrades-uae-travel-advisory-to-level-4-amid-iran-related-security-threats-101798848551648.html",
       "translation_status": "failed",
-      "score": 55,
+      "score": 53,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 10,
         "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 41
+        "time_score": 1,
+        "raw75": 40
       },
       "area_value": 2,
       "article_count": 2,
@@ -1747,73 +1492,26 @@
       ]
     },
     {
-      "id": "world-242",
-      "title": "NYC box truck explosion: Videos show damage near Manhattan's East Village",
-      "title_en": "NYC box truck explosion: Videos show damage near Manhattan's East Village",
+      "id": "world-13",
+      "title": "Nine dead in Bangladesh clashes in ex-PM Hasina's home district",
+      "title_en": "Nine dead in Bangladesh clashes in ex-PM Hasina's home district",
       "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/nyc-box-truck-explosion-videos-show-damage-near-manhattans-east-village-101798823224202.html",
-      "category": "미국",
-      "primary_source": "Hindustan Times",
-      "excerpt": "FDNY responds to reported box truck explosion in Manhattan as footage shows damage; cause and possible injuries remain unconfirmed.",
-      "excerpt_en": "FDNY responds to reported box truck explosion in Manhattan as footage shows damage; cause and possible injuries remain unconfirmed.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/nyc-box-truck-explosion-videos-show-damage-near-manhattans-east-village-101798823224202.html",
+      "title_url": "https://www.channelnewsasia.com/asia/bangladesh-clashes-dead-sheikh-hasina-6746266",
+      "category": "아시아",
+      "primary_source": "Channel News Asia",
+      "excerpt": "Security forces blamed for civilian deaths as Hasina's Awami League supporters clash with authorities in Gopalganj.",
+      "excerpt_en": "Security forces blamed for civilian deaths as Hasina's Awami League supporters clash with authorities in Gopalganj.",
+      "excerpt_source": "Al Jazeera",
+      "excerpt_url": "https://www.aljazeera.com/news/2027/1/2/nine-killed-in-bangladesh-clashes-after-ousted-pm-hasinas-failed-return?traffic_source=rss",
       "translation_status": "failed",
-      "score": 55,
+      "score": 52,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 10,
-        "breaking_score": 7,
-        "time_score": 2,
-        "raw75": 41
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "The Independent"
-      ],
-      "first_published_at": "2027-01-01T17:11:01+09:00",
-      "latest_published_at": "2027-01-01T22:14:46+09:00",
-      "articles": [
-        {
-          "title": "NYC explosion that injured several people caused by man cooking in box truck, police say",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/new-york-city-box-truck-explosion-cause-b3111195.html",
-          "published_at": "22:14"
-        },
-        {
-          "title": "NYC box truck explosion: Videos show damage near Manhattan's East Village",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/nyc-box-truck-explosion-videos-show-damage-near-manhattans-east-village-101798823224202.html",
-          "published_at": "17:11"
-        }
-      ]
-    },
-    {
-      "id": "world-34",
-      "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
-      "title_en": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5",
-      "category": "중동",
-      "primary_source": "Reuters",
-      "excerpt": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
-      "excerpt_en": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
-      "excerpt_source": "Al Jazeera",
-      "excerpt_url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
+        "breaking_score": 4,
+        "time_score": 3,
+        "raw75": 39
       },
       "area_value": 2,
       "article_count": 2,
@@ -1821,309 +1519,27 @@
       "source_count": 2,
       "sources": [
         "Al Jazeera",
-        "Reuters"
+        "Channel News Asia"
       ],
-      "first_published_at": "2027-01-01T22:24:37+09:00",
-      "latest_published_at": "2027-01-02T05:59:33+09:00",
+      "first_published_at": "2027-01-02T13:48:53+09:00",
+      "latest_published_at": "2027-01-02T17:11:44+09:00",
       "articles": [
         {
-          "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+          "title": "Nine killed in Bangladesh clashes after ousted PM Hasina’s failed return",
           "source_name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
-          "published_at": "05:59"
+          "url": "https://www.aljazeera.com/news/2027/1/2/nine-killed-in-bangladesh-clashes-after-ousted-pm-hasinas-failed-return?traffic_source=rss",
+          "published_at": "17:11"
         },
         {
-          "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5",
-          "published_at": "22:24"
+          "title": "Nine dead in Bangladesh clashes in ex-PM Hasina's home district",
+          "source_name": "Channel News Asia",
+          "url": "https://www.channelnewsasia.com/asia/bangladesh-clashes-dead-sheikh-hasina-6746266",
+          "published_at": "13:48"
         }
       ]
     },
     {
-      "id": "world-41",
-      "title": "Hungarians hold candlelit vigil for slain Roma girl",
-      "title_en": "Hungarians hold candlelit vigil for slain Roma girl",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/hungarians-hold-candlelit-vigil-for-slain-roma-girl-101798829233315.html",
-      "category": "기타",
-      "primary_source": "Hindustan Times",
-      "excerpt": "HUNGARY-ROMA/KILLING-VIGIL (TV/PIX):Hungarians hold candlelit vigil for slain Roma girl",
-      "excerpt_en": "HUNGARY-ROMA/KILLING-VIGIL (TV/PIX):Hungarians hold candlelit vigil for slain Roma girl",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/hungarians-hold-candlelit-vigil-for-slain-roma-girl-101798829233315.html",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "Reuters"
-      ],
-      "first_published_at": "2027-01-01T18:47:12+09:00",
-      "latest_published_at": "2027-01-01T23:10:12+09:00",
-      "articles": [
-        {
-          "title": "Hungarians hold candlelit vigil for slain Roma girl",
-          "source_name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFpabjl2MWtKemRFMW5mZm5yMXdZUDR6NTlQYUQyRFpNeVFOdmZRaVMtLUxxX004Z2t4VTFPOGx5Ykpoa21pTnhwQkRvU1ZiT2ctLU1UOUs0V3pVTWpGaXRJcXMtYm5hMEg4S1NPWjhvMnJKenNSSG91dzN1REV4YmZ5MXRWQkc1Snk5WDdpa3FuTU0?oc=5",
-          "published_at": "23:10"
-        },
-        {
-          "title": "Hungarians hold candlelit vigil for slain Roma girl",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/hungarians-hold-candlelit-vigil-for-slain-roma-girl-101798829233315.html",
-          "published_at": "18:47"
-        }
-      ]
-    },
-    {
-      "id": "world-48",
-      "title": "Celebratory gunfire leads to deaths and injuries across US on New Year’s",
-      "title_en": "Celebratory gunfire leads to deaths and injuries across US on New Year’s",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/crime/new-years-shooting-celebratory-gunfire-houston-nashville-b3111145.html",
-      "category": "미국",
-      "primary_source": "The Independent",
-      "excerpt": "Multiple children were among the victims as Americans celebrated the start of 2027",
-      "excerpt_en": "Multiple children were among the victims as Americans celebrated the start of 2027",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/americas/crime/new-years-shooting-celebratory-gunfire-houston-nashville-b3111145.html",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "AP News",
-        "The Independent"
-      ],
-      "first_published_at": "2027-01-01T21:41:15+09:00",
-      "latest_published_at": "2027-01-02T00:02:00+09:00",
-      "articles": [
-        {
-          "title": "New Year’s gunfire leads to deaths and injuries across the US",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0xwcE9Bc2hLMFc1ZTBFNF84NENKQXRUSXA1Z2FXa25rZWNLbm1IUEI5cU9XclNLS1FvbjZodlFOVDBMNmwzRHV4QVNQdC1zRzc2aUdoVUFhdDBlOFUyc0lYZE43RGFaS29XT2I2cm5kSWZMSGZ1N19SNDJ2TlhrN1lFWC1aQVVxWnhV?oc=5",
-          "published_at": "00:02"
-        },
-        {
-          "title": "Celebratory gunfire leads to deaths and injuries across US on New Year’s",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/new-years-shooting-celebratory-gunfire-houston-nashville-b3111145.html",
-          "published_at": "21:41"
-        }
-      ]
-    },
-    {
-      "id": "world-55",
-      "title": "Governor commutes life sentence for man in Netflix’s Making a Murderer series",
-      "title_en": "Governor commutes life sentence for man in Netflix’s Making a Murderer series",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/crime/brendan-dassey-commutation-making-a-murderer-release-date-b3111169.html",
-      "category": "기타",
-      "primary_source": "The Independent",
-      "excerpt": "Wisconsin Gov. Tony Evers announced the commutation despite fierce opposition from the victim’s family",
-      "excerpt_en": "Wisconsin Gov. Tony Evers announced the commutation despite fierce opposition from the victim’s family",
-      "excerpt_source": "The Independent",
-      "excerpt_url": "https://www.independent.co.uk/news/world/americas/crime/brendan-dassey-commutation-making-a-murderer-release-date-b3111169.html",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "AP News",
-        "The Independent"
-      ],
-      "first_published_at": "2027-01-01T20:36:01+09:00",
-      "latest_published_at": "2027-01-01T20:43:00+09:00",
-      "articles": [
-        {
-          "title": "Exiting governor commutes life prison sentence of ‘Making a Murderer’ subject Brendan Dassey",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODA3T0NMeURZYjFjcGxTUk51YVBzMmZ5NXhQZXl4dWFQdUpaNU5jUHdJZmZZb21YZ3ZiT2g3dFotNldZcHpEUXVyVW9GUllMNlY0SXN5dHdCR3dCQ1JfdmVZT21oN1BMN2Z4UGhuTTdZU2taNmhEWEhEczAyLUs0cm54NlhxTTRHa2ducldSRVkybl9VVXFhenNIeFE?oc=5",
-          "published_at": "20:43"
-        },
-        {
-          "title": "Governor commutes life sentence for man in Netflix’s Making a Murderer series",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/crime/brendan-dassey-commutation-making-a-murderer-release-date-b3111169.html",
-          "published_at": "20:36"
-        }
-      ]
-    },
-    {
-      "id": "world-60",
-      "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
-      "title_en": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGlsdXd1RGN2RmR6Y1ZESzZwZDcwUmsybzduQlJqQk9hRWdobEdURmlBY21ZRU83c0l0cF8zZlVWM3c0ZFV3N0huT21NZlg4QUQtRUpjXzJtQ0p3Y3R2V05sa3RaOU8zQWtfMENjb0dwdVNKdURHaDNIV3AwNmJEdFExYVJabm5PQWlzYnNvcVUwNElKVm1rRWxZWGZ5Zw?oc=5",
-      "category": "중동",
-      "primary_source": "AP News",
-      "excerpt": "Democrats plan war powers resolutions targeting US actions in Iran and Cuba, while some progressives are also seeking impeachment.",
-      "excerpt_en": "Democrats plan war powers resolutions targeting US actions in Iran and Cuba, while some progressives are also seeking impeachment.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/democrats-preparing-war-powers-resolutions-to-curb-trump-s-iran-cuba-military-campaigns-101798859443737.html",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "AP News",
-        "Hindustan Times"
-      ],
-      "first_published_at": "2027-01-02T02:27:00+09:00",
-      "latest_published_at": "2027-01-02T03:18:55+09:00",
-      "articles": [
-        {
-          "title": "Democrats preparing war powers resolutions to curb Trump’s Iran, Cuba military campaigns",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/democrats-preparing-war-powers-resolutions-to-curb-trump-s-iran-cuba-military-campaigns-101798859443737.html",
-          "published_at": "03:18"
-        },
-        {
-          "title": "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdGlsdXd1RGN2RmR6Y1ZESzZwZDcwUmsybzduQlJqQk9hRWdobEdURmlBY21ZRU83c0l0cF8zZlVWM3c0ZFV3N0huT21NZlg4QUQtRUpjXzJtQ0p3Y3R2V05sa3RaOU8zQWtfMENjb0dwdVNKdURHaDNIV3AwNmJEdFExYVJabm5PQWlzYnNvcVUwNElKVm1rRWxZWGZ5Zw?oc=5",
-          "published_at": "02:27"
-        }
-      ]
-    },
-    {
-      "id": "world-61",
-      "title": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election",
-      "title_en": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/deb-haaland-new-mexico-joe-biden-native-american-albuquerque-b3111194.html",
-      "category": "기타",
-      "primary_source": "The Independent",
-      "excerpt": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election AP News",
-      "excerpt_en": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election AP News",
-      "excerpt_source": "AP News",
-      "excerpt_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONzJ0ZkxpWk83TVp0TVZNSkNFSU9Hb3RIelJ6UEFBS2NTWUZxVENpLWR2emxoMllDUWZoVmxRdGk4V2wtVHlhcmJzXzVKRHlUalVYeDZRRWFkdDZVNXNtSEdKVENRLWl1bDNMSGQ3d0hGWFpuRS1DakxGTm0xbkpJTFY2d1h1VUVGektpaXI0eWxNck56NFRDQXRxNUlXUXE3WGR6Z0tyUkNTOFZtRTBKcjN3?oc=5",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "AP News",
-        "The Independent"
-      ],
-      "first_published_at": "2027-01-01T21:20:44+09:00",
-      "latest_published_at": "2027-01-01T22:42:00+09:00",
-      "articles": [
-        {
-          "title": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONzJ0ZkxpWk83TVp0TVZNSkNFSU9Hb3RIelJ6UEFBS2NTWUZxVENpLWR2emxoMllDUWZoVmxRdGk4V2wtVHlhcmJzXzVKRHlUalVYeDZRRWFkdDZVNXNtSEdKVENRLWl1bDNMSGQ3d0hGWFpuRS1DakxGTm0xbkpJTFY2d1h1VUVGektpaXI0eWxNck56NFRDQXRxNUlXUXE3WGR6Z0tyUkNTOFZtRTBKcjN3?oc=5",
-          "published_at": "22:42"
-        },
-        {
-          "title": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/deb-haaland-new-mexico-joe-biden-native-american-albuquerque-b3111194.html",
-          "published_at": "21:20"
-        }
-      ]
-    },
-    {
-      "id": "world-234",
-      "title": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike",
-      "title_en": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086",
-      "category": "아시아",
-      "primary_source": "Sky News",
-      "excerpt": "US Intelligence agencies stopped short of warning of an imminent threat from Cuban drones before the Havana airstrike, a letter to Congress has said.",
-      "excerpt_en": "US Intelligence agencies stopped short of warning of an imminent threat from Cuban drones before the Havana airstrike, a letter to Congress has said.",
-      "excerpt_source": "Sky News",
-      "excerpt_url": "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 10,
-        "breaking_score": 7,
-        "time_score": 1,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Sky News",
-        "The Independent"
-      ],
-      "first_published_at": "2027-01-01T14:15:00+09:00",
-      "latest_published_at": "2027-01-01T17:47:09+09:00",
-      "articles": [
-        {
-          "title": "US intelligence did not believe Cuban drones posed imminent threat before strike on Havana",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/cuba-military-drones-china-congress-briefing-trump-b3111124.html",
-          "published_at": "17:47"
-        },
-        {
-          "title": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike",
-          "source_name": "Sky News",
-          "url": "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086",
-          "published_at": "14:15"
-        }
-      ]
-    },
-    {
-      "id": "world-243",
+      "id": "world-196",
       "title": "Human composting is coming to California",
       "title_en": "Human composting is coming to California",
       "title_source": "earliest_pick",
@@ -2135,14 +1551,14 @@
       "excerpt_source": "ABC News Australia",
       "excerpt_url": "https://www.abc.net.au/news/2027-01-02/bots-are-writing-5-star-reviews-how-to-spot-the-fakes/107547752",
       "translation_status": "failed",
-      "score": 53,
+      "score": 52,
       "score_breakdown": {
         "article_score": 12,
         "diversity_score": 10,
         "major_score": 15,
         "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
+        "time_score": 1,
+        "raw75": 39
       },
       "area_value": 2,
       "article_count": 2,
@@ -2166,194 +1582,6 @@
           "source_name": "The Independent",
           "url": "https://www.independent.co.uk/news/world/americas/california-human-composting-law-gavin-newsom-b3111150.html",
           "published_at": "22:04"
-        }
-      ]
-    },
-    {
-      "id": "world-260",
-      "title": "China vows to retaliate for US law banning Chinese cars from roads",
-      "title_en": "China vows to retaliate for US law banning Chinese cars from roads",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.independent.co.uk/news/world/americas/us-politics/cars-made-in-china-retaliation-trump-us-law-b3111074.html",
-      "category": "아시아",
-      "primary_source": "The Independent",
-      "excerpt": "China blasted a U.S. law passed this week that bars domestic sales of Chinese vehicles, heightening tensions between the world's two largest economies.",
-      "excerpt_en": "China blasted a U.S. law passed this week that bars domestic sales of Chinese vehicles, heightening tensions between the world's two largest economies.",
-      "excerpt_source": "CBS News",
-      "excerpt_url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "CBS News",
-        "The Independent"
-      ],
-      "first_published_at": "2027-01-01T14:55:34+09:00",
-      "latest_published_at": "2027-01-01T22:01:18+09:00",
-      "articles": [
-        {
-          "title": "China vows to retaliate after U.S. bans Chinese cars until 2042",
-          "source_name": "CBS News",
-          "url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/",
-          "published_at": "22:01"
-        },
-        {
-          "title": "China vows to retaliate for US law banning Chinese cars from roads",
-          "source_name": "The Independent",
-          "url": "https://www.independent.co.uk/news/world/americas/us-politics/cars-made-in-china-retaliation-trump-us-law-b3111074.html",
-          "published_at": "14:55"
-        }
-      ]
-    },
-    {
-      "id": "world-277",
-      "title": "Trump faces impeachment push as Democrats move to block further US military action in Iran: ‘We have no choice’",
-      "title_en": "Trump faces impeachment push as Democrats move to block further US military action in Iran: ‘We have no choice’",
-      "title_source": "earliest_pick",
-      "title_url": "https://www.hindustantimes.com/world-news/us-news/trump-faces-impeachment-push-as-democrats-move-to-block-further-us-military-action-in-iran-we-have-no-choice-101798855876793.html",
-      "category": "중동",
-      "primary_source": "Hindustan Times",
-      "excerpt": "Ro Khanna says he is working with Representative-elect Angela Gonzales-Torres on articles of impeachment against Trump over Iran conflict.",
-      "excerpt_en": "Ro Khanna says he is working with Representative-elect Angela Gonzales-Torres on articles of impeachment against Trump over Iran conflict.",
-      "excerpt_source": "Hindustan Times",
-      "excerpt_url": "https://www.hindustantimes.com/world-news/us-news/trump-faces-impeachment-push-as-democrats-move-to-block-further-us-military-action-in-iran-we-have-no-choice-101798855876793.html",
-      "translation_status": "failed",
-      "score": 53,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 2,
-        "raw75": 40
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "Hindustan Times",
-        "NBC News"
-      ],
-      "first_published_at": "2027-01-02T02:27:11+09:00",
-      "latest_published_at": "2027-01-02T04:00:43+09:00",
-      "articles": [
-        {
-          "title": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
-          "source_name": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428",
-          "published_at": "04:00"
-        },
-        {
-          "title": "Trump faces impeachment push as Democrats move to block further US military action in Iran: ‘We have no choice’",
-          "source_name": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/trump-faces-impeachment-push-as-democrats-move-to-block-further-us-military-action-in-iran-we-have-no-choice-101798855876793.html",
-          "published_at": "02:27"
-        }
-      ]
-    },
-    {
-      "id": "world-56",
-      "title": "New Year in the Netherlands started on a calmer note this year after fireworks ban",
-      "title_en": "New Year in the Netherlands started on a calmer note this year after fireworks ban",
-      "title_source": "earliest_pick",
-      "title_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1NhVFV6X0d3SHVtYXQ5VTc0ZkRLTlJwdlRYUjVpRW10bTkyUURLM2J0TUtsQVN5dnBROFduTS1EeWpsUWtMeUZPV2lJR3VTYXctUVQxd2xIdUZfS2J4YmFzYXlJekpDb0YyOG5uUkMxcEdfTDJ1X3dSNjN1OVNiNHQxd0ZSRFRWdFJXMHB0R1ViMG85b3lRLXpR?oc=5",
-      "category": "기타",
-      "primary_source": "AP News",
-      "excerpt": "A new ban on fireworks in the Netherlands saw significantly fewer incidents and a drop in calls for emergency services during New Year’s celebrations, according to Dutch police",
-      "excerpt_en": "A new ban on fireworks in the Netherlands saw significantly fewer incidents and a drop in calls for emergency services during New Year’s celebrations, according to Dutch police",
-      "excerpt_source": "ABC News",
-      "excerpt_url": "https://abcnews.com/International/wireStory/new-year-netherlands-started-calmer-note-year-after-139298326",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "ABC News",
-        "AP News"
-      ],
-      "first_published_at": "2027-01-01T14:51:00+09:00",
-      "latest_published_at": "2027-01-01T17:15:32+09:00",
-      "articles": [
-        {
-          "title": "New Year in the Netherlands started on a calmer note this year after fireworks ban",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/new-year-netherlands-started-calmer-note-year-after-139298326",
-          "published_at": "17:15"
-        },
-        {
-          "title": "New Year in the Netherlands started on a calmer note this year after fireworks ban",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1NhVFV6X0d3SHVtYXQ5VTc0ZkRLTlJwdlRYUjVpRW10bTkyUURLM2J0TUtsQVN5dnBROFduTS1EeWpsUWtMeUZPV2lJR3VTYXctUVQxd2xIdUZfS2J4YmFzYXlJekpDb0YyOG5uUkMxcEdfTDJ1X3dSNjN1OVNiNHQxd0ZSRFRWdFJXMHB0R1ViMG85b3lRLXpR?oc=5",
-          "published_at": "14:51"
-        }
-      ]
-    },
-    {
-      "id": "world-58",
-      "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-      "title_en": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-      "title_source": "earliest_pick",
-      "title_url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
-      "category": "아시아",
-      "primary_source": "ABC News",
-      "excerpt": "Rescuers are searching through snow in Indian-controlled Kashmir for survivors and bodies after a massive avalanche buried a remote Himalayan village",
-      "excerpt_en": "Rescuers are searching through snow in Indian-controlled Kashmir for survivors and bodies after a massive avalanche buried a remote Himalayan village",
-      "excerpt_source": "ABC News",
-      "excerpt_url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
-      "translation_status": "failed",
-      "score": 52,
-      "score_breakdown": {
-        "article_score": 12,
-        "diversity_score": 10,
-        "major_score": 15,
-        "breaking_score": 1,
-        "time_score": 1,
-        "raw75": 39
-      },
-      "area_value": 2,
-      "article_count": 2,
-      "syndicated_count": 0,
-      "source_count": 2,
-      "sources": [
-        "ABC News",
-        "AP News"
-      ],
-      "first_published_at": "2027-01-01T14:10:20+09:00",
-      "latest_published_at": "2027-01-01T14:28:00+09:00",
-      "articles": [
-        {
-          "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-          "source_name": "AP News",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXYzLXhmREJvSWo5V3FneGZhZ01UcnR6eTM4OHp3V1JDS1Q0OEg2NVpHT1dicXoyOVduZGNnbmhzN2JseGg5NVkwUnNhcURfRk53a0FxS0lZY0dvQ1ZqR2pqdm1MTy1MT3FfZHZ3S01YdEZDREZERjNDXzdpZTA3dmlwWndIcDQ2T3lsMjhPM0ZPUFJhSGhOUWZ3RHVOcjFsV3g3Smhn?oc=5",
-          "published_at": "14:28"
-        },
-        {
-          "title": "Rescuers search for survivors after avalanche in Himalayan Kashmir goes undetected for 4 days",
-          "source_name": "ABC News",
-          "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
-          "published_at": "14:10"
         }
       ]
     }
